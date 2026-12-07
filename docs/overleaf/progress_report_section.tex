@@ -4,6 +4,7 @@
 % All numbers come from the reference runs in the project repository.
 % ---------------------------------------------------------------------------
 \clearpage
+\emergencystretch=1.5em % fewer overfull lines in the lists below
 \section{Progress report (November 2026)}
 
 This section reports what has been implemented and found so far, following the plan above.
@@ -150,8 +151,11 @@ NetMF link-prediction AUC (human) & 0.935 (Adamic--Adar 0.949) & 0.879 (Adamic--
 not used in the ranking.}
 \end{table}
 
-There is no ground truth for cross-species analogy, so no accuracy is claimed. Network-role
-similarity alone does not recover known orthologs (AUC 0.46 on 16 DNA-repair ortholog pairs).
+Known cross-species analogues exist only as small curated lists. Against 24 known
+non-homologous isofunctional enzyme pairs \cite{omelchenko2010}, the candidate-analogue rule
+recovers 11, the same as ``same EC number, no detected homology''; the other evidence helps
+mainly where the EC annotation is missing. Network-role similarity alone does not recover
+known orthologs (AUC 0.46 on the 14 of 16 DNA-repair ortholog pairs that have a role value).
 
 \subsection{Status against the proposed plan}
 
@@ -217,6 +221,7 @@ Code, cached data, reference runs and detailed reports are in the project reposi
 \end{itemize}
 
 \begin{thebibliography}{9}
+\bibitem{omelchenko2010} Omelchenko et al. (2010), \href{https://doi.org/10.1186/1745-6150-5-31}{doi:10.1186/1745-6150-5-31}.
 \bibitem{markillie1999} Markillie et al. (1999), \href{https://doi.org/10.1128/JB.181.2.666-669.1999}{doi:10.1128/JB.181.2.666-669.1999}.
 \bibitem{gaidamakova2022} Gaidamakova et al. (2022), \href{https://doi.org/10.1128/mbio.03394-21}{doi:10.1128/mbio.03394-21}.
 \bibitem{wang2016} Wang et al. (2016), \href{https://doi.org/10.3109/09553002.2016.1150618}{doi:10.3109/09553002.2016.1150618}.

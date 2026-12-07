@@ -48,7 +48,8 @@ checksummed, and CI re-runs the reference analyses on every push.
 The response to the external review is in [docs/REVIEW_RESPONSE.md](docs/REVIEW_RESPONSE.md).
 
 Details: [oxidative stress](docs/PHASE2_FINDINGS.md) · [DNA repair](docs/DNA_REPAIR_FINDINGS.md) ·
-[methods](docs/PHASE2_METHODS.md) · [paper draft (IEEE format)](docs/overleaf/paper.tex) ·
+[methods](docs/PHASE2_METHODS.md) · [paper draft (IEEE format)](docs/overleaf/paper.tex)
+([PDF](docs/overleaf/paper.pdf), built locally with Tectonic/XeLaTeX; Overleaf builds it with pdfLaTeX) ·
 [combined report (HTML)](docs/report/deinococcus_human_networks.html)
 
 ## Status against the research plan

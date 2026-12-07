@@ -1,5 +1,11 @@
 \documentclass[conference]{IEEEtran}
 \IEEEoverridecommandlockouts
+\usepackage{iftex}
+\ifXeTeX % local builds with XeLaTeX (e.g. Tectonic): use a Times clone, as pdfLaTeX does
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold,
+    ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
 \usepackage{cite}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
@@ -325,8 +331,8 @@ human subsets of equal size (119 edges versus a mean of 77, above 95.3\,\% of su
 \caption{Networks at STRING combined score $\geq 0.7$}
 \label{tab:networks}
 \footnotesize
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{lrrrr}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.7cm}rrrr}
 \toprule
  & \multicolumn{2}{c}{Oxidative stress} & \multicolumn{2}{c}{DNA repair} \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}
@@ -435,8 +441,8 @@ Holm-adjusted 0.12).
 and the DNA-repair homology-anchored alignment ($p$, Holm-adjusted $p$ in brackets)}
 \label{tab:channels}
 \footnotesize
-\setlength{\tabcolsep}{2.5pt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{2.1cm}rrrrll}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.85cm}rrrrll}
 \toprule
  & \multicolumn{2}{c}{oxidative} & \multicolumn{2}{c}{DNA repair} & \multicolumn{2}{c}{DNA repair $p$} \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
