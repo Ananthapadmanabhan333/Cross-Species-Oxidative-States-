@@ -1,7 +1,9 @@
 {
   "runs": [
     "results/phase2/20261207T071654Z_3de3b960a31b",
-    "results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a"
+    "results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a",
+    "results/rdr_variant/phase2/20261207T071700Z_1c83cd602450",
+    "results/dna_repair/rdr_variant/phase2/20261207T071702Z_6d99c3fe9f3c"
   ],
   "foldseek_version": "b853a934220a12e4a1815dbc7640b88dc9f17c75",
   "foldseek_command": "easy-search --exhaustive-search 1 -e inf --format-output query,target,evalue,bits,prob,alntmscore,qtmscore,ttmscore,lddt,fident,alnlen,qlen,tlen (E-value and probability: default 3Di+AA alignment; TM-scores: --alignment-type 1)",

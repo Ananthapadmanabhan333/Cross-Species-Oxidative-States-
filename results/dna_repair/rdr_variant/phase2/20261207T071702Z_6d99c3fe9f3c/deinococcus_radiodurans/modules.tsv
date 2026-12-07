@@ -1,0 +1,33 @@
+module	size	members	mean_coassignment	significant_terms	top_terms
+0	13	DR_0467;DR_1289;DR_1775;DR_1949;ligA;mutL;mutM;mutS2;polA;recD2;sbcC;sbcD;ssb	0.747179487179	4	DNA replication (GO:0006260, FDR=0.0065) | Mismatch repair (dra03430, FDR=0.016) | DNA replication (dra03030, FDR=0.029) | Catalytic activity, acting on a nucleic acid (GO:0140640, FDR=0.043)
+1	11	cinA;radA;recA;recF;recG;recN;recO;recR;ruvA;ruvB;ruvC	0.779636363636	3	DNA recombination (GO:0006310, FDR=0.0004) | Homologous recombination (dra03440, FDR=0.00059) | Holliday junction resolvase complex (GO:0048476, FDR=0.027)
+2	9	DR_0354;DR_0928;DR_2072;DR_2074;DR_2285;DR_2438;DR_2584;nth;ung	1	17	Base-excision repair (GO:0006284, FDR=1.4e-05) | Base excision repair (dra03410, FDR=0.00023) | Hydrolase activity, acting on glycosyl bonds (GO:0016798, FDR=0.00023) | Hydrolase activity, hydrolyzing N-glycosyl compounds (GO:0016799, FDR=0.00023) | DNA N-glycosylase activity (GO:0019104, FDR=0.00023)
+3	8	DR_0856;DR_0906;DR_A0188;gyrA;mfd;uvrA;uvrB;uvrC	1	15	Excinuclease repair complex (GO:0009380, FDR=0.0012) | Chromosome organization (GO:0051276, FDR=0.0012) | Nucleotide excision repair (dra03420, FDR=0.0026) | Nucleotide-excision repair (GO:0006289, FDR=0.0026) | Organelle organization (GO:0006996, FDR=0.0041)
+4	7	ddrA;ddrB;ddrC;ddrD;irrE;lexA;pprA	1	21	Response to acid chemical (GO:0001101, FDR=0.00067) | Response to desiccation (GO:0009269, FDR=0.00067) | Response to water deprivation (GO:0009414, FDR=0.00067) | Response to water (GO:0009415, FDR=0.00067) | Response to ionizing radiation (GO:0010212, FDR=0.00067)
+5	1	DR_0065		0	
+6	1	hflX		0	
+7	1	DR_0217		0	
+8	1	DR_0219		0	
+9	1	DR_0428		0	
+10	1	DR_0430		0	
+11	1	DR_0561		0	
+12	1	DR_0685		0	
+13	1	DR_0715		0	
+14	1	DR_0729		0	
+15	1	DR_0756		0	
+16	1	DR_1126		0	
+17	1	DR_1143		0	
+18	1	DR_1199		0	
+19	1	DR_1297		0	
+20	1	DR_1571		0	
+21	1	DR_1751		0	
+22	1	uvsE		0	
+23	1	DR_1898		0	
+24	1	DR_2173		0	
+25	1	leuS		0	
+26	1	DR_2255		0	
+27	1	DR_2256		0	
+28	1	DR_2441		0	
+29	1	DR_2574		0	
+30	1	DR_A0165		0	
+31	1	DR_A0275		0	

@@ -1,0 +1,23 @@
+species	string_id	name	uniprot	ec_node	form	forms_matched	has_node_ec
+deinococcus_radiodurans	243230.DR_0846	DR_0846	Q9RW23	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+deinococcus_radiodurans	243230.DR_1208	DR_1208	Q9RV22	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+deinococcus_radiodurans	243230.DR_1209	DR_1209	Q9RV21	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+deinococcus_radiodurans	243230.DR_1279	sodA	Q9RUV2	1.15.1.1	Fe/Mn superoxide dismutase	Fe/Mn superoxide dismutase	True
+deinococcus_radiodurans	243230.DR_1538	DR_1538	Q9RU56	1.11.1.15	OsmC-like peroxiredoxin	OsmC-like peroxiredoxin	False
+deinococcus_radiodurans	243230.DR_1546	sodC	Q9RU48	1.15.1.1	Cu/Zn superoxide dismutase	Cu/Zn superoxide dismutase	True
+deinococcus_radiodurans	243230.DR_1857	DR_1857	Q9RTA8	1.11.1.15	OsmC-like peroxiredoxin	OsmC-like peroxiredoxin	False
+deinococcus_radiodurans	243230.DR_1998	katA	Q59337	1.11.1.6	heme catalase	heme catalase	True
+deinococcus_radiodurans	243230.DR_2242	DR_2242	Q9RS85	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+deinococcus_radiodurans	243230.DR_A0202	DR_A0202	Q9RYV4	1.15.1.1	Cu/Zn superoxide dismutase	Cu/Zn superoxide dismutase	True
+deinococcus_radiodurans	243230.DR_A0259	DR_A0259	Q9RYQ0	1.11.1.6	heme catalase	heme catalase	True
+homo_sapiens	9606.ENSP00000241052	CAT	P04040	1.11.1.6	heme catalase	heme catalase	True
+homo_sapiens	9606.ENSP00000262746	PRDX1	Q06830	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+homo_sapiens	9606.ENSP00000265462	PRDX5	P30044	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+homo_sapiens	9606.ENSP00000270142	SOD1	P00441	1.15.1.1	Cu/Zn superoxide dismutase	Cu/Zn superoxide dismutase	True
+homo_sapiens	9606.ENSP00000298510	PRDX3	P30048	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+homo_sapiens	9606.ENSP00000301522	PRDX2	P32119	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+homo_sapiens	9606.ENSP00000306561	OGG1	O15527	4.2.99.18	endonuclease III	endonuclease III	True
+homo_sapiens	9606.ENSP00000342026	PRDX6	P30041	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+homo_sapiens	9606.ENSP00000368646	PRDX4	Q13162	1.11.1.15	thioredoxin-fold peroxiredoxin	thioredoxin-fold peroxiredoxin	True
+homo_sapiens	9606.ENSP00000371554	SOD3	P08294	1.15.1.1	Cu/Zn superoxide dismutase	Cu/Zn superoxide dismutase	True
+homo_sapiens	9606.ENSP00000446252	SOD2	P04179	1.15.1.1	Fe/Mn superoxide dismutase	Fe/Mn superoxide dismutase	True

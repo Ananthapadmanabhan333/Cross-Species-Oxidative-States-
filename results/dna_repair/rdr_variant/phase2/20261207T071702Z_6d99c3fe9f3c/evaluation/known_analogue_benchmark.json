@@ -1,0 +1,85 @@
+{
+  "enabled": true,
+  "source": "config/known_analogues.tsv",
+  "positives": 8,
+  "ec_nodes_with_positives": 3,
+  "rules": [
+    {
+      "rule": "candidate_analogue_rule",
+      "pairs_flagged": 90,
+      "positives_recovered": 7,
+      "positives": 8
+    },
+    {
+      "rule": "baseline_same_complete_ec_no_homology",
+      "pairs_flagged": 40,
+      "positives_recovered": 7,
+      "positives": 8
+    },
+    {
+      "rule": "baseline_same_ec_subsubclass_no_homology",
+      "pairs_flagged": 115,
+      "positives_recovered": 7,
+      "positives": 8
+    }
+  ],
+  "scores": [
+    {
+      "score": "full_score",
+      "components_left_out": "none",
+      "auc_positives_vs_all_pairs": 0.91309248012,
+      "auc_positives_vs_eligible_pairs": 0.898244739756,
+      "auc_within_same_ec_no_homology_baseline": 0.980158730159,
+      "median_rank_of_positives": 68.0,
+      "pairs": 31950
+    },
+    {
+      "score": "ec_only",
+      "components_left_out": "go;pathway;literature;perturbation;module;role;homology",
+      "auc_positives_vs_all_pairs": 0.926564163171,
+      "auc_positives_vs_eligible_pairs": 0.922026578073,
+      "auc_within_same_ec_no_homology_baseline": 0.847222222222,
+      "median_rank_of_positives": 50.5,
+      "pairs": 31950
+    },
+    {
+      "score": "without_network_components",
+      "components_left_out": "module;role",
+      "auc_positives_vs_all_pairs": 0.902240780164,
+      "auc_positives_vs_eligible_pairs": 0.886782945736,
+      "auc_within_same_ec_no_homology_baseline": 0.977513227513,
+      "median_rank_of_positives": 88.0,
+      "pairs": 31950
+    },
+    {
+      "score": "without_literature_components",
+      "components_left_out": "literature;perturbation",
+      "auc_positives_vs_all_pairs": 0.946320674973,
+      "auc_positives_vs_eligible_pairs": 0.929573643411,
+      "auc_within_same_ec_no_homology_baseline": 1.0,
+      "median_rank_of_positives": 34.0,
+      "pairs": 31950
+    },
+    {
+      "score": "without_annotation_components",
+      "components_left_out": "go;pathway",
+      "auc_positives_vs_all_pairs": 0.841180890364,
+      "auc_positives_vs_eligible_pairs": 0.794590254707,
+      "auc_within_same_ec_no_homology_baseline": 0.76455026455,
+      "median_rank_of_positives": 3755.5,
+      "pairs": 31950
+    },
+    {
+      "score": "without_ec",
+      "components_left_out": "ec",
+      "auc_positives_vs_all_pairs": 0.875966595705,
+      "auc_positives_vs_eligible_pairs": 0.851710963455,
+      "auc_within_same_ec_no_homology_baseline": 0.84126984127,
+      "median_rank_of_positives": 277.5,
+      "pairs": 31950
+    }
+  ],
+  "candidate_analogues_meeting_ec_baseline": 90,
+  "candidate_analogues": 90,
+  "note": "Non-positive pairs are not known negatives; AUCs measure enrichment of known analogues."
+}

@@ -664,6 +664,31 @@ and 2 of 10 DNA-repair pairs (helicase domains, significant only as local alignm
 structurally similar. A shared common-fold signature is thus weaker evidence of homology than the
 other tiers, as its low weight assumes.
 
+\subsection{Deinococcus-specific proteins and an expanded seed set}
+\label{sec:genus}
+
+The Introduction motivates this work with repair factors that have no clear human counterpart, so
+each was followed through the analysis. In the GO-defined DNA-repair network, DdrA, DdrB and PprA
+belong to the radiation-response module (degree 3--4). None has a detectable human sequence hit.
+DdrA's only homologous partner is RAD52, through a shared domain; otherwise the best-ranked human
+partner of all three is the recombination factor SWI5, through shared GO annotation only (ranks 240,
+241 and 445). No candidate analogue involves any of them. DdrC, DdrD, IrrE and DdrO are not
+annotated with the GO terms used and enter the analysis only with the expanded seed set.
+
+Adding the RDR regulon enlarged the bacterial networks from 16 to 47 proteins (11 to 28 edges) for
+oxidative stress and from 52 to 75 proteins (119 to 138 edges) for DNA repair, but changed none of
+the conclusions. The oxidative-stress alignment still showed no conservation (topology $p = 0.37$;
+homology priors $p \geq 0.96$; no test significant after Holm adjustment in any channel variant).
+The DNA-repair homology-anchored alignment again exceeded the null with all channels ($p = 0.001$,
+Holm-adjusted 0.005) and again lost it without transferred evidence ($p \geq 0.41$) or text mining
+($p \geq 0.49$). No new candidate analogue appeared, and the known analogues were recovered as
+before. Of the newly added factors, DdrC and DdrO (which has no edge at all) have no human partner
+above the speculative category, and DdrD and the IrrE protease have only partners that share GO
+annotation, such as the DNA-dependent metalloprotease SPRTN for IrrE. For every Deinococcus-specific
+factor, then, the answer is either a single domain-level homolog (DdrA--RAD52) or no supported
+counterpart: the evidence available in public networks and annotations does not identify human
+analogues of these proteins.
+
 \subsection{Robustness and evaluation}
 \label{sec:robust}
 

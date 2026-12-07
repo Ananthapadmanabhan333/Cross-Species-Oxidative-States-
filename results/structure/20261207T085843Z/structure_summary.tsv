@@ -1,0 +1,17 @@
+run	selected_as	no_model	not_similar	similar
+results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a	candidate_analogue	1	89	0
+results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a	distant_homolog_top	0	8	2
+results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a	known_analogue	0	8	0
+results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a	ortholog_control	0	0	5
+results/dna_repair/rdr_variant/phase2/20261207T071702Z_6d99c3fe9f3c	candidate_analogue	1	89	0
+results/dna_repair/rdr_variant/phase2/20261207T071702Z_6d99c3fe9f3c	distant_homolog_top	0	9	1
+results/dna_repair/rdr_variant/phase2/20261207T071702Z_6d99c3fe9f3c	known_analogue	0	8	0
+results/dna_repair/rdr_variant/phase2/20261207T071702Z_6d99c3fe9f3c	ortholog_control	0	0	5
+results/phase2/20261207T071654Z_3de3b960a31b	candidate_analogue	11	70	0
+results/phase2/20261207T071654Z_3de3b960a31b	distant_homolog_top	5	2	3
+results/phase2/20261207T071654Z_3de3b960a31b	known_analogue	0	16	0
+results/phase2/20261207T071654Z_3de3b960a31b	ortholog_control	0	0	5
+results/rdr_variant/phase2/20261207T071700Z_1c83cd602450	candidate_analogue	11	70	0
+results/rdr_variant/phase2/20261207T071700Z_1c83cd602450	distant_homolog_top	5	2	3
+results/rdr_variant/phase2/20261207T071700Z_1c83cd602450	known_analogue	0	16	0
+results/rdr_variant/phase2/20261207T071700Z_1c83cd602450	ortholog_control	0	0	5

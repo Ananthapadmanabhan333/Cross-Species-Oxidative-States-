@@ -91,6 +91,32 @@ Annotation-level evidence is therefore informative, while topology-level evidenc
 - **Beating random mappings (p = 0.001) only shows that the optimiser works.**
 - Earlier versions used 100 (KO-projected: 200) rewired samples: p = 0.10, 0.63, 0.88, 1.0, 0.02.
 
+### 3.1 STRING evidence channels
+
+Rebuilt from STRING's per-channel scores (`robustness/`), the bacterial network keeps 7 of its 11
+edges without transferred evidence, 5 without text mining, 5 without either, and none with
+experiments and co-expression only (human: 2,210 → 2,022, 1,433, 1,395, 1,065). No alignment test is
+significant in any variant after Holm adjustment (smallest p = 0.025, Holm 0.12).
+
+### 3.2 Known analogues, EC baseline and structure
+
+16 known non-homologous isofunctional pairs (Omelchenko et al. 2010): Fe/Mn vs Cu/Zn SOD (4) and
+the OsmC-family DR1538 and DR1857 vs the thioredoxin-fold PRDX1–6 (12). The candidate-analogue rule
+and the "same complete EC, no homology" baseline both recover the 4 SOD pairs (81 vs 8 pairs
+flagged); neither recovers the OsmC pairs, which lack a shared EC number. Ranking: full score AUC
+0.87, EC only 0.49, without literature components 0.74; DR1538's pairs rank 46–106, carried by the
+literature and annotation components. AlphaFold/Foldseek: none of the 70 candidate-analogue pairs
+with models and none of the 16 known analogues is structurally similar (TM-score ≤ 0.43); all 5
+ortholog controls are (median TM-score 0.89); 3 of 5 top distant homologs are (DR0846 vs GPX5/7/8).
+Eleven candidate pairs involve human selenoproteins without AlphaFold models.
+
+### 3.3 Expanded seed set (DdrO/IrrE regulon)
+
+`results/rdr_variant/phase2/`: adding the regulon gives 47 bacterial proteins and 28 edges. The
+alignment still shows no conservation (topology p = 0.37; homology priors p ≥ 0.96; nothing
+significant after Holm in any channel variant), no new candidate analogue appears, and the
+benchmark results are unchanged.
+
 ## 4. Candidate relationships
 
 All 6,112 pairs were scored. Eligible / all pairs per category:

@@ -1,0 +1,33 @@
+module	size	members	mean_coassignment	significant_terms	top_terms
+0	6	ddrA;ddrB;ddrC;ddrD;irrE;pprA	1	28	Response to acid chemical (GO:0001101, FDR=0.0007) | Response to desiccation (GO:0009269, FDR=0.0007) | Response to radiation (GO:0009314, FDR=0.0007) | Response to water deprivation (GO:0009414, FDR=0.0007) | Response to water (GO:0009415, FDR=0.0007)
+1	6	DR_0906;gyrA;ligA;recG;ruvB;uvrB	1	61	Catalytic activity, acting on DNA (GO:0140097, FDR=6.9e-05) | Catalytic activity, acting on a nucleic acid (GO:0140640, FDR=0.00019) | ATP-dependent activity (GO:0140657, FDR=0.0007) | ATP binding (GO:0005524, FDR=0.0007) | Adenyl nucleotide binding (GO:0030554, FDR=0.0007)
+2	5	DR_A0202;DR_A0259;katA;sodA;sodC	1	54	Peroxisome (dra04146, FDR=6.9e-05) | Reactive oxygen species metabolic process (GO:0072593, FDR=0.00021) | Response to reactive oxygen species (GO:0000302, FDR=0.0011) | Response to oxidative stress (GO:0006979, FDR=0.0026) | Superoxide dismutase activity (GO:0004784, FDR=0.0029)
+3	2	DR_1208;DR_1209	1	0	
+4	1	ssb		0	
+5	1	hflX		0	
+6	1	DR_0189		0	
+7	1	DR_0217		0	
+8	1	DR_0219		0	
+9	1	DR_0561		0	
+10	1	DR_0685		0	
+11	1	DR_0846		0	
+12	1	DR_1143		0	
+13	1	DR_1297		0	
+14	1	msrB		0	
+15	1	DR_1538		0	
+16	1	DR_1571		0	
+17	1	DR_1857		0	
+18	1	recD2		0	
+19	1	DR_1982		0	
+20	1	DR_2173		0	
+21	1	leuS		0	
+22	1	DR_2242		0	
+23	1	DR_2255		0	
+24	1	DR_2256		0	
+25	1	cinA		0	
+26	1	DR_2441		0	
+27	1	DR_2574		0	
+28	1	DR_A0145		0	
+29	1	DR_A0165		0	
+30	1	DR_A0275		0	
+31	1	DR_A0301		0	

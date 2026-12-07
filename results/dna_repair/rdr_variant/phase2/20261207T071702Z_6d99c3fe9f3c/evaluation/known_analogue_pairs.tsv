@@ -1,0 +1,9 @@
+ec_node	dr_string_id	name_dr	form_dr	hs_string_id	name_hs	form_hs	rank	score	eligible	category	homology_tier	ec	go	pathway	literature	perturbation	module	role
+3.1.11.2	243230.DR_0354	DR_0354	exonuclease III	9606.ENSP00000371469	RAD1	Rad1 clamp	17765	0.221214721041	True	speculative	none_detected		0.0083228125099	0	0.5		0.075941208451	0.820684980591
+3.1.11.2	243230.DR_0354	DR_0354	exonuclease III	9606.ENSP00000333441	TREX2	DnaQ-like exonuclease	252	0.579164046475	True	candidate_analogue	none_detected	1	0.623601503743		0.5			
+3.2.2.21	243230.DR_2584	DR_2584	AlkA	9606.ENSP00000219431	MPG	alkyladenine glycosylase	69	0.641958525246	True	candidate_analogue	none_detected	1	0.642968988791	1	0.5		0.269804550892	0.793368693135
+4.2.99.18	243230.DR_0493	mutM	MutM	9606.ENSP00000219066	NTHL1	endonuclease III	23	0.692062397943	True	candidate_analogue	none_detected	1	0.52137659055	1	0.75		0.472633553844	0.848863141821
+4.2.99.18	243230.DR_0493	mutM	MutM	9606.ENSP00000306561	OGG1	endonuclease III	46	0.662365971958	True	candidate_analogue	none_detected	1	0.376947046262	1	0.75		0.472633553844	0.798239624386
+4.2.99.18	243230.DR_0289	nth	endonuclease III	9606.ENSP00000347170	NEIL1	MutM	55	0.653877670066	True	candidate_analogue	none_detected	1	0.456801055447	1	0.75		0.269804550892	0.80489289653
+4.2.99.18	243230.DR_0289	nth	endonuclease III	9606.ENSP00000284503	NEIL2	MutM	171	0.595486090635	True	candidate_analogue	none_detected	1	0.489915467425	1	0.5		0.269804550892	0.604697063689
+4.2.99.18	243230.DR_0289	nth	endonuclease III	9606.ENSP00000264596	NEIL3	MutM	32	0.679545941727	True	candidate_analogue	none_detected	1	0.656169976747	1	0.75		0.269804550892	0.736853959533

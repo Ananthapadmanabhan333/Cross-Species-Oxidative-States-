@@ -1,0 +1,42 @@
+{
+  "ground_truth": "none available; orthologs (reciprocal best hits or shared KEGG KO) used as a proxy positive set",
+  "positives": 9,
+  "components": {
+    "role": {
+      "evaluable": false,
+      "auc_descriptive": 0.310902848137,
+      "positives_with_value": 6,
+      "negatives_with_value": 5922,
+      "leakage_risk": false
+    },
+    "module": {
+      "evaluable": false,
+      "auc_descriptive": 0.86644433187,
+      "positives_with_value": 6,
+      "negatives_with_value": 5922,
+      "leakage_risk": true
+    },
+    "pathway": {
+      "evaluable": false,
+      "auc_descriptive": 0.989417335804,
+      "positives_with_value": 5,
+      "negatives_with_value": 4857,
+      "leakage_risk": true
+    },
+    "go": {
+      "evaluable": false,
+      "auc_descriptive": 0.977188336653,
+      "positives_with_value": 9,
+      "negatives_with_value": 15231,
+      "leakage_risk": true
+    },
+    "ec": {
+      "evaluable": false,
+      "auc_descriptive": 0.98827582214,
+      "positives_with_value": 8,
+      "negatives_with_value": 2159,
+      "leakage_risk": true
+    }
+  },
+  "note": "An AUC is called evaluable only with >= 10 positives; below that it is listed as descriptive and must not be read as a performance estimate."
+}

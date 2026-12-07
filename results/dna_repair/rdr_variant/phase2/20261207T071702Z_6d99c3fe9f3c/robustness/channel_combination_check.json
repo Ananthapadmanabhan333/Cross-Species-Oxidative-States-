@@ -1,0 +1,17 @@
+{
+  "deinococcus_radiodurans": {
+    "pairs": 1064,
+    "exact": 970,
+    "within_1": 1064,
+    "max_abs_difference": 1,
+    "edges_identical_to_main_network": true
+  },
+  "homo_sapiens": {
+    "pairs": 29736,
+    "exact": 21445,
+    "within_1": 29496,
+    "max_abs_difference": 2,
+    "edges_identical_to_main_network": true
+  },
+  "ko_projected_edges_identical_to_main_network": true
+}

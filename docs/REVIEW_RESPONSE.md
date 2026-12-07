@@ -87,4 +87,13 @@ The seed sets were expanded with the DdrO/IrrE radiation/desiccation response re
 (`config/seeds_rdr_regulon.tsv`: the 33 genes Eugénie et al. 2021 assign to the DdrO regulon by
 ChIP-seq, RNA-seq and motif, plus IrrE; 32 of 34 resolve in UniProtKB).
 
-RDR_RESULTS
+**Result.** The expansion enlarges the bacterial networks (oxidative stress: 16 → 47 proteins,
+11 → 28 edges; DNA repair: 52 → 75 proteins, 119 → 138 edges) but changes no conclusion. Oxidative
+stress still shows no alignment signal (topology p = 0.37; homology priors p ≥ 0.96; nothing
+significant after Holm in any channel variant). The DNA-repair homology-anchored alignment again
+reaches p = 0.001 (Holm 0.005) with all channels and again loses it without transferred evidence
+(p ≥ 0.41) or text mining (p ≥ 0.49). No new candidate analogue appears. Of the added factors, DdrC
+and DdrO (no edges) have no partner above "speculative"; DdrD and IrrE have only shared-annotation
+partners (IrrE with the DNA-dependent metalloprotease SPRTN). The manuscript reports this per factor
+(Results, "Deinococcus-specific proteins and an expanded seed set"): the public network and
+annotation evidence identifies no human analogue for any of them.

@@ -127,6 +127,13 @@ and their best human partner is SWI5 through shared GO annotation only (`shared_
 ranks 240–445). DdrA's only homologous partner is RAD52 (shared Pfam domain). DdrC, DdrD, IrrE and
 DdrO are not GO "DNA repair" proteins and enter only with the expanded seed set.
 
+Expanded seed set (`results/dna_repair/rdr_variant/phase2/`, GO seeds plus the DdrO/IrrE regulon):
+75 bacterial proteins, 138 edges. Homology-anchored alignment p = 0.001 (Holm 0.005) with all
+channels; without transferred evidence p ≥ 0.41, without text mining p ≥ 0.49, without either
+(20 edges) homology priors p ≥ 0.99. No new candidate analogue (90, as before). DdrC and DdrO (no
+edges) have no partner above `speculative`; DdrD and IrrE have only shared-annotation partners
+(IrrE: the DNA-dependent metalloprotease SPRTN, shared GO terms only).
+
 ## 4. Candidate relationships
 
 Eligible / all pairs per category:

@@ -1,0 +1,2136 @@
+string_id	category	term	description
+243230.DR_0139	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_0189	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_0217	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_0846	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_0906	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_1208	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_1209	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_1378	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_1538	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_1857	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_1916	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_1982	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_1998	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_2069	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_2174	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_2242	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_2255	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_2256	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_A0259	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+243230.DR_0139	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_0189	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_0217	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_0846	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_1208	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_1209	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_1378	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_1538	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_1857	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_1916	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_1982	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_1998	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_2069	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_2174	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_2242	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_2255	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_2256	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_A0259	COMPARTMENTS	GOCC:0005737	Cytoplasm
+243230.DR_0139	COMPARTMENTS	GOCC:0005829	Cytosol
+243230.DR_1538	COMPARTMENTS	GOCC:0005829	Cytosol
+243230.DR_1857	COMPARTMENTS	GOCC:0005829	Cytosol
+243230.DR_1916	COMPARTMENTS	GOCC:0005829	Cytosol
+243230.DR_2069	COMPARTMENTS	GOCC:0005829	Cytosol
+243230.DR_2256	COMPARTMENTS	GOCC:0005829	Cytosol
+243230.DR_0561	COMPARTMENTS	GOCC:0005886	Plasma membrane
+243230.DR_1297	COMPARTMENTS	GOCC:0005886	Plasma membrane
+243230.DR_0003	COMPARTMENTS	GOCC:0009295	Nucleoid
+243230.DR_0099	COMPARTMENTS	GOCC:0009295	Nucleoid
+243230.DR_A0202	COMPARTMENTS	GOCC:0009341	Beta-galactosidase complex
+243230.DR_2275	COMPARTMENTS	GOCC:0009380	Excinuclease repair complex
+243230.DR_0561	COMPARTMENTS	GOCC:0016020	Membrane
+243230.DR_1297	COMPARTMENTS	GOCC:0016020	Membrane
+243230.DR_0561	COMPARTMENTS	GOCC:0032991	Protein-containing complex
+243230.DR_0596	COMPARTMENTS	GOCC:0032991	Protein-containing complex
+243230.DR_1902	COMPARTMENTS	GOCC:0032991	Protein-containing complex
+243230.DR_1913	COMPARTMENTS	GOCC:0032991	Protein-containing complex
+243230.DR_1916	COMPARTMENTS	GOCC:0032991	Protein-containing complex
+243230.DR_2275	COMPARTMENTS	GOCC:0032991	Protein-containing complex
+243230.DR_A0202	COMPARTMENTS	GOCC:0032991	Protein-containing complex
+243230.DR_1546	COMPARTMENTS	GOCC:0042597	Periplasmic space
+243230.DR_1571	COMPARTMENTS	GOCC:0042597	Periplasmic space
+243230.DR_A0301	COMPARTMENTS	GOCC:0042597	Periplasmic space
+243230.DR_0561	COMPARTMENTS	GOCC:0043190	ATP-binding cassette (ABC) transporter complex
+243230.DR_0596	COMPARTMENTS	GOCC:0048476	Holliday junction resolvase complex
+243230.DR_0561	COMPARTMENTS	GOCC:0055052	ATP-binding cassette (ABC) transporter complex, substrate-binding subunit-containing
+243230.DR_A0275	COMPARTMENTS	GOCC:0070469	Obsolete respirasome
+243230.DR_0561	COMPARTMENTS	GOCC:0071944	Cell periphery
+243230.DR_1297	COMPARTMENTS	GOCC:0071944	Cell periphery
+243230.DR_0561	COMPARTMENTS	GOCC:0098533	ATPase dependent transmembrane transport complex
+243230.DR_0561	COMPARTMENTS	GOCC:0098797	Plasma membrane protein complex
+243230.DR_0003	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_0099	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_0139	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_0189	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_0217	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_0561	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_0846	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_0906	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1143	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1208	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1209	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1279	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1297	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1378	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1538	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1546	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1571	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1857	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1916	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1982	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_1998	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_2069	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_2174	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_2242	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_2255	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_2256	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_A0145	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_A0259	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_A0301	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+243230.DR_0561	COMPARTMENTS	GOCC:1902495	Transmembrane transporter complex
+243230.DR_0596	COMPARTMENTS	GOCC:1905347	Endodeoxyribonuclease complex
+243230.DR_2275	COMPARTMENTS	GOCC:1905347	Endodeoxyribonuclease complex
+243230.DR_0596	COMPARTMENTS	GOCC:1905348	Endonuclease complex
+243230.DR_2275	COMPARTMENTS	GOCC:1905348	Endonuclease complex
+243230.DR_2275	COMPARTMENTS	GOCC:1990391	DNA repair complex
+243230.DR_1913	COMPARTMENTS	GOCC:0009330	DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) complex
+243230.DR_1902	COMPARTMENTS	GOCC:0009338	Exodeoxyribonuclease V complex
+243230.DR_1916	COMPARTMENTS	GOCC:0009379	Holliday junction helicase complex
+243230.DR_1916	COMPARTMENTS	GOCC:0044815	Obsolete DNA packaging complex
+243230.DR_1279	Process	GO:0000302	Response to reactive oxygen species
+243230.DR_1546	Process	GO:0000302	Response to reactive oxygen species
+243230.DR_1982	Process	GO:0000302	Response to reactive oxygen species
+243230.DR_1998	Process	GO:0000302	Response to reactive oxygen species
+243230.DR_A0202	Process	GO:0000302	Response to reactive oxygen species
+243230.DR_1279	Process	GO:0000303	Response to superoxide
+243230.DR_1546	Process	GO:0000303	Response to superoxide
+243230.DR_1982	Process	GO:0000303	Response to superoxide
+243230.DR_A0202	Process	GO:0000303	Response to superoxide
+243230.DR_1279	Process	GO:0000305	Response to oxygen radical
+243230.DR_1546	Process	GO:0000305	Response to oxygen radical
+243230.DR_1982	Process	GO:0000305	Response to oxygen radical
+243230.DR_A0202	Process	GO:0000305	Response to oxygen radical
+243230.DR_2275	Process	GO:0000715	Nucleotide-excision repair, DNA damage recognition
+243230.DR_0596	Process	GO:0000725	Recombinational repair
+243230.DR_0070	Process	GO:0001101	Response to acid chemical
+243230.DR_0326	Process	GO:0001101	Response to acid chemical
+243230.DR_0423	Process	GO:0001101	Response to acid chemical
+243230.DR_A0346	Process	GO:0001101	Response to acid chemical
+243230.DR_2256	Process	GO:0006091	Generation of precursor metabolites and energy
+243230.DR_2256	Process	GO:0006098	Pentose-phosphate shunt
+243230.DR_0070	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_0099	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_0326	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_0423	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_0596	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_0906	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_1902	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_1913	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_1916	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_2069	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_2174	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_2256	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_2275	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_A0346	Process	GO:0006139	Nucleobase-containing compound metabolic process
+243230.DR_2256	Process	GO:0006163	Purine nucleotide metabolic process
+243230.DR_0070	Process	GO:0006259	DNA metabolic process
+243230.DR_0099	Process	GO:0006259	DNA metabolic process
+243230.DR_0326	Process	GO:0006259	DNA metabolic process
+243230.DR_0423	Process	GO:0006259	DNA metabolic process
+243230.DR_0596	Process	GO:0006259	DNA metabolic process
+243230.DR_0906	Process	GO:0006259	DNA metabolic process
+243230.DR_1902	Process	GO:0006259	DNA metabolic process
+243230.DR_1913	Process	GO:0006259	DNA metabolic process
+243230.DR_1916	Process	GO:0006259	DNA metabolic process
+243230.DR_2069	Process	GO:0006259	DNA metabolic process
+243230.DR_2275	Process	GO:0006259	DNA metabolic process
+243230.DR_A0346	Process	GO:0006259	DNA metabolic process
+243230.DR_0099	Process	GO:0006260	DNA replication
+243230.DR_1913	Process	GO:0006260	DNA replication
+243230.DR_2069	Process	GO:0006260	DNA replication
+243230.DR_1913	Process	GO:0006261	DNA-templated DNA replication
+243230.DR_0906	Process	GO:0006265	DNA topological change
+243230.DR_1913	Process	GO:0006265	DNA topological change
+243230.DR_0070	Process	GO:0006281	DNA repair
+243230.DR_0099	Process	GO:0006281	DNA repair
+243230.DR_0326	Process	GO:0006281	DNA repair
+243230.DR_0423	Process	GO:0006281	DNA repair
+243230.DR_0596	Process	GO:0006281	DNA repair
+243230.DR_1916	Process	GO:0006281	DNA repair
+243230.DR_2069	Process	GO:0006281	DNA repair
+243230.DR_2275	Process	GO:0006281	DNA repair
+243230.DR_A0346	Process	GO:0006281	DNA repair
+243230.DR_2275	Process	GO:0006289	Nucleotide-excision repair
+243230.DR_0070	Process	GO:0006302	Double-strand break repair
+243230.DR_A0346	Process	GO:0006302	Double-strand break repair
+243230.DR_0099	Process	GO:0006310	DNA recombination
+243230.DR_0596	Process	GO:0006310	DNA recombination
+243230.DR_1902	Process	GO:0006310	DNA recombination
+243230.DR_1916	Process	GO:0006310	DNA recombination
+243230.DR_2574	Process	GO:0006355	Regulation of DNA-templated transcription
+243230.DR_2174	Process	GO:0006399	tRNA metabolic process
+243230.DR_2174	Process	GO:0006412	Translation
+243230.DR_2174	Process	GO:0006418	tRNA aminoacylation for protein translation
+243230.DR_2174	Process	GO:0006450	Regulation of translational fidelity
+243230.DR_0139	Process	GO:0006508	Proteolysis
+243230.DR_0167	Process	GO:0006508	Proteolysis
+243230.DR_2174	Process	GO:0006520	Amino acid metabolic process
+243230.DR_2256	Process	GO:0006739	NADP+ metabolic process
+243230.DR_2256	Process	GO:0006740	NADPH regeneration
+243230.DR_2256	Process	GO:0006753	Nucleoside phosphate metabolic process
+243230.DR_2256	Process	GO:0006793	Phosphorus metabolic process
+243230.DR_2256	Process	GO:0006796	Phosphate-containing compound metabolic process
+243230.DR_1279	Process	GO:0006801	Superoxide metabolic process
+243230.DR_1546	Process	GO:0006801	Superoxide metabolic process
+243230.DR_1982	Process	GO:0006801	Superoxide metabolic process
+243230.DR_A0202	Process	GO:0006801	Superoxide metabolic process
+243230.DR_0561	Process	GO:0006810	Transport
+243230.DR_1571	Process	GO:0006810	Transport
+243230.DR_A0275	Process	GO:0006810	Transport
+243230.DR_A0275	Process	GO:0006811	Monoatomic ion transport
+243230.DR_A0275	Process	GO:0006812	Monoatomic cation transport
+243230.DR_0070	Process	GO:0006950	Response to stress
+243230.DR_0099	Process	GO:0006950	Response to stress
+243230.DR_0326	Process	GO:0006950	Response to stress
+243230.DR_0423	Process	GO:0006950	Response to stress
+243230.DR_0596	Process	GO:0006950	Response to stress
+243230.DR_0846	Process	GO:0006950	Response to stress
+243230.DR_1208	Process	GO:0006950	Response to stress
+243230.DR_1279	Process	GO:0006950	Response to stress
+243230.DR_1378	Process	GO:0006950	Response to stress
+243230.DR_1538	Process	GO:0006950	Response to stress
+243230.DR_1546	Process	GO:0006950	Response to stress
+243230.DR_1857	Process	GO:0006950	Response to stress
+243230.DR_1916	Process	GO:0006950	Response to stress
+243230.DR_1982	Process	GO:0006950	Response to stress
+243230.DR_1998	Process	GO:0006950	Response to stress
+243230.DR_2069	Process	GO:0006950	Response to stress
+243230.DR_2242	Process	GO:0006950	Response to stress
+243230.DR_2275	Process	GO:0006950	Response to stress
+243230.DR_A0202	Process	GO:0006950	Response to stress
+243230.DR_A0259	Process	GO:0006950	Response to stress
+243230.DR_A0346	Process	GO:0006950	Response to stress
+243230.DR_0070	Process	GO:0006974	DNA damage response
+243230.DR_0099	Process	GO:0006974	DNA damage response
+243230.DR_0326	Process	GO:0006974	DNA damage response
+243230.DR_0423	Process	GO:0006974	DNA damage response
+243230.DR_0596	Process	GO:0006974	DNA damage response
+243230.DR_1916	Process	GO:0006974	DNA damage response
+243230.DR_2069	Process	GO:0006974	DNA damage response
+243230.DR_2275	Process	GO:0006974	DNA damage response
+243230.DR_A0346	Process	GO:0006974	DNA damage response
+243230.DR_0846	Process	GO:0006979	Response to oxidative stress
+243230.DR_1208	Process	GO:0006979	Response to oxidative stress
+243230.DR_1279	Process	GO:0006979	Response to oxidative stress
+243230.DR_1378	Process	GO:0006979	Response to oxidative stress
+243230.DR_1538	Process	GO:0006979	Response to oxidative stress
+243230.DR_1546	Process	GO:0006979	Response to oxidative stress
+243230.DR_1857	Process	GO:0006979	Response to oxidative stress
+243230.DR_1982	Process	GO:0006979	Response to oxidative stress
+243230.DR_1998	Process	GO:0006979	Response to oxidative stress
+243230.DR_2242	Process	GO:0006979	Response to oxidative stress
+243230.DR_A0202	Process	GO:0006979	Response to oxidative stress
+243230.DR_A0259	Process	GO:0006979	Response to oxidative stress
+243230.DR_0906	Process	GO:0006996	Organelle organization
+243230.DR_1913	Process	GO:0006996	Organelle organization
+243230.DR_2275	Process	GO:0006996	Organelle organization
+243230.DR_0070	Process	GO:0008152	Metabolic process
+243230.DR_0099	Process	GO:0008152	Metabolic process
+243230.DR_0139	Process	GO:0008152	Metabolic process
+243230.DR_0167	Process	GO:0008152	Metabolic process
+243230.DR_0326	Process	GO:0008152	Metabolic process
+243230.DR_0423	Process	GO:0008152	Metabolic process
+243230.DR_0596	Process	GO:0008152	Metabolic process
+243230.DR_0906	Process	GO:0008152	Metabolic process
+243230.DR_1279	Process	GO:0008152	Metabolic process
+243230.DR_1378	Process	GO:0008152	Metabolic process
+243230.DR_1546	Process	GO:0008152	Metabolic process
+243230.DR_1902	Process	GO:0008152	Metabolic process
+243230.DR_1913	Process	GO:0008152	Metabolic process
+243230.DR_1916	Process	GO:0008152	Metabolic process
+243230.DR_1982	Process	GO:0008152	Metabolic process
+243230.DR_1998	Process	GO:0008152	Metabolic process
+243230.DR_2069	Process	GO:0008152	Metabolic process
+243230.DR_2174	Process	GO:0008152	Metabolic process
+243230.DR_2255	Process	GO:0008152	Metabolic process
+243230.DR_2256	Process	GO:0008152	Metabolic process
+243230.DR_2275	Process	GO:0008152	Metabolic process
+243230.DR_2441	Process	GO:0008152	Metabolic process
+243230.DR_A0202	Process	GO:0008152	Metabolic process
+243230.DR_A0259	Process	GO:0008152	Metabolic process
+243230.DR_A0275	Process	GO:0008152	Metabolic process
+243230.DR_A0346	Process	GO:0008152	Metabolic process
+243230.DR_0561	Process	GO:0008643	Carbohydrate transport
+243230.DR_1998	Process	GO:0009056	Catabolic process
+243230.DR_A0259	Process	GO:0009056	Catabolic process
+243230.DR_2174	Process	GO:0009058	Biosynthetic process
+243230.DR_2255	Process	GO:0009058	Biosynthetic process
+243230.DR_2441	Process	GO:0009058	Biosynthetic process
+243230.DR_2174	Process	GO:0009059	Macromolecule biosynthetic process
+243230.DR_2256	Process	GO:0009117	Nucleotide metabolic process
+243230.DR_0070	Process	GO:0009269	Response to desiccation
+243230.DR_0326	Process	GO:0009269	Response to desiccation
+243230.DR_0423	Process	GO:0009269	Response to desiccation
+243230.DR_A0346	Process	GO:0009269	Response to desiccation
+243230.DR_0070	Process	GO:0009314	Response to radiation
+243230.DR_0326	Process	GO:0009314	Response to radiation
+243230.DR_0423	Process	GO:0009314	Response to radiation
+243230.DR_A0346	Process	GO:0009314	Response to radiation
+243230.DR_0070	Process	GO:0009414	Response to water deprivation
+243230.DR_0326	Process	GO:0009414	Response to water deprivation
+243230.DR_0423	Process	GO:0009414	Response to water deprivation
+243230.DR_A0346	Process	GO:0009414	Response to water deprivation
+243230.DR_0070	Process	GO:0009415	Response to water
+243230.DR_0326	Process	GO:0009415	Response to water
+243230.DR_0423	Process	GO:0009415	Response to water
+243230.DR_A0346	Process	GO:0009415	Response to water
+243230.DR_0596	Process	GO:0009432	SOS response
+243230.DR_2275	Process	GO:0009432	SOS response
+243230.DR_0070	Process	GO:0009628	Response to abiotic stimulus
+243230.DR_0326	Process	GO:0009628	Response to abiotic stimulus
+243230.DR_0423	Process	GO:0009628	Response to abiotic stimulus
+243230.DR_A0346	Process	GO:0009628	Response to abiotic stimulus
+243230.DR_0189	Process	GO:0009636	Response to toxic substance
+243230.DR_0846	Process	GO:0009636	Response to toxic substance
+243230.DR_1208	Process	GO:0009636	Response to toxic substance
+243230.DR_1209	Process	GO:0009636	Response to toxic substance
+243230.DR_1279	Process	GO:0009636	Response to toxic substance
+243230.DR_1538	Process	GO:0009636	Response to toxic substance
+243230.DR_1546	Process	GO:0009636	Response to toxic substance
+243230.DR_1982	Process	GO:0009636	Response to toxic substance
+243230.DR_1998	Process	GO:0009636	Response to toxic substance
+243230.DR_2242	Process	GO:0009636	Response to toxic substance
+243230.DR_A0145	Process	GO:0009636	Response to toxic substance
+243230.DR_A0202	Process	GO:0009636	Response to toxic substance
+243230.DR_A0259	Process	GO:0009636	Response to toxic substance
+243230.DR_A0301	Process	GO:0009636	Response to toxic substance
+243230.DR_2574	Process	GO:0009889	Regulation of biosynthetic process
+243230.DR_0070	Process	GO:0009987	Cellular process
+243230.DR_0099	Process	GO:0009987	Cellular process
+243230.DR_0139	Process	GO:0009987	Cellular process
+243230.DR_0167	Process	GO:0009987	Cellular process
+243230.DR_0189	Process	GO:0009987	Cellular process
+243230.DR_0326	Process	GO:0009987	Cellular process
+243230.DR_0423	Process	GO:0009987	Cellular process
+243230.DR_0561	Process	GO:0009987	Cellular process
+243230.DR_0596	Process	GO:0009987	Cellular process
+243230.DR_0846	Process	GO:0009987	Cellular process
+243230.DR_0906	Process	GO:0009987	Cellular process
+243230.DR_1143	Process	GO:0009987	Cellular process
+243230.DR_1208	Process	GO:0009987	Cellular process
+243230.DR_1209	Process	GO:0009987	Cellular process
+243230.DR_1279	Process	GO:0009987	Cellular process
+243230.DR_1378	Process	GO:0009987	Cellular process
+243230.DR_1538	Process	GO:0009987	Cellular process
+243230.DR_1546	Process	GO:0009987	Cellular process
+243230.DR_1571	Process	GO:0009987	Cellular process
+243230.DR_1902	Process	GO:0009987	Cellular process
+243230.DR_1913	Process	GO:0009987	Cellular process
+243230.DR_1916	Process	GO:0009987	Cellular process
+243230.DR_1982	Process	GO:0009987	Cellular process
+243230.DR_1998	Process	GO:0009987	Cellular process
+243230.DR_2069	Process	GO:0009987	Cellular process
+243230.DR_2174	Process	GO:0009987	Cellular process
+243230.DR_2242	Process	GO:0009987	Cellular process
+243230.DR_2255	Process	GO:0009987	Cellular process
+243230.DR_2256	Process	GO:0009987	Cellular process
+243230.DR_2275	Process	GO:0009987	Cellular process
+243230.DR_2441	Process	GO:0009987	Cellular process
+243230.DR_A0145	Process	GO:0009987	Cellular process
+243230.DR_A0202	Process	GO:0009987	Cellular process
+243230.DR_A0259	Process	GO:0009987	Cellular process
+243230.DR_A0275	Process	GO:0009987	Cellular process
+243230.DR_A0301	Process	GO:0009987	Cellular process
+243230.DR_A0346	Process	GO:0009987	Cellular process
+243230.DR_0070	Process	GO:0010212	Response to ionizing radiation
+243230.DR_0326	Process	GO:0010212	Response to ionizing radiation
+243230.DR_0423	Process	GO:0010212	Response to ionizing radiation
+243230.DR_A0346	Process	GO:0010212	Response to ionizing radiation
+243230.DR_0070	Process	GO:0010332	Response to gamma radiation
+243230.DR_0326	Process	GO:0010332	Response to gamma radiation
+243230.DR_0423	Process	GO:0010332	Response to gamma radiation
+243230.DR_A0346	Process	GO:0010332	Response to gamma radiation
+243230.DR_2174	Process	GO:0010467	Gene expression
+243230.DR_2574	Process	GO:0010468	Regulation of gene expression
+243230.DR_2574	Process	GO:0010556	Regulation of macromolecule biosynthetic process
+243230.DR_0561	Process	GO:0015766	Disaccharide transport
+243230.DR_0561	Process	GO:0015768	Maltose transport
+243230.DR_0561	Process	GO:0015772	Oligosaccharide transport
+243230.DR_0561	Process	GO:0015774	Polysaccharide transport
+243230.DR_1571	Process	GO:0015833	Peptide transport
+243230.DR_0189	Process	GO:0016043	Cellular component organization
+243230.DR_0906	Process	GO:0016043	Cellular component organization
+243230.DR_1913	Process	GO:0016043	Cellular component organization
+243230.DR_2275	Process	GO:0016043	Cellular component organization
+243230.DR_2174	Process	GO:0016070	RNA metabolic process
+243230.DR_0189	Process	GO:0017004	Cytochrome complex assembly
+243230.DR_2574	Process	GO:0019219	Regulation of nucleobase-containing compound metabolic process
+243230.DR_2574	Process	GO:0019222	Regulation of metabolic process
+243230.DR_1279	Process	GO:0019430	Removal of superoxide radicals
+243230.DR_1546	Process	GO:0019430	Removal of superoxide radicals
+243230.DR_1982	Process	GO:0019430	Removal of superoxide radicals
+243230.DR_A0202	Process	GO:0019430	Removal of superoxide radicals
+243230.DR_0139	Process	GO:0019538	Protein metabolic process
+243230.DR_0167	Process	GO:0019538	Protein metabolic process
+243230.DR_1378	Process	GO:0019538	Protein metabolic process
+243230.DR_2174	Process	GO:0019538	Protein metabolic process
+243230.DR_2256	Process	GO:0019637	Organophosphate metabolic process
+243230.DR_0846	Process	GO:0019725	Cellular homeostasis
+243230.DR_1208	Process	GO:0019725	Cellular homeostasis
+243230.DR_1982	Process	GO:0019725	Cellular homeostasis
+243230.DR_2242	Process	GO:0019725	Cellular homeostasis
+243230.DR_0189	Process	GO:0022607	Cellular component assembly
+243230.DR_1378	Process	GO:0030091	Protein repair
+243230.DR_0561	Process	GO:0033036	Macromolecule localization
+243230.DR_0561	Process	GO:0033037	Polysaccharide localization
+243230.DR_0070	Process	GO:0033554	Cellular response to stress
+243230.DR_0099	Process	GO:0033554	Cellular response to stress
+243230.DR_0326	Process	GO:0033554	Cellular response to stress
+243230.DR_0423	Process	GO:0033554	Cellular response to stress
+243230.DR_0596	Process	GO:0033554	Cellular response to stress
+243230.DR_0846	Process	GO:0033554	Cellular response to stress
+243230.DR_1208	Process	GO:0033554	Cellular response to stress
+243230.DR_1279	Process	GO:0033554	Cellular response to stress
+243230.DR_1546	Process	GO:0033554	Cellular response to stress
+243230.DR_1916	Process	GO:0033554	Cellular response to stress
+243230.DR_1982	Process	GO:0033554	Cellular response to stress
+243230.DR_2069	Process	GO:0033554	Cellular response to stress
+243230.DR_2242	Process	GO:0033554	Cellular response to stress
+243230.DR_2275	Process	GO:0033554	Cellular response to stress
+243230.DR_A0202	Process	GO:0033554	Cellular response to stress
+243230.DR_A0346	Process	GO:0033554	Cellular response to stress
+243230.DR_0561	Process	GO:0034219	Carbohydrate transmembrane transport
+243230.DR_A0275	Process	GO:0034220	Monoatomic ion transmembrane transport
+243230.DR_0846	Process	GO:0034599	Cellular response to oxidative stress
+243230.DR_1208	Process	GO:0034599	Cellular response to oxidative stress
+243230.DR_1279	Process	GO:0034599	Cellular response to oxidative stress
+243230.DR_1546	Process	GO:0034599	Cellular response to oxidative stress
+243230.DR_1982	Process	GO:0034599	Cellular response to oxidative stress
+243230.DR_2242	Process	GO:0034599	Cellular response to oxidative stress
+243230.DR_A0202	Process	GO:0034599	Cellular response to oxidative stress
+243230.DR_1279	Process	GO:0034614	Cellular response to reactive oxygen species
+243230.DR_1546	Process	GO:0034614	Cellular response to reactive oxygen species
+243230.DR_1982	Process	GO:0034614	Cellular response to reactive oxygen species
+243230.DR_A0202	Process	GO:0034614	Cellular response to reactive oxygen species
+243230.DR_0070	Process	GO:0042221	Response to chemical
+243230.DR_0189	Process	GO:0042221	Response to chemical
+243230.DR_0326	Process	GO:0042221	Response to chemical
+243230.DR_0423	Process	GO:0042221	Response to chemical
+243230.DR_0846	Process	GO:0042221	Response to chemical
+243230.DR_1208	Process	GO:0042221	Response to chemical
+243230.DR_1209	Process	GO:0042221	Response to chemical
+243230.DR_1279	Process	GO:0042221	Response to chemical
+243230.DR_1538	Process	GO:0042221	Response to chemical
+243230.DR_1546	Process	GO:0042221	Response to chemical
+243230.DR_1982	Process	GO:0042221	Response to chemical
+243230.DR_1998	Process	GO:0042221	Response to chemical
+243230.DR_2242	Process	GO:0042221	Response to chemical
+243230.DR_A0145	Process	GO:0042221	Response to chemical
+243230.DR_A0202	Process	GO:0042221	Response to chemical
+243230.DR_A0259	Process	GO:0042221	Response to chemical
+243230.DR_A0301	Process	GO:0042221	Response to chemical
+243230.DR_A0346	Process	GO:0042221	Response to chemical
+243230.DR_1998	Process	GO:0042542	Response to hydrogen peroxide
+243230.DR_0846	Process	GO:0042592	Homeostatic process
+243230.DR_1208	Process	GO:0042592	Homeostatic process
+243230.DR_1982	Process	GO:0042592	Homeostatic process
+243230.DR_2242	Process	GO:0042592	Homeostatic process
+243230.DR_0070	Process	GO:0042631	Cellular response to water deprivation
+243230.DR_0326	Process	GO:0042631	Cellular response to water deprivation
+243230.DR_0423	Process	GO:0042631	Cellular response to water deprivation
+243230.DR_A0346	Process	GO:0042631	Cellular response to water deprivation
+243230.DR_1998	Process	GO:0042743	Hydrogen peroxide metabolic process
+243230.DR_A0259	Process	GO:0042743	Hydrogen peroxide metabolic process
+243230.DR_1998	Process	GO:0042744	Hydrogen peroxide catabolic process
+243230.DR_A0259	Process	GO:0042744	Hydrogen peroxide catabolic process
+243230.DR_1571	Process	GO:0042886	Amide transport
+243230.DR_0561	Process	GO:0042955	Dextrin transport
+243230.DR_0561	Process	GO:0042956	Maltodextrin transmembrane transport
+243230.DR_2174	Process	GO:0043038	Amino acid activation
+243230.DR_2174	Process	GO:0043039	tRNA aminoacylation
+243230.DR_0070	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_0099	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_0139	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_0167	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_0326	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_0423	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_0596	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_0906	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_1378	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_1902	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_1913	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_1916	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_2069	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_2174	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_2275	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_A0346	Process	GO:0043170	Macromolecule metabolic process
+243230.DR_0189	Process	GO:0043933	Protein-containing complex organization
+243230.DR_0189	Process	GO:0044085	Cellular component biogenesis
+243230.DR_0070	Process	GO:0044238	Primary metabolic process
+243230.DR_0099	Process	GO:0044238	Primary metabolic process
+243230.DR_0139	Process	GO:0044238	Primary metabolic process
+243230.DR_0167	Process	GO:0044238	Primary metabolic process
+243230.DR_0326	Process	GO:0044238	Primary metabolic process
+243230.DR_0423	Process	GO:0044238	Primary metabolic process
+243230.DR_0596	Process	GO:0044238	Primary metabolic process
+243230.DR_0906	Process	GO:0044238	Primary metabolic process
+243230.DR_1378	Process	GO:0044238	Primary metabolic process
+243230.DR_1902	Process	GO:0044238	Primary metabolic process
+243230.DR_1913	Process	GO:0044238	Primary metabolic process
+243230.DR_1916	Process	GO:0044238	Primary metabolic process
+243230.DR_2069	Process	GO:0044238	Primary metabolic process
+243230.DR_2174	Process	GO:0044238	Primary metabolic process
+243230.DR_2256	Process	GO:0044238	Primary metabolic process
+243230.DR_2275	Process	GO:0044238	Primary metabolic process
+243230.DR_A0346	Process	GO:0044238	Primary metabolic process
+243230.DR_2256	Process	GO:0044281	Small molecule metabolic process
+243230.DR_0846	Process	GO:0045454	Cell redox homeostasis
+243230.DR_1208	Process	GO:0045454	Cell redox homeostasis
+243230.DR_1982	Process	GO:0045454	Cell redox homeostasis
+243230.DR_2242	Process	GO:0045454	Cell redox homeostasis
+243230.DR_2256	Process	GO:0046496	Nicotinamide nucleotide metabolic process
+243230.DR_2574	Process	GO:0050789	Regulation of biological process
+243230.DR_2574	Process	GO:0050794	Regulation of cellular process
+243230.DR_0070	Process	GO:0050896	Response to stimulus
+243230.DR_0099	Process	GO:0050896	Response to stimulus
+243230.DR_0189	Process	GO:0050896	Response to stimulus
+243230.DR_0326	Process	GO:0050896	Response to stimulus
+243230.DR_0423	Process	GO:0050896	Response to stimulus
+243230.DR_0596	Process	GO:0050896	Response to stimulus
+243230.DR_0846	Process	GO:0050896	Response to stimulus
+243230.DR_1208	Process	GO:0050896	Response to stimulus
+243230.DR_1209	Process	GO:0050896	Response to stimulus
+243230.DR_1279	Process	GO:0050896	Response to stimulus
+243230.DR_1378	Process	GO:0050896	Response to stimulus
+243230.DR_1538	Process	GO:0050896	Response to stimulus
+243230.DR_1546	Process	GO:0050896	Response to stimulus
+243230.DR_1857	Process	GO:0050896	Response to stimulus
+243230.DR_1916	Process	GO:0050896	Response to stimulus
+243230.DR_1982	Process	GO:0050896	Response to stimulus
+243230.DR_1998	Process	GO:0050896	Response to stimulus
+243230.DR_2069	Process	GO:0050896	Response to stimulus
+243230.DR_2242	Process	GO:0050896	Response to stimulus
+243230.DR_2275	Process	GO:0050896	Response to stimulus
+243230.DR_A0145	Process	GO:0050896	Response to stimulus
+243230.DR_A0202	Process	GO:0050896	Response to stimulus
+243230.DR_A0259	Process	GO:0050896	Response to stimulus
+243230.DR_A0301	Process	GO:0050896	Response to stimulus
+243230.DR_A0346	Process	GO:0050896	Response to stimulus
+243230.DR_2256	Process	GO:0051156	Glucose 6-phosphate metabolic process
+243230.DR_0561	Process	GO:0051179	Localization
+243230.DR_1571	Process	GO:0051179	Localization
+243230.DR_A0275	Process	GO:0051179	Localization
+243230.DR_0561	Process	GO:0051234	Establishment of localization
+243230.DR_1571	Process	GO:0051234	Establishment of localization
+243230.DR_A0275	Process	GO:0051234	Establishment of localization
+243230.DR_2574	Process	GO:0051252	Regulation of RNA metabolic process
+243230.DR_0906	Process	GO:0051276	Chromosome organization
+243230.DR_1913	Process	GO:0051276	Chromosome organization
+243230.DR_2275	Process	GO:0051276	Chromosome organization
+243230.DR_0070	Process	GO:0051716	Cellular response to stimulus
+243230.DR_0099	Process	GO:0051716	Cellular response to stimulus
+243230.DR_0189	Process	GO:0051716	Cellular response to stimulus
+243230.DR_0326	Process	GO:0051716	Cellular response to stimulus
+243230.DR_0423	Process	GO:0051716	Cellular response to stimulus
+243230.DR_0596	Process	GO:0051716	Cellular response to stimulus
+243230.DR_0846	Process	GO:0051716	Cellular response to stimulus
+243230.DR_1208	Process	GO:0051716	Cellular response to stimulus
+243230.DR_1209	Process	GO:0051716	Cellular response to stimulus
+243230.DR_1279	Process	GO:0051716	Cellular response to stimulus
+243230.DR_1538	Process	GO:0051716	Cellular response to stimulus
+243230.DR_1546	Process	GO:0051716	Cellular response to stimulus
+243230.DR_1916	Process	GO:0051716	Cellular response to stimulus
+243230.DR_1982	Process	GO:0051716	Cellular response to stimulus
+243230.DR_1998	Process	GO:0051716	Cellular response to stimulus
+243230.DR_2069	Process	GO:0051716	Cellular response to stimulus
+243230.DR_2242	Process	GO:0051716	Cellular response to stimulus
+243230.DR_2275	Process	GO:0051716	Cellular response to stimulus
+243230.DR_A0145	Process	GO:0051716	Cellular response to stimulus
+243230.DR_A0202	Process	GO:0051716	Cellular response to stimulus
+243230.DR_A0259	Process	GO:0051716	Cellular response to stimulus
+243230.DR_A0301	Process	GO:0051716	Cellular response to stimulus
+243230.DR_A0346	Process	GO:0051716	Cellular response to stimulus
+243230.DR_0561	Process	GO:0055085	Transmembrane transport
+243230.DR_1571	Process	GO:0055085	Transmembrane transport
+243230.DR_A0275	Process	GO:0055085	Transmembrane transport
+243230.DR_2256	Process	GO:0055086	Nucleobase-containing small molecule metabolic process
+243230.DR_2574	Process	GO:0060255	Regulation of macromolecule metabolic process
+243230.DR_0846	Process	GO:0062197	Cellular response to chemical stress
+243230.DR_1208	Process	GO:0062197	Cellular response to chemical stress
+243230.DR_1279	Process	GO:0062197	Cellular response to chemical stress
+243230.DR_1546	Process	GO:0062197	Cellular response to chemical stress
+243230.DR_1982	Process	GO:0062197	Cellular response to chemical stress
+243230.DR_2242	Process	GO:0062197	Cellular response to chemical stress
+243230.DR_A0202	Process	GO:0062197	Cellular response to chemical stress
+243230.DR_0189	Process	GO:0065003	Protein-containing complex assembly
+243230.DR_2174	Process	GO:0065007	Biological regulation
+243230.DR_2574	Process	GO:0065007	Biological regulation
+243230.DR_2174	Process	GO:0065008	Regulation of biological quality
+243230.DR_0070	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_0189	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_0326	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_0423	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_0846	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_1208	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_1209	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_1279	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_1538	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_1546	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_1982	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_1998	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_2242	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_A0145	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_A0202	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_A0259	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_A0301	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_A0346	Process	GO:0070887	Cellular response to chemical stimulus
+243230.DR_0906	Process	GO:0071103	DNA conformation change
+243230.DR_1913	Process	GO:0071103	DNA conformation change
+243230.DR_0070	Process	GO:0071214	Cellular response to abiotic stimulus
+243230.DR_0326	Process	GO:0071214	Cellular response to abiotic stimulus
+243230.DR_0423	Process	GO:0071214	Cellular response to abiotic stimulus
+243230.DR_A0346	Process	GO:0071214	Cellular response to abiotic stimulus
+243230.DR_0070	Process	GO:0071229	Cellular response to acid chemical
+243230.DR_0326	Process	GO:0071229	Cellular response to acid chemical
+243230.DR_0423	Process	GO:0071229	Cellular response to acid chemical
+243230.DR_A0346	Process	GO:0071229	Cellular response to acid chemical
+243230.DR_1279	Process	GO:0071450	Cellular response to oxygen radical
+243230.DR_1546	Process	GO:0071450	Cellular response to oxygen radical
+243230.DR_1982	Process	GO:0071450	Cellular response to oxygen radical
+243230.DR_A0202	Process	GO:0071450	Cellular response to oxygen radical
+243230.DR_1279	Process	GO:0071451	Cellular response to superoxide
+243230.DR_1546	Process	GO:0071451	Cellular response to superoxide
+243230.DR_1982	Process	GO:0071451	Cellular response to superoxide
+243230.DR_A0202	Process	GO:0071451	Cellular response to superoxide
+243230.DR_0070	Process	GO:0071462	Cellular response to water stimulus
+243230.DR_0326	Process	GO:0071462	Cellular response to water stimulus
+243230.DR_0423	Process	GO:0071462	Cellular response to water stimulus
+243230.DR_A0346	Process	GO:0071462	Cellular response to water stimulus
+243230.DR_0070	Process	GO:0071465	Cellular response to desiccation
+243230.DR_0326	Process	GO:0071465	Cellular response to desiccation
+243230.DR_0423	Process	GO:0071465	Cellular response to desiccation
+243230.DR_A0346	Process	GO:0071465	Cellular response to desiccation
+243230.DR_0070	Process	GO:0071478	Cellular response to radiation
+243230.DR_0326	Process	GO:0071478	Cellular response to radiation
+243230.DR_0423	Process	GO:0071478	Cellular response to radiation
+243230.DR_A0346	Process	GO:0071478	Cellular response to radiation
+243230.DR_0070	Process	GO:0071479	Cellular response to ionizing radiation
+243230.DR_0326	Process	GO:0071479	Cellular response to ionizing radiation
+243230.DR_0423	Process	GO:0071479	Cellular response to ionizing radiation
+243230.DR_A0346	Process	GO:0071479	Cellular response to ionizing radiation
+243230.DR_0070	Process	GO:0071480	Cellular response to gamma radiation
+243230.DR_0326	Process	GO:0071480	Cellular response to gamma radiation
+243230.DR_0423	Process	GO:0071480	Cellular response to gamma radiation
+243230.DR_A0346	Process	GO:0071480	Cellular response to gamma radiation
+243230.DR_1571	Process	GO:0071705	Nitrogen compound transport
+243230.DR_0189	Process	GO:0071840	Cellular component organization or biogenesis
+243230.DR_0906	Process	GO:0071840	Cellular component organization or biogenesis
+243230.DR_1913	Process	GO:0071840	Cellular component organization or biogenesis
+243230.DR_2275	Process	GO:0071840	Cellular component organization or biogenesis
+243230.DR_2256	Process	GO:0072521	Purine-containing compound metabolic process
+243230.DR_2256	Process	GO:0072524	Pyridine-containing compound metabolic process
+243230.DR_1279	Process	GO:0072593	Reactive oxygen species metabolic process
+243230.DR_1546	Process	GO:0072593	Reactive oxygen species metabolic process
+243230.DR_1982	Process	GO:0072593	Reactive oxygen species metabolic process
+243230.DR_1998	Process	GO:0072593	Reactive oxygen species metabolic process
+243230.DR_A0202	Process	GO:0072593	Reactive oxygen species metabolic process
+243230.DR_A0259	Process	GO:0072593	Reactive oxygen species metabolic process
+243230.DR_2574	Process	GO:0080090	Regulation of primary metabolic process
+243230.DR_0070	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_0099	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_0326	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_0423	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_0596	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_0906	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_1902	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_1913	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_1916	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_2069	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_2174	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_2275	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_A0346	Process	GO:0090304	Nucleic acid metabolic process
+243230.DR_0189	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_0846	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_1208	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_1209	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_1279	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_1538	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_1546	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_1982	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_1998	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_2242	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_A0145	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_A0202	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_A0259	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_A0301	Process	GO:0097237	Cellular response to toxic substance
+243230.DR_A0275	Process	GO:0098655	Monoatomic cation transmembrane transport
+243230.DR_A0275	Process	GO:0098660	Inorganic ion transmembrane transport
+243230.DR_A0275	Process	GO:0098662	Inorganic cation transmembrane transport
+243230.DR_0189	Process	GO:0098754	Detoxification
+243230.DR_0846	Process	GO:0098754	Detoxification
+243230.DR_1208	Process	GO:0098754	Detoxification
+243230.DR_1209	Process	GO:0098754	Detoxification
+243230.DR_1279	Process	GO:0098754	Detoxification
+243230.DR_1538	Process	GO:0098754	Detoxification
+243230.DR_1546	Process	GO:0098754	Detoxification
+243230.DR_1982	Process	GO:0098754	Detoxification
+243230.DR_1998	Process	GO:0098754	Detoxification
+243230.DR_2242	Process	GO:0098754	Detoxification
+243230.DR_A0145	Process	GO:0098754	Detoxification
+243230.DR_A0202	Process	GO:0098754	Detoxification
+243230.DR_A0259	Process	GO:0098754	Detoxification
+243230.DR_A0301	Process	GO:0098754	Detoxification
+243230.DR_0189	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_0846	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_1208	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_1209	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_1279	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_1538	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_1546	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_1982	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_1998	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_2242	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_A0145	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_A0202	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_A0259	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_A0301	Process	GO:0098869	Cellular oxidant detoxification
+243230.DR_0070	Process	GO:0104004	Cellular response to environmental stimulus
+243230.DR_0326	Process	GO:0104004	Cellular response to environmental stimulus
+243230.DR_0423	Process	GO:0104004	Cellular response to environmental stimulus
+243230.DR_A0346	Process	GO:0104004	Cellular response to environmental stimulus
+243230.DR_2174	Process	GO:0106074	aminoacyl-tRNA metabolism involved in translational fidelity
+243230.DR_2256	Process	GO:1901135	Carbohydrate derivative metabolic process
+243230.DR_0070	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_0326	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_0423	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_1279	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_1546	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_1982	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_1998	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_A0202	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_A0346	Process	GO:1901700	Response to oxygen-containing compound
+243230.DR_0070	Process	GO:1901701	Cellular response to oxygen-containing compound
+243230.DR_0326	Process	GO:1901701	Cellular response to oxygen-containing compound
+243230.DR_0423	Process	GO:1901701	Cellular response to oxygen-containing compound
+243230.DR_1279	Process	GO:1901701	Cellular response to oxygen-containing compound
+243230.DR_1546	Process	GO:1901701	Cellular response to oxygen-containing compound
+243230.DR_1982	Process	GO:1901701	Cellular response to oxygen-containing compound
+243230.DR_A0202	Process	GO:1901701	Cellular response to oxygen-containing compound
+243230.DR_A0346	Process	GO:1901701	Cellular response to oxygen-containing compound
+243230.DR_A0275	Process	GO:1902600	Proton transmembrane transport
+243230.DR_0189	Process	GO:1990748	Cellular detoxification
+243230.DR_0846	Process	GO:1990748	Cellular detoxification
+243230.DR_1208	Process	GO:1990748	Cellular detoxification
+243230.DR_1209	Process	GO:1990748	Cellular detoxification
+243230.DR_1279	Process	GO:1990748	Cellular detoxification
+243230.DR_1538	Process	GO:1990748	Cellular detoxification
+243230.DR_1546	Process	GO:1990748	Cellular detoxification
+243230.DR_1982	Process	GO:1990748	Cellular detoxification
+243230.DR_1998	Process	GO:1990748	Cellular detoxification
+243230.DR_2242	Process	GO:1990748	Cellular detoxification
+243230.DR_A0145	Process	GO:1990748	Cellular detoxification
+243230.DR_A0202	Process	GO:1990748	Cellular detoxification
+243230.DR_A0259	Process	GO:1990748	Cellular detoxification
+243230.DR_A0301	Process	GO:1990748	Cellular detoxification
+243230.DR_2574	Process	GO:2001141	Regulation of RNA biosynthetic process
+243230.DR_A0346	Process	GO:0006303	Double-strand break repair via nonhomologous end joining
+243230.DR_2174	Process	GO:0006429	leucyl-tRNA aminoacylation
+243230.DR_0070	Process	GO:0045002	Double-strand break repair via single-strand annealing
+243230.DR_0099	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_0139	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_0189	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_0217	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_0596	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_0846	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_0906	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1208	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1209	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1279	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1378	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1538	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1857	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1913	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1982	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_1998	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_2069	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_2174	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_2242	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_2255	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_2256	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_2275	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_2441	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_2574	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_A0145	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_A0259	Component	GO:0005622	Intracellular anatomical structure
+243230.DR_0906	Component	GO:0005694	Chromosome
+243230.DR_1913	Component	GO:0005694	Chromosome
+243230.DR_0099	Component	GO:0005737	Cytoplasm
+243230.DR_0139	Component	GO:0005737	Cytoplasm
+243230.DR_0189	Component	GO:0005737	Cytoplasm
+243230.DR_0217	Component	GO:0005737	Cytoplasm
+243230.DR_0596	Component	GO:0005737	Cytoplasm
+243230.DR_0846	Component	GO:0005737	Cytoplasm
+243230.DR_1208	Component	GO:0005737	Cytoplasm
+243230.DR_1209	Component	GO:0005737	Cytoplasm
+243230.DR_1279	Component	GO:0005737	Cytoplasm
+243230.DR_1378	Component	GO:0005737	Cytoplasm
+243230.DR_1538	Component	GO:0005737	Cytoplasm
+243230.DR_1857	Component	GO:0005737	Cytoplasm
+243230.DR_1913	Component	GO:0005737	Cytoplasm
+243230.DR_1982	Component	GO:0005737	Cytoplasm
+243230.DR_1998	Component	GO:0005737	Cytoplasm
+243230.DR_2069	Component	GO:0005737	Cytoplasm
+243230.DR_2174	Component	GO:0005737	Cytoplasm
+243230.DR_2242	Component	GO:0005737	Cytoplasm
+243230.DR_2255	Component	GO:0005737	Cytoplasm
+243230.DR_2256	Component	GO:0005737	Cytoplasm
+243230.DR_2275	Component	GO:0005737	Cytoplasm
+243230.DR_2441	Component	GO:0005737	Cytoplasm
+243230.DR_2574	Component	GO:0005737	Cytoplasm
+243230.DR_A0145	Component	GO:0005737	Cytoplasm
+243230.DR_A0259	Component	GO:0005737	Cytoplasm
+243230.DR_2069	Component	GO:0005829	Cytosol
+243230.DR_2174	Component	GO:0005829	Cytosol
+243230.DR_2242	Component	GO:0005829	Cytosol
+243230.DR_2256	Component	GO:0005829	Cytosol
+243230.DR_2574	Component	GO:0005829	Cytosol
+243230.DR_A0145	Component	GO:0005829	Cytosol
+243230.DR_0561	Component	GO:0005886	Plasma membrane
+243230.DR_1297	Component	GO:0005886	Plasma membrane
+243230.DR_1546	Component	GO:0005886	Plasma membrane
+243230.DR_1571	Component	GO:0005886	Plasma membrane
+243230.DR_A0202	Component	GO:0005886	Plasma membrane
+243230.DR_A0275	Component	GO:0005886	Plasma membrane
+243230.DR_0099	Component	GO:0009295	Nucleoid
+243230.DR_0596	Component	GO:0009379	Holliday junction helicase complex
+243230.DR_2275	Component	GO:0009380	Excinuclease repair complex
+243230.DR_0561	Component	GO:0016020	Membrane
+243230.DR_1143	Component	GO:0016020	Membrane
+243230.DR_1297	Component	GO:0016020	Membrane
+243230.DR_1546	Component	GO:0016020	Membrane
+243230.DR_1571	Component	GO:0016020	Membrane
+243230.DR_A0202	Component	GO:0016020	Membrane
+243230.DR_A0275	Component	GO:0016020	Membrane
+243230.DR_0561	Component	GO:0032991	Protein-containing complex
+243230.DR_0596	Component	GO:0032991	Protein-containing complex
+243230.DR_1571	Component	GO:0032991	Protein-containing complex
+243230.DR_1902	Component	GO:0032991	Protein-containing complex
+243230.DR_1913	Component	GO:0032991	Protein-containing complex
+243230.DR_2275	Component	GO:0032991	Protein-containing complex
+243230.DR_0596	Component	GO:0033202	DNA helicase complex
+243230.DR_1571	Component	GO:0042597	Periplasmic space
+243230.DR_0561	Component	GO:0043190	ATP-binding cassette (ABC) transporter complex
+243230.DR_1571	Component	GO:0043190	ATP-binding cassette (ABC) transporter complex
+243230.DR_0906	Component	GO:0043226	Organelle
+243230.DR_1913	Component	GO:0043226	Organelle
+243230.DR_0906	Component	GO:0043228	Membraneless organelle
+243230.DR_1913	Component	GO:0043228	Membraneless organelle
+243230.DR_0906	Component	GO:0043229	Intracellular organelle
+243230.DR_1913	Component	GO:0043229	Intracellular organelle
+243230.DR_0906	Component	GO:0043232	Intracellular membraneless organelle
+243230.DR_1913	Component	GO:0043232	Intracellular membraneless organelle
+243230.DR_0596	Component	GO:0048476	Holliday junction resolvase complex
+243230.DR_0561	Component	GO:0055052	ATP-binding cassette (ABC) transporter complex, substrate-binding subunit-containing
+243230.DR_0561	Component	GO:0071944	Cell periphery
+243230.DR_1297	Component	GO:0071944	Cell periphery
+243230.DR_1546	Component	GO:0071944	Cell periphery
+243230.DR_1571	Component	GO:0071944	Cell periphery
+243230.DR_A0202	Component	GO:0071944	Cell periphery
+243230.DR_A0275	Component	GO:0071944	Cell periphery
+243230.DR_0561	Component	GO:0098533	ATPase dependent transmembrane transport complex
+243230.DR_1571	Component	GO:0098533	ATPase dependent transmembrane transport complex
+243230.DR_0561	Component	GO:0098796	Membrane protein complex
+243230.DR_1571	Component	GO:0098796	Membrane protein complex
+243230.DR_0561	Component	GO:0098797	Plasma membrane protein complex
+243230.DR_1571	Component	GO:0098797	Plasma membrane protein complex
+243230.DR_0099	Component	GO:0110165	Cellular anatomical structure
+243230.DR_0139	Component	GO:0110165	Cellular anatomical structure
+243230.DR_0189	Component	GO:0110165	Cellular anatomical structure
+243230.DR_0217	Component	GO:0110165	Cellular anatomical structure
+243230.DR_0561	Component	GO:0110165	Cellular anatomical structure
+243230.DR_0596	Component	GO:0110165	Cellular anatomical structure
+243230.DR_0846	Component	GO:0110165	Cellular anatomical structure
+243230.DR_0906	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1143	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1208	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1209	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1279	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1297	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1378	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1538	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1546	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1571	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1857	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1913	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1916	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1982	Component	GO:0110165	Cellular anatomical structure
+243230.DR_1998	Component	GO:0110165	Cellular anatomical structure
+243230.DR_2069	Component	GO:0110165	Cellular anatomical structure
+243230.DR_2174	Component	GO:0110165	Cellular anatomical structure
+243230.DR_2242	Component	GO:0110165	Cellular anatomical structure
+243230.DR_2255	Component	GO:0110165	Cellular anatomical structure
+243230.DR_2256	Component	GO:0110165	Cellular anatomical structure
+243230.DR_2275	Component	GO:0110165	Cellular anatomical structure
+243230.DR_2441	Component	GO:0110165	Cellular anatomical structure
+243230.DR_2574	Component	GO:0110165	Cellular anatomical structure
+243230.DR_A0145	Component	GO:0110165	Cellular anatomical structure
+243230.DR_A0202	Component	GO:0110165	Cellular anatomical structure
+243230.DR_A0259	Component	GO:0110165	Cellular anatomical structure
+243230.DR_A0275	Component	GO:0110165	Cellular anatomical structure
+243230.DR_A0301	Component	GO:0110165	Cellular anatomical structure
+243230.DR_0596	Component	GO:0140535	Intracellular protein-containing complex
+243230.DR_1902	Component	GO:0140535	Intracellular protein-containing complex
+243230.DR_2275	Component	GO:0140535	Intracellular protein-containing complex
+243230.DR_0596	Component	GO:1902494	Catalytic complex
+243230.DR_1902	Component	GO:1902494	Catalytic complex
+243230.DR_1913	Component	GO:1902494	Catalytic complex
+243230.DR_2275	Component	GO:1902494	Catalytic complex
+243230.DR_0561	Component	GO:1902495	Transmembrane transporter complex
+243230.DR_1571	Component	GO:1902495	Transmembrane transporter complex
+243230.DR_0596	Component	GO:1905347	Endodeoxyribonuclease complex
+243230.DR_2275	Component	GO:1905347	Endodeoxyribonuclease complex
+243230.DR_0596	Component	GO:1905348	Endonuclease complex
+243230.DR_2275	Component	GO:1905348	Endonuclease complex
+243230.DR_0561	Component	GO:1990351	Transporter complex
+243230.DR_1571	Component	GO:1990351	Transporter complex
+243230.DR_2275	Component	GO:1990391	DNA repair complex
+243230.DR_1913	Component	GO:0009330	DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) complex
+243230.DR_1902	Component	GO:0009338	Exodeoxyribonuclease V complex
+243230.DR_0139	Function	GO:0000166	Nucleotide binding
+243230.DR_0596	Function	GO:0000166	Nucleotide binding
+243230.DR_0906	Function	GO:0000166	Nucleotide binding
+243230.DR_1902	Function	GO:0000166	Nucleotide binding
+243230.DR_1913	Function	GO:0000166	Nucleotide binding
+243230.DR_1916	Function	GO:0000166	Nucleotide binding
+243230.DR_1982	Function	GO:0000166	Nucleotide binding
+243230.DR_2174	Function	GO:0000166	Nucleotide binding
+243230.DR_2275	Function	GO:0000166	Nucleotide binding
+243230.DR_0596	Function	GO:0000217	DNA secondary structure binding
+243230.DR_0596	Function	GO:0000400	Four-way junction DNA binding
+243230.DR_2174	Function	GO:0002161	aminoacyl-tRNA deacylase activity
+243230.DR_0070	Function	GO:0003676	Nucleic acid binding
+243230.DR_0099	Function	GO:0003676	Nucleic acid binding
+243230.DR_0167	Function	GO:0003676	Nucleic acid binding
+243230.DR_0423	Function	GO:0003676	Nucleic acid binding
+243230.DR_0596	Function	GO:0003676	Nucleic acid binding
+243230.DR_0906	Function	GO:0003676	Nucleic acid binding
+243230.DR_1902	Function	GO:0003676	Nucleic acid binding
+243230.DR_1913	Function	GO:0003676	Nucleic acid binding
+243230.DR_1916	Function	GO:0003676	Nucleic acid binding
+243230.DR_2275	Function	GO:0003676	Nucleic acid binding
+243230.DR_2574	Function	GO:0003676	Nucleic acid binding
+243230.DR_A0346	Function	GO:0003676	Nucleic acid binding
+243230.DR_0070	Function	GO:0003677	DNA binding
+243230.DR_0099	Function	GO:0003677	DNA binding
+243230.DR_0167	Function	GO:0003677	DNA binding
+243230.DR_0423	Function	GO:0003677	DNA binding
+243230.DR_0596	Function	GO:0003677	DNA binding
+243230.DR_0906	Function	GO:0003677	DNA binding
+243230.DR_1902	Function	GO:0003677	DNA binding
+243230.DR_1913	Function	GO:0003677	DNA binding
+243230.DR_1916	Function	GO:0003677	DNA binding
+243230.DR_2275	Function	GO:0003677	DNA binding
+243230.DR_2574	Function	GO:0003677	DNA binding
+243230.DR_A0346	Function	GO:0003677	DNA binding
+243230.DR_0596	Function	GO:0003678	DNA helicase activity
+243230.DR_1902	Function	GO:0003678	DNA helicase activity
+243230.DR_1916	Function	GO:0003678	DNA helicase activity
+243230.DR_A0346	Function	GO:0003684	Damaged DNA binding
+243230.DR_0070	Function	GO:0003690	Double-stranded DNA binding
+243230.DR_A0346	Function	GO:0003690	Double-stranded DNA binding
+243230.DR_0070	Function	GO:0003697	Single-stranded DNA binding
+243230.DR_0099	Function	GO:0003697	Single-stranded DNA binding
+243230.DR_A0346	Function	GO:0003697	Single-stranded DNA binding
+243230.DR_2574	Function	GO:0003700	DNA-binding transcription factor activity
+243230.DR_0139	Function	GO:0003824	Catalytic activity
+243230.DR_0167	Function	GO:0003824	Catalytic activity
+243230.DR_0189	Function	GO:0003824	Catalytic activity
+243230.DR_0217	Function	GO:0003824	Catalytic activity
+243230.DR_0596	Function	GO:0003824	Catalytic activity
+243230.DR_0846	Function	GO:0003824	Catalytic activity
+243230.DR_0906	Function	GO:0003824	Catalytic activity
+243230.DR_1143	Function	GO:0003824	Catalytic activity
+243230.DR_1208	Function	GO:0003824	Catalytic activity
+243230.DR_1209	Function	GO:0003824	Catalytic activity
+243230.DR_1279	Function	GO:0003824	Catalytic activity
+243230.DR_1378	Function	GO:0003824	Catalytic activity
+243230.DR_1538	Function	GO:0003824	Catalytic activity
+243230.DR_1546	Function	GO:0003824	Catalytic activity
+243230.DR_1857	Function	GO:0003824	Catalytic activity
+243230.DR_1902	Function	GO:0003824	Catalytic activity
+243230.DR_1913	Function	GO:0003824	Catalytic activity
+243230.DR_1916	Function	GO:0003824	Catalytic activity
+243230.DR_1982	Function	GO:0003824	Catalytic activity
+243230.DR_1998	Function	GO:0003824	Catalytic activity
+243230.DR_2069	Function	GO:0003824	Catalytic activity
+243230.DR_2174	Function	GO:0003824	Catalytic activity
+243230.DR_2242	Function	GO:0003824	Catalytic activity
+243230.DR_2255	Function	GO:0003824	Catalytic activity
+243230.DR_2256	Function	GO:0003824	Catalytic activity
+243230.DR_2275	Function	GO:0003824	Catalytic activity
+243230.DR_2441	Function	GO:0003824	Catalytic activity
+243230.DR_A0145	Function	GO:0003824	Catalytic activity
+243230.DR_A0202	Function	GO:0003824	Catalytic activity
+243230.DR_A0259	Function	GO:0003824	Catalytic activity
+243230.DR_A0301	Function	GO:0003824	Catalytic activity
+243230.DR_0906	Function	GO:0003916	DNA topoisomerase activity
+243230.DR_1913	Function	GO:0003916	DNA topoisomerase activity
+243230.DR_0906	Function	GO:0003918	DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) activity
+243230.DR_1913	Function	GO:0003918	DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) activity
+243230.DR_0139	Function	GO:0003924	GTPase activity
+243230.DR_1998	Function	GO:0004096	Catalase activity
+243230.DR_A0259	Function	GO:0004096	Catalase activity
+243230.DR_0596	Function	GO:0004386	Helicase activity
+243230.DR_1902	Function	GO:0004386	Helicase activity
+243230.DR_1916	Function	GO:0004386	Helicase activity
+243230.DR_2275	Function	GO:0004518	Nuclease activity
+243230.DR_2275	Function	GO:0004519	Endonuclease activity
+243230.DR_2275	Function	GO:0004520	DNA endonuclease activity
+243230.DR_2275	Function	GO:0004536	DNA nuclease activity
+243230.DR_0846	Function	GO:0004601	Peroxidase activity
+243230.DR_1208	Function	GO:0004601	Peroxidase activity
+243230.DR_1209	Function	GO:0004601	Peroxidase activity
+243230.DR_1538	Function	GO:0004601	Peroxidase activity
+243230.DR_1857	Function	GO:0004601	Peroxidase activity
+243230.DR_1998	Function	GO:0004601	Peroxidase activity
+243230.DR_2242	Function	GO:0004601	Peroxidase activity
+243230.DR_A0145	Function	GO:0004601	Peroxidase activity
+243230.DR_A0259	Function	GO:0004601	Peroxidase activity
+243230.DR_A0301	Function	GO:0004601	Peroxidase activity
+243230.DR_1279	Function	GO:0004784	Superoxide dismutase activity
+243230.DR_1546	Function	GO:0004784	Superoxide dismutase activity
+243230.DR_A0202	Function	GO:0004784	Superoxide dismutase activity
+243230.DR_1982	Function	GO:0004791	Thioredoxin-disulfide reductase (NADPH) activity
+243230.DR_0217	Function	GO:0004792	Thiosulfate-cyanide sulfurtransferase activity
+243230.DR_2174	Function	GO:0004812	aminoacyl-tRNA ligase activity
+243230.DR_0561	Function	GO:0005215	Transporter activity
+243230.DR_1571	Function	GO:0005215	Transporter activity
+243230.DR_0070	Function	GO:0005488	Binding
+243230.DR_0099	Function	GO:0005488	Binding
+243230.DR_0139	Function	GO:0005488	Binding
+243230.DR_0167	Function	GO:0005488	Binding
+243230.DR_0423	Function	GO:0005488	Binding
+243230.DR_0561	Function	GO:0005488	Binding
+243230.DR_0596	Function	GO:0005488	Binding
+243230.DR_0906	Function	GO:0005488	Binding
+243230.DR_1279	Function	GO:0005488	Binding
+243230.DR_1546	Function	GO:0005488	Binding
+243230.DR_1902	Function	GO:0005488	Binding
+243230.DR_1913	Function	GO:0005488	Binding
+243230.DR_1916	Function	GO:0005488	Binding
+243230.DR_1982	Function	GO:0005488	Binding
+243230.DR_1998	Function	GO:0005488	Binding
+243230.DR_2069	Function	GO:0005488	Binding
+243230.DR_2174	Function	GO:0005488	Binding
+243230.DR_2256	Function	GO:0005488	Binding
+243230.DR_2275	Function	GO:0005488	Binding
+243230.DR_2574	Function	GO:0005488	Binding
+243230.DR_A0145	Function	GO:0005488	Binding
+243230.DR_A0202	Function	GO:0005488	Binding
+243230.DR_A0259	Function	GO:0005488	Binding
+243230.DR_A0275	Function	GO:0005488	Binding
+243230.DR_A0301	Function	GO:0005488	Binding
+243230.DR_A0346	Function	GO:0005488	Binding
+243230.DR_1546	Function	GO:0005507	Copper ion binding
+243230.DR_A0202	Function	GO:0005507	Copper ion binding
+243230.DR_0596	Function	GO:0005524	ATP binding
+243230.DR_0906	Function	GO:0005524	ATP binding
+243230.DR_1902	Function	GO:0005524	ATP binding
+243230.DR_1913	Function	GO:0005524	ATP binding
+243230.DR_1916	Function	GO:0005524	ATP binding
+243230.DR_2174	Function	GO:0005524	ATP binding
+243230.DR_2275	Function	GO:0005524	ATP binding
+243230.DR_0139	Function	GO:0005525	GTP binding
+243230.DR_0099	Function	GO:0008047	Enzyme activator activity
+243230.DR_2255	Function	GO:0008080	N-acetyltransferase activity
+243230.DR_0596	Function	GO:0008094	ATP-dependent activity, acting on DNA
+243230.DR_0906	Function	GO:0008094	ATP-dependent activity, acting on DNA
+243230.DR_1902	Function	GO:0008094	ATP-dependent activity, acting on DNA
+243230.DR_1913	Function	GO:0008094	ATP-dependent activity, acting on DNA
+243230.DR_1916	Function	GO:0008094	ATP-dependent activity, acting on DNA
+243230.DR_0167	Function	GO:0008233	Peptidase activity
+243230.DR_0167	Function	GO:0008237	Metallopeptidase activity
+243230.DR_0846	Function	GO:0008379	Thioredoxin peroxidase activity
+243230.DR_1208	Function	GO:0008379	Thioredoxin peroxidase activity
+243230.DR_2242	Function	GO:0008379	Thioredoxin peroxidase activity
+243230.DR_A0275	Function	GO:0009055	Electron transfer activity
+243230.DR_A0301	Function	GO:0009055	Electron transfer activity
+243230.DR_0596	Function	GO:0009378	Four-way junction helicase activity
+243230.DR_2275	Function	GO:0009381	Excinuclease ABC activity
+243230.DR_1982	Function	GO:0015035	Protein-disulfide reductase activity
+243230.DR_1982	Function	GO:0015036	Disulfide oxidoreductase activity
+243230.DR_0561	Function	GO:0015144	Carbohydrate transmembrane transporter activity
+243230.DR_0189	Function	GO:0016209	Antioxidant activity
+243230.DR_0846	Function	GO:0016209	Antioxidant activity
+243230.DR_1208	Function	GO:0016209	Antioxidant activity
+243230.DR_1209	Function	GO:0016209	Antioxidant activity
+243230.DR_1279	Function	GO:0016209	Antioxidant activity
+243230.DR_1538	Function	GO:0016209	Antioxidant activity
+243230.DR_1546	Function	GO:0016209	Antioxidant activity
+243230.DR_1857	Function	GO:0016209	Antioxidant activity
+243230.DR_1982	Function	GO:0016209	Antioxidant activity
+243230.DR_1998	Function	GO:0016209	Antioxidant activity
+243230.DR_2242	Function	GO:0016209	Antioxidant activity
+243230.DR_A0145	Function	GO:0016209	Antioxidant activity
+243230.DR_A0202	Function	GO:0016209	Antioxidant activity
+243230.DR_A0259	Function	GO:0016209	Antioxidant activity
+243230.DR_A0301	Function	GO:0016209	Antioxidant activity
+243230.DR_2255	Function	GO:0016407	Acetyltransferase activity
+243230.DR_2255	Function	GO:0016410	N-acyltransferase activity
+243230.DR_0139	Function	GO:0016462	Pyrophosphatase activity
+243230.DR_0596	Function	GO:0016462	Pyrophosphatase activity
+243230.DR_1902	Function	GO:0016462	Pyrophosphatase activity
+243230.DR_1916	Function	GO:0016462	Pyrophosphatase activity
+243230.DR_2275	Function	GO:0016462	Pyrophosphatase activity
+243230.DR_0189	Function	GO:0016491	Oxidoreductase activity
+243230.DR_0846	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1208	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1209	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1279	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1378	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1538	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1546	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1857	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1982	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1998	Function	GO:0016491	Oxidoreductase activity
+243230.DR_2242	Function	GO:0016491	Oxidoreductase activity
+243230.DR_A0145	Function	GO:0016491	Oxidoreductase activity
+243230.DR_A0202	Function	GO:0016491	Oxidoreductase activity
+243230.DR_A0259	Function	GO:0016491	Oxidoreductase activity
+243230.DR_A0301	Function	GO:0016491	Oxidoreductase activity
+243230.DR_1378	Function	GO:0016667	Oxidoreductase activity, acting on a sulfur group of donors
+243230.DR_1982	Function	GO:0016667	Oxidoreductase activity, acting on a sulfur group of donors
+243230.DR_1982	Function	GO:0016668	Oxidoreductase activity, acting on a sulfur group of donors, NAD(P) as acceptor
+243230.DR_1378	Function	GO:0016671	Oxidoreductase activity, acting on a sulfur group of donors, disulfide as acceptor
+243230.DR_0846	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_1208	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_1209	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_1538	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_1857	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_1998	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_2242	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_A0145	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_A0259	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_A0301	Function	GO:0016684	Oxidoreductase activity, acting on peroxide as acceptor
+243230.DR_1279	Function	GO:0016721	Oxidoreductase activity, acting on superoxide radicals as acceptor
+243230.DR_1546	Function	GO:0016721	Oxidoreductase activity, acting on superoxide radicals as acceptor
+243230.DR_A0202	Function	GO:0016721	Oxidoreductase activity, acting on superoxide radicals as acceptor
+243230.DR_0217	Function	GO:0016740	Transferase activity
+243230.DR_2255	Function	GO:0016740	Transferase activity
+243230.DR_2256	Function	GO:0016740	Transferase activity
+243230.DR_2441	Function	GO:0016740	Transferase activity
+243230.DR_2256	Function	GO:0016744	Transketolase or transaldolase activity
+243230.DR_2255	Function	GO:0016746	Acyltransferase activity
+243230.DR_2441	Function	GO:0016746	Acyltransferase activity
+243230.DR_2255	Function	GO:0016747	Acyltransferase activity, transferring groups other than amino-acyl groups
+243230.DR_2441	Function	GO:0016747	Acyltransferase activity, transferring groups other than amino-acyl groups
+243230.DR_0217	Function	GO:0016782	Transferase activity, transferring sulphur-containing groups
+243230.DR_0217	Function	GO:0016783	Sulfurtransferase activity
+243230.DR_0139	Function	GO:0016787	Hydrolase activity
+243230.DR_0167	Function	GO:0016787	Hydrolase activity
+243230.DR_0596	Function	GO:0016787	Hydrolase activity
+243230.DR_1902	Function	GO:0016787	Hydrolase activity
+243230.DR_1916	Function	GO:0016787	Hydrolase activity
+243230.DR_2275	Function	GO:0016787	Hydrolase activity
+243230.DR_2275	Function	GO:0016788	Hydrolase activity, acting on ester bonds
+243230.DR_0139	Function	GO:0016817	Hydrolase activity, acting on acid anhydrides
+243230.DR_0596	Function	GO:0016817	Hydrolase activity, acting on acid anhydrides
+243230.DR_1902	Function	GO:0016817	Hydrolase activity, acting on acid anhydrides
+243230.DR_1916	Function	GO:0016817	Hydrolase activity, acting on acid anhydrides
+243230.DR_2275	Function	GO:0016817	Hydrolase activity, acting on acid anhydrides
+243230.DR_0139	Function	GO:0016818	Hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides
+243230.DR_0596	Function	GO:0016818	Hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides
+243230.DR_1902	Function	GO:0016818	Hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides
+243230.DR_1916	Function	GO:0016818	Hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides
+243230.DR_2275	Function	GO:0016818	Hydrolase activity, acting on acid anhydrides, in phosphorus-containing anhydrides
+243230.DR_0596	Function	GO:0016853	Isomerase activity
+243230.DR_0906	Function	GO:0016853	Isomerase activity
+243230.DR_1902	Function	GO:0016853	Isomerase activity
+243230.DR_1913	Function	GO:0016853	Isomerase activity
+243230.DR_1916	Function	GO:0016853	Isomerase activity
+243230.DR_2069	Function	GO:0016874	Ligase activity
+243230.DR_2174	Function	GO:0016874	Ligase activity
+243230.DR_2174	Function	GO:0016875	Ligase activity, forming carbon-oxygen bonds
+243230.DR_2069	Function	GO:0016886	Ligase activity, forming phosphoric ester bonds
+243230.DR_0596	Function	GO:0016887	ATP hydrolysis activity
+243230.DR_1902	Function	GO:0016887	ATP hydrolysis activity
+243230.DR_1916	Function	GO:0016887	ATP hydrolysis activity
+243230.DR_2275	Function	GO:0016887	ATP hydrolysis activity
+243230.DR_0139	Function	GO:0017076	Purine nucleotide binding
+243230.DR_0596	Function	GO:0017076	Purine nucleotide binding
+243230.DR_0906	Function	GO:0017076	Purine nucleotide binding
+243230.DR_1902	Function	GO:0017076	Purine nucleotide binding
+243230.DR_1913	Function	GO:0017076	Purine nucleotide binding
+243230.DR_1916	Function	GO:0017076	Purine nucleotide binding
+243230.DR_2174	Function	GO:0017076	Purine nucleotide binding
+243230.DR_2275	Function	GO:0017076	Purine nucleotide binding
+243230.DR_0139	Function	GO:0017111	Ribonucleoside triphosphate phosphatase activity
+243230.DR_0596	Function	GO:0017111	Ribonucleoside triphosphate phosphatase activity
+243230.DR_1902	Function	GO:0017111	Ribonucleoside triphosphate phosphatase activity
+243230.DR_1916	Function	GO:0017111	Ribonucleoside triphosphate phosphatase activity
+243230.DR_2275	Function	GO:0017111	Ribonucleoside triphosphate phosphatase activity
+243230.DR_1902	Function	GO:0017116	Single-stranded DNA helicase activity
+243230.DR_0139	Function	GO:0019001	Guanyl nucleotide binding
+243230.DR_1998	Function	GO:0020037	Heme binding
+243230.DR_A0145	Function	GO:0020037	Heme binding
+243230.DR_A0259	Function	GO:0020037	Heme binding
+243230.DR_A0275	Function	GO:0020037	Heme binding
+243230.DR_A0301	Function	GO:0020037	Heme binding
+243230.DR_0561	Function	GO:0022857	Transmembrane transporter activity
+243230.DR_1571	Function	GO:0022857	Transmembrane transporter activity
+243230.DR_0099	Function	GO:0030234	Enzyme regulator activity
+243230.DR_0561	Function	GO:0030246	Carbohydrate binding
+243230.DR_0596	Function	GO:0030554	Adenyl nucleotide binding
+243230.DR_0906	Function	GO:0030554	Adenyl nucleotide binding
+243230.DR_1902	Function	GO:0030554	Adenyl nucleotide binding
+243230.DR_1913	Function	GO:0030554	Adenyl nucleotide binding
+243230.DR_1916	Function	GO:0030554	Adenyl nucleotide binding
+243230.DR_2174	Function	GO:0030554	Adenyl nucleotide binding
+243230.DR_2275	Function	GO:0030554	Adenyl nucleotide binding
+243230.DR_0139	Function	GO:0032553	Ribonucleotide binding
+243230.DR_0596	Function	GO:0032553	Ribonucleotide binding
+243230.DR_0906	Function	GO:0032553	Ribonucleotide binding
+243230.DR_1902	Function	GO:0032553	Ribonucleotide binding
+243230.DR_1913	Function	GO:0032553	Ribonucleotide binding
+243230.DR_1916	Function	GO:0032553	Ribonucleotide binding
+243230.DR_2174	Function	GO:0032553	Ribonucleotide binding
+243230.DR_2275	Function	GO:0032553	Ribonucleotide binding
+243230.DR_0139	Function	GO:0032555	Purine ribonucleotide binding
+243230.DR_0596	Function	GO:0032555	Purine ribonucleotide binding
+243230.DR_0906	Function	GO:0032555	Purine ribonucleotide binding
+243230.DR_1902	Function	GO:0032555	Purine ribonucleotide binding
+243230.DR_1913	Function	GO:0032555	Purine ribonucleotide binding
+243230.DR_1916	Function	GO:0032555	Purine ribonucleotide binding
+243230.DR_2174	Function	GO:0032555	Purine ribonucleotide binding
+243230.DR_2275	Function	GO:0032555	Purine ribonucleotide binding
+243230.DR_0596	Function	GO:0032559	Adenyl ribonucleotide binding
+243230.DR_0906	Function	GO:0032559	Adenyl ribonucleotide binding
+243230.DR_1902	Function	GO:0032559	Adenyl ribonucleotide binding
+243230.DR_1913	Function	GO:0032559	Adenyl ribonucleotide binding
+243230.DR_1916	Function	GO:0032559	Adenyl ribonucleotide binding
+243230.DR_2174	Function	GO:0032559	Adenyl ribonucleotide binding
+243230.DR_2275	Function	GO:0032559	Adenyl ribonucleotide binding
+243230.DR_0139	Function	GO:0032561	Guanyl ribonucleotide binding
+243230.DR_0139	Function	GO:0035639	Purine ribonucleoside triphosphate binding
+243230.DR_0596	Function	GO:0035639	Purine ribonucleoside triphosphate binding
+243230.DR_0906	Function	GO:0035639	Purine ribonucleoside triphosphate binding
+243230.DR_1902	Function	GO:0035639	Purine ribonucleoside triphosphate binding
+243230.DR_1913	Function	GO:0035639	Purine ribonucleoside triphosphate binding
+243230.DR_1916	Function	GO:0035639	Purine ribonucleoside triphosphate binding
+243230.DR_2174	Function	GO:0035639	Purine ribonucleoside triphosphate binding
+243230.DR_2275	Function	GO:0035639	Purine ribonucleoside triphosphate binding
+243230.DR_0139	Function	GO:0036094	Small molecule binding
+243230.DR_0167	Function	GO:0036094	Small molecule binding
+243230.DR_0596	Function	GO:0036094	Small molecule binding
+243230.DR_0906	Function	GO:0036094	Small molecule binding
+243230.DR_1279	Function	GO:0036094	Small molecule binding
+243230.DR_1546	Function	GO:0036094	Small molecule binding
+243230.DR_1902	Function	GO:0036094	Small molecule binding
+243230.DR_1913	Function	GO:0036094	Small molecule binding
+243230.DR_1916	Function	GO:0036094	Small molecule binding
+243230.DR_1982	Function	GO:0036094	Small molecule binding
+243230.DR_1998	Function	GO:0036094	Small molecule binding
+243230.DR_2069	Function	GO:0036094	Small molecule binding
+243230.DR_2174	Function	GO:0036094	Small molecule binding
+243230.DR_2256	Function	GO:0036094	Small molecule binding
+243230.DR_2275	Function	GO:0036094	Small molecule binding
+243230.DR_A0145	Function	GO:0036094	Small molecule binding
+243230.DR_A0202	Function	GO:0036094	Small molecule binding
+243230.DR_A0259	Function	GO:0036094	Small molecule binding
+243230.DR_A0275	Function	GO:0036094	Small molecule binding
+243230.DR_A0301	Function	GO:0036094	Small molecule binding
+243230.DR_0139	Function	GO:0043021	Ribonucleoprotein complex binding
+243230.DR_0139	Function	GO:0043022	Ribosome binding
+243230.DR_1916	Function	GO:0043138	3-5 DNA helicase activity
+243230.DR_1902	Function	GO:0043139	5-3 DNA helicase activity
+243230.DR_0139	Function	GO:0043167	Ion binding
+243230.DR_0167	Function	GO:0043167	Ion binding
+243230.DR_0596	Function	GO:0043167	Ion binding
+243230.DR_0906	Function	GO:0043167	Ion binding
+243230.DR_1279	Function	GO:0043167	Ion binding
+243230.DR_1546	Function	GO:0043167	Ion binding
+243230.DR_1902	Function	GO:0043167	Ion binding
+243230.DR_1913	Function	GO:0043167	Ion binding
+243230.DR_1916	Function	GO:0043167	Ion binding
+243230.DR_1998	Function	GO:0043167	Ion binding
+243230.DR_2069	Function	GO:0043167	Ion binding
+243230.DR_2174	Function	GO:0043167	Ion binding
+243230.DR_2256	Function	GO:0043167	Ion binding
+243230.DR_2275	Function	GO:0043167	Ion binding
+243230.DR_A0145	Function	GO:0043167	Ion binding
+243230.DR_A0202	Function	GO:0043167	Ion binding
+243230.DR_A0259	Function	GO:0043167	Ion binding
+243230.DR_A0275	Function	GO:0043167	Ion binding
+243230.DR_A0301	Function	GO:0043167	Ion binding
+243230.DR_0139	Function	GO:0043168	Anion binding
+243230.DR_0596	Function	GO:0043168	Anion binding
+243230.DR_0906	Function	GO:0043168	Anion binding
+243230.DR_1902	Function	GO:0043168	Anion binding
+243230.DR_1913	Function	GO:0043168	Anion binding
+243230.DR_1916	Function	GO:0043168	Anion binding
+243230.DR_2174	Function	GO:0043168	Anion binding
+243230.DR_2275	Function	GO:0043168	Anion binding
+243230.DR_0139	Function	GO:0043169	Cation binding
+243230.DR_0167	Function	GO:0043169	Cation binding
+243230.DR_0906	Function	GO:0043169	Cation binding
+243230.DR_1279	Function	GO:0043169	Cation binding
+243230.DR_1546	Function	GO:0043169	Cation binding
+243230.DR_1998	Function	GO:0043169	Cation binding
+243230.DR_2069	Function	GO:0043169	Cation binding
+243230.DR_2256	Function	GO:0043169	Cation binding
+243230.DR_A0145	Function	GO:0043169	Cation binding
+243230.DR_A0202	Function	GO:0043169	Cation binding
+243230.DR_A0259	Function	GO:0043169	Cation binding
+243230.DR_A0275	Function	GO:0043169	Cation binding
+243230.DR_A0301	Function	GO:0043169	Cation binding
+243230.DR_0139	Function	GO:0044877	Protein-containing complex binding
+243230.DR_0139	Function	GO:0046872	Metal ion binding
+243230.DR_0167	Function	GO:0046872	Metal ion binding
+243230.DR_0906	Function	GO:0046872	Metal ion binding
+243230.DR_1279	Function	GO:0046872	Metal ion binding
+243230.DR_1546	Function	GO:0046872	Metal ion binding
+243230.DR_1998	Function	GO:0046872	Metal ion binding
+243230.DR_2069	Function	GO:0046872	Metal ion binding
+243230.DR_2256	Function	GO:0046872	Metal ion binding
+243230.DR_A0145	Function	GO:0046872	Metal ion binding
+243230.DR_A0202	Function	GO:0046872	Metal ion binding
+243230.DR_A0259	Function	GO:0046872	Metal ion binding
+243230.DR_A0275	Function	GO:0046872	Metal ion binding
+243230.DR_A0301	Function	GO:0046872	Metal ion binding
+243230.DR_1998	Function	GO:0046906	Tetrapyrrole binding
+243230.DR_A0145	Function	GO:0046906	Tetrapyrrole binding
+243230.DR_A0259	Function	GO:0046906	Tetrapyrrole binding
+243230.DR_A0275	Function	GO:0046906	Tetrapyrrole binding
+243230.DR_A0301	Function	GO:0046906	Tetrapyrrole binding
+243230.DR_1546	Function	GO:0046914	Transition metal ion binding
+243230.DR_A0202	Function	GO:0046914	Transition metal ion binding
+243230.DR_1982	Function	GO:0047134	Protein-disulfide reductase [NAD(P)H] activity
+243230.DR_0846	Function	GO:0051920	Peroxiredoxin activity
+243230.DR_1208	Function	GO:0051920	Peroxiredoxin activity
+243230.DR_1209	Function	GO:0051920	Peroxiredoxin activity
+243230.DR_1538	Function	GO:0051920	Peroxiredoxin activity
+243230.DR_2242	Function	GO:0051920	Peroxiredoxin activity
+243230.DR_0139	Function	GO:0097367	Carbohydrate derivative binding
+243230.DR_0596	Function	GO:0097367	Carbohydrate derivative binding
+243230.DR_0906	Function	GO:0097367	Carbohydrate derivative binding
+243230.DR_1902	Function	GO:0097367	Carbohydrate derivative binding
+243230.DR_1913	Function	GO:0097367	Carbohydrate derivative binding
+243230.DR_1916	Function	GO:0097367	Carbohydrate derivative binding
+243230.DR_2174	Function	GO:0097367	Carbohydrate derivative binding
+243230.DR_2275	Function	GO:0097367	Carbohydrate derivative binding
+243230.DR_0099	Function	GO:0098772	Molecular function regulator activity
+243230.DR_0596	Function	GO:0120543	Macromolecular conformation isomerase activity
+243230.DR_0906	Function	GO:0120543	Macromolecular conformation isomerase activity
+243230.DR_1902	Function	GO:0120543	Macromolecular conformation isomerase activity
+243230.DR_1913	Function	GO:0120543	Macromolecular conformation isomerase activity
+243230.DR_1916	Function	GO:0120543	Macromolecular conformation isomerase activity
+243230.DR_0596	Function	GO:0120545	Nucleic acid conformation isomerase activity
+243230.DR_0906	Function	GO:0120545	Nucleic acid conformation isomerase activity
+243230.DR_1902	Function	GO:0120545	Nucleic acid conformation isomerase activity
+243230.DR_1913	Function	GO:0120545	Nucleic acid conformation isomerase activity
+243230.DR_1916	Function	GO:0120545	Nucleic acid conformation isomerase activity
+243230.DR_0167	Function	GO:0140096	Catalytic activity, acting on a protein
+243230.DR_1982	Function	GO:0140096	Catalytic activity, acting on a protein
+243230.DR_0596	Function	GO:0140097	Catalytic activity, acting on DNA
+243230.DR_0906	Function	GO:0140097	Catalytic activity, acting on DNA
+243230.DR_1902	Function	GO:0140097	Catalytic activity, acting on DNA
+243230.DR_1913	Function	GO:0140097	Catalytic activity, acting on DNA
+243230.DR_1916	Function	GO:0140097	Catalytic activity, acting on DNA
+243230.DR_2069	Function	GO:0140097	Catalytic activity, acting on DNA
+243230.DR_2275	Function	GO:0140097	Catalytic activity, acting on DNA
+243230.DR_2174	Function	GO:0140098	Catalytic activity, acting on RNA
+243230.DR_2174	Function	GO:0140101	Catalytic activity, acting on a tRNA
+243230.DR_2574	Function	GO:0140110	Transcription regulator activity
+243230.DR_0596	Function	GO:0140640	Catalytic activity, acting on a nucleic acid
+243230.DR_0906	Function	GO:0140640	Catalytic activity, acting on a nucleic acid
+243230.DR_1902	Function	GO:0140640	Catalytic activity, acting on a nucleic acid
+243230.DR_1913	Function	GO:0140640	Catalytic activity, acting on a nucleic acid
+243230.DR_1916	Function	GO:0140640	Catalytic activity, acting on a nucleic acid
+243230.DR_2069	Function	GO:0140640	Catalytic activity, acting on a nucleic acid
+243230.DR_2174	Function	GO:0140640	Catalytic activity, acting on a nucleic acid
+243230.DR_2275	Function	GO:0140640	Catalytic activity, acting on a nucleic acid
+243230.DR_0596	Function	GO:0140657	ATP-dependent activity
+243230.DR_0906	Function	GO:0140657	ATP-dependent activity
+243230.DR_1902	Function	GO:0140657	ATP-dependent activity
+243230.DR_1913	Function	GO:0140657	ATP-dependent activity
+243230.DR_1916	Function	GO:0140657	ATP-dependent activity
+243230.DR_2275	Function	GO:0140657	ATP-dependent activity
+243230.DR_0099	Function	GO:0140677	Molecular function activator activity
+243230.DR_0846	Function	GO:0140824	Thioredoxin-dependent peroxiredoxin activity
+243230.DR_1208	Function	GO:0140824	Thioredoxin-dependent peroxiredoxin activity
+243230.DR_1209	Function	GO:0140824	Thioredoxin-dependent peroxiredoxin activity
+243230.DR_2242	Function	GO:0140824	Thioredoxin-dependent peroxiredoxin activity
+243230.DR_0139	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_0596	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_0906	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_1902	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_1913	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_1916	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_1982	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_2174	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_2275	Function	GO:1901265	Nucleoside phosphate binding
+243230.DR_0139	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_0596	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_0906	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_1902	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_1913	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_1916	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_1982	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_2174	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_2275	Function	GO:1901363	Heterocyclic compound binding
+243230.DR_1571	Function	GO:1904680	Peptide transmembrane transporter activity
+243230.DR_2069	Function	GO:0003909	DNA ligase activity
+243230.DR_2069	Function	GO:0003911	DNA ligase (NAD+) activity
+243230.DR_A0301	Function	GO:0004130	Cytochrome-c peroxidase activity
+243230.DR_2256	Function	GO:0004802	Transketolase activity
+243230.DR_2174	Function	GO:0004823	leucine-tRNA ligase activity
+243230.DR_1378	Function	GO:0033743	Peptide-methionine (R)-S-oxide reductase activity
+243230.DR_1913	Function	GO:0034335	DNA negative supercoiling activity
+243230.DR_0561	Function	GO:0048030	Disaccharide binding
+243230.DR_0561	Function	GO:0070492	Oligosaccharide binding
+243230.DR_0561	Function	GO:1901982	Maltose binding
+243230.DR_2255	Keyword	KW-0012	Acyltransferase
+243230.DR_2174	Keyword	KW-0030	Aminoacyl-tRNA synthetase
+243230.DR_0846	Keyword	KW-0049	Antioxidant
+243230.DR_1208	Keyword	KW-0049	Antioxidant
+243230.DR_1209	Keyword	KW-0049	Antioxidant
+243230.DR_1546	Keyword	KW-0049	Antioxidant
+243230.DR_0596	Keyword	KW-0067	ATP-binding
+243230.DR_0906	Keyword	KW-0067	ATP-binding
+243230.DR_1902	Keyword	KW-0067	ATP-binding
+243230.DR_1913	Keyword	KW-0067	ATP-binding
+243230.DR_1916	Keyword	KW-0067	ATP-binding
+243230.DR_2174	Keyword	KW-0067	ATP-binding
+243230.DR_2275	Keyword	KW-0067	ATP-binding
+243230.DR_2256	Keyword	KW-0106	Calcium
+243230.DR_A0145	Keyword	KW-0106	Calcium
+243230.DR_0139	Keyword	KW-0175	Coiled coil
+243230.DR_1546	Keyword	KW-0186	Copper
+243230.DR_0189	Keyword	KW-0201	Cytochrome c-type biogenesis
+243230.DR_0070	Keyword	KW-0227	DNA damage
+243230.DR_0099	Keyword	KW-0227	DNA damage
+243230.DR_0326	Keyword	KW-0227	DNA damage
+243230.DR_0423	Keyword	KW-0227	DNA damage
+243230.DR_0596	Keyword	KW-0227	DNA damage
+243230.DR_1916	Keyword	KW-0227	DNA damage
+243230.DR_2069	Keyword	KW-0227	DNA damage
+243230.DR_2275	Keyword	KW-0227	DNA damage
+243230.DR_A0346	Keyword	KW-0227	DNA damage
+243230.DR_2275	Keyword	KW-0228	DNA excision
+243230.DR_0099	Keyword	KW-0233	DNA recombination
+243230.DR_0596	Keyword	KW-0233	DNA recombination
+243230.DR_1916	Keyword	KW-0233	DNA recombination
+243230.DR_0070	Keyword	KW-0234	DNA repair
+243230.DR_0099	Keyword	KW-0234	DNA repair
+243230.DR_0326	Keyword	KW-0234	DNA repair
+243230.DR_0423	Keyword	KW-0234	DNA repair
+243230.DR_0596	Keyword	KW-0234	DNA repair
+243230.DR_1916	Keyword	KW-0234	DNA repair
+243230.DR_2069	Keyword	KW-0234	DNA repair
+243230.DR_2275	Keyword	KW-0234	DNA repair
+243230.DR_A0346	Keyword	KW-0234	DNA repair
+243230.DR_0099	Keyword	KW-0235	DNA replication
+243230.DR_2069	Keyword	KW-0235	DNA replication
+243230.DR_0070	Keyword	KW-0238	DNA-binding
+243230.DR_0099	Keyword	KW-0238	DNA-binding
+243230.DR_0167	Keyword	KW-0238	DNA-binding
+243230.DR_0423	Keyword	KW-0238	DNA-binding
+243230.DR_0596	Keyword	KW-0238	DNA-binding
+243230.DR_0906	Keyword	KW-0238	DNA-binding
+243230.DR_1902	Keyword	KW-0238	DNA-binding
+243230.DR_1913	Keyword	KW-0238	DNA-binding
+243230.DR_1916	Keyword	KW-0238	DNA-binding
+243230.DR_A0346	Keyword	KW-0238	DNA-binding
+243230.DR_2275	Keyword	KW-0267	Excision nuclease
+243230.DR_1982	Keyword	KW-0274	FAD
+243230.DR_1982	Keyword	KW-0285	Flavoprotein
+243230.DR_0139	Keyword	KW-0342	GTP-binding
+243230.DR_0070	Keyword	KW-0346	Stress response
+243230.DR_0167	Keyword	KW-0346	Stress response
+243230.DR_0326	Keyword	KW-0346	Stress response
+243230.DR_0423	Keyword	KW-0346	Stress response
+243230.DR_A0346	Keyword	KW-0346	Stress response
+243230.DR_1902	Keyword	KW-0347	Helicase
+243230.DR_1916	Keyword	KW-0347	Helicase
+243230.DR_1998	Keyword	KW-0349	Heme
+243230.DR_A0145	Keyword	KW-0349	Heme
+243230.DR_A0259	Keyword	KW-0349	Heme
+243230.DR_A0275	Keyword	KW-0349	Heme
+243230.DR_A0301	Keyword	KW-0349	Heme
+243230.DR_1998	Keyword	KW-0376	Hydrogen peroxide
+243230.DR_A0259	Keyword	KW-0376	Hydrogen peroxide
+243230.DR_0167	Keyword	KW-0378	Hydrolase
+243230.DR_0596	Keyword	KW-0378	Hydrolase
+243230.DR_1902	Keyword	KW-0378	Hydrolase
+243230.DR_1916	Keyword	KW-0378	Hydrolase
+243230.DR_1998	Keyword	KW-0408	Iron
+243230.DR_A0145	Keyword	KW-0408	Iron
+243230.DR_A0259	Keyword	KW-0408	Iron
+243230.DR_A0275	Keyword	KW-0408	Iron
+243230.DR_A0301	Keyword	KW-0408	Iron
+243230.DR_0906	Keyword	KW-0413	Isomerase
+243230.DR_1902	Keyword	KW-0413	Isomerase
+243230.DR_1913	Keyword	KW-0413	Isomerase
+243230.DR_1916	Keyword	KW-0413	Isomerase
+243230.DR_2069	Keyword	KW-0436	Ligase
+243230.DR_2174	Keyword	KW-0436	Ligase
+243230.DR_1546	Keyword	KW-0449	Lipoprotein
+243230.DR_0139	Keyword	KW-0460	Magnesium
+243230.DR_0906	Keyword	KW-0460	Magnesium
+243230.DR_2256	Keyword	KW-0460	Magnesium
+243230.DR_1279	Keyword	KW-0464	Manganese
+243230.DR_2069	Keyword	KW-0464	Manganese
+243230.DR_0189	Keyword	KW-0472	Membrane
+243230.DR_1297	Keyword	KW-0472	Membrane
+243230.DR_1546	Keyword	KW-0472	Membrane
+243230.DR_A0275	Keyword	KW-0472	Membrane
+243230.DR_A0301	Keyword	KW-0472	Membrane
+243230.DR_0139	Keyword	KW-0479	Metal-binding
+243230.DR_0167	Keyword	KW-0479	Metal-binding
+243230.DR_0906	Keyword	KW-0479	Metal-binding
+243230.DR_1279	Keyword	KW-0479	Metal-binding
+243230.DR_1546	Keyword	KW-0479	Metal-binding
+243230.DR_1998	Keyword	KW-0479	Metal-binding
+243230.DR_2069	Keyword	KW-0479	Metal-binding
+243230.DR_2256	Keyword	KW-0479	Metal-binding
+243230.DR_A0145	Keyword	KW-0479	Metal-binding
+243230.DR_A0259	Keyword	KW-0479	Metal-binding
+243230.DR_A0275	Keyword	KW-0479	Metal-binding
+243230.DR_A0301	Keyword	KW-0479	Metal-binding
+243230.DR_0167	Keyword	KW-0482	Metalloprotease
+243230.DR_2069	Keyword	KW-0520	NAD
+243230.DR_1982	Keyword	KW-0521	NADP
+243230.DR_0139	Keyword	KW-0547	Nucleotide-binding
+243230.DR_0596	Keyword	KW-0547	Nucleotide-binding
+243230.DR_0906	Keyword	KW-0547	Nucleotide-binding
+243230.DR_1902	Keyword	KW-0547	Nucleotide-binding
+243230.DR_1913	Keyword	KW-0547	Nucleotide-binding
+243230.DR_1916	Keyword	KW-0547	Nucleotide-binding
+243230.DR_1982	Keyword	KW-0547	Nucleotide-binding
+243230.DR_2174	Keyword	KW-0547	Nucleotide-binding
+243230.DR_2275	Keyword	KW-0547	Nucleotide-binding
+243230.DR_0846	Keyword	KW-0560	Oxidoreductase
+243230.DR_1208	Keyword	KW-0560	Oxidoreductase
+243230.DR_1209	Keyword	KW-0560	Oxidoreductase
+243230.DR_1279	Keyword	KW-0560	Oxidoreductase
+243230.DR_1378	Keyword	KW-0560	Oxidoreductase
+243230.DR_1546	Keyword	KW-0560	Oxidoreductase
+243230.DR_1982	Keyword	KW-0560	Oxidoreductase
+243230.DR_1998	Keyword	KW-0560	Oxidoreductase
+243230.DR_2242	Keyword	KW-0560	Oxidoreductase
+243230.DR_A0145	Keyword	KW-0560	Oxidoreductase
+243230.DR_A0202	Keyword	KW-0560	Oxidoreductase
+243230.DR_A0259	Keyword	KW-0560	Oxidoreductase
+243230.DR_A0301	Keyword	KW-0560	Oxidoreductase
+243230.DR_1546	Keyword	KW-0564	Palmitate
+243230.DR_A0301	Keyword	KW-0574	Periplasm
+243230.DR_0846	Keyword	KW-0575	Peroxidase
+243230.DR_1208	Keyword	KW-0575	Peroxidase
+243230.DR_1209	Keyword	KW-0575	Peroxidase
+243230.DR_1998	Keyword	KW-0575	Peroxidase
+243230.DR_A0145	Keyword	KW-0575	Peroxidase
+243230.DR_A0259	Keyword	KW-0575	Peroxidase
+243230.DR_A0346	Keyword	KW-0597	Phosphoprotein
+243230.DR_0167	Keyword	KW-0645	Protease
+243230.DR_2174	Keyword	KW-0648	Protein biosynthesis
+243230.DR_0189	Keyword	KW-0676	Redox-active center
+243230.DR_0846	Keyword	KW-0676	Redox-active center
+243230.DR_1208	Keyword	KW-0676	Redox-active center
+243230.DR_1209	Keyword	KW-0676	Redox-active center
+243230.DR_1982	Keyword	KW-0676	Redox-active center
+243230.DR_2242	Keyword	KW-0676	Redox-active center
+243230.DR_0099	Keyword	KW-0677	Repeat
+243230.DR_0217	Keyword	KW-0677	Repeat
+243230.DR_0561	Keyword	KW-0732	Signal
+243230.DR_1546	Keyword	KW-0732	Signal
+243230.DR_1571	Keyword	KW-0732	Signal
+243230.DR_A0202	Keyword	KW-0732	Signal
+243230.DR_A0301	Keyword	KW-0732	Signal
+243230.DR_2275	Keyword	KW-0742	SOS response
+243230.DR_0561	Keyword	KW-0762	Sugar transport
+243230.DR_2256	Keyword	KW-0786	Thiamine pyrophosphate
+243230.DR_0906	Keyword	KW-0799	Topoisomerase
+243230.DR_1913	Keyword	KW-0799	Topoisomerase
+243230.DR_0217	Keyword	KW-0808	Transferase
+243230.DR_2255	Keyword	KW-0808	Transferase
+243230.DR_2256	Keyword	KW-0808	Transferase
+243230.DR_0189	Keyword	KW-0812	Transmembrane
+243230.DR_1297	Keyword	KW-0812	Transmembrane
+243230.DR_A0275	Keyword	KW-0812	Transmembrane
+243230.DR_A0301	Keyword	KW-0812	Transmembrane
+243230.DR_0561	Keyword	KW-0813	Transport
+243230.DR_1571	Keyword	KW-0813	Transport
+243230.DR_0167	Keyword	KW-0862	Zinc
+243230.DR_1546	Keyword	KW-0862	Zinc
+243230.DR_2069	Keyword	KW-0862	Zinc
+243230.DR_0099	Keyword	KW-0963	Cytoplasm
+243230.DR_0139	Keyword	KW-0963	Cytoplasm
+243230.DR_0217	Keyword	KW-0963	Cytoplasm
+243230.DR_0596	Keyword	KW-0963	Cytoplasm
+243230.DR_1913	Keyword	KW-0963	Cytoplasm
+243230.DR_1998	Keyword	KW-0963	Cytoplasm
+243230.DR_2174	Keyword	KW-0963	Cytoplasm
+243230.DR_2275	Keyword	KW-0963	Cytoplasm
+243230.DR_1546	Keyword	KW-1003	Cell membrane
+243230.DR_0846	Keyword	KW-1015	Disulfide bond
+243230.DR_1208	Keyword	KW-1015	Disulfide bond
+243230.DR_1209	Keyword	KW-1015	Disulfide bond
+243230.DR_1546	Keyword	KW-1015	Disulfide bond
+243230.DR_1982	Keyword	KW-1015	Disulfide bond
+243230.DR_0189	Keyword	KW-1133	Transmembrane helix
+243230.DR_1297	Keyword	KW-1133	Transmembrane helix
+243230.DR_A0275	Keyword	KW-1133	Transmembrane helix
+243230.DR_A0301	Keyword	KW-1133	Transmembrane helix
+243230.DR_2256	KEGG	dra00030	Pentose phosphate pathway
+243230.DR_0217	KEGG	dra00270	Cysteine and methionine metabolism
+243230.DR_1998	KEGG	dra00380	Tryptophan metabolism
+243230.DR_A0259	KEGG	dra00380	Tryptophan metabolism
+243230.DR_1982	KEGG	dra00450	Selenocompound metabolism
+243230.DR_1998	KEGG	dra00630	Glyoxylate and dicarboxylate metabolism
+243230.DR_A0259	KEGG	dra00630	Glyoxylate and dicarboxylate metabolism
+243230.DR_2256	KEGG	dra00710	Carbon fixation by Calvin cycle
+243230.DR_0217	KEGG	dra00920	Sulfur metabolism
+243230.DR_2174	KEGG	dra00970	Aminoacyl-tRNA biosynthesis
+243230.DR_0217	KEGG	dra01100	Metabolic pathways
+243230.DR_1998	KEGG	dra01100	Metabolic pathways
+243230.DR_2256	KEGG	dra01100	Metabolic pathways
+243230.DR_A0259	KEGG	dra01100	Metabolic pathways
+243230.DR_1998	KEGG	dra01110	Biosynthesis of secondary metabolites
+243230.DR_2256	KEGG	dra01110	Biosynthesis of secondary metabolites
+243230.DR_A0259	KEGG	dra01110	Biosynthesis of secondary metabolites
+243230.DR_0217	KEGG	dra01120	Microbial metabolism in diverse environments
+243230.DR_2256	KEGG	dra01120	Microbial metabolism in diverse environments
+243230.DR_1998	KEGG	dra01200	Carbon metabolism
+243230.DR_2256	KEGG	dra01200	Carbon metabolism
+243230.DR_A0259	KEGG	dra01200	Carbon metabolism
+243230.DR_2256	KEGG	dra01230	Biosynthesis of amino acids
+243230.DR_0561	KEGG	dra02010	ABC transporters
+243230.DR_1571	KEGG	dra02024	Quorum sensing
+243230.DR_0099	KEGG	dra03030	DNA replication
+243230.DR_2069	KEGG	dra03030	DNA replication
+243230.DR_2069	KEGG	dra03410	Base excision repair
+243230.DR_2069	KEGG	dra03420	Nucleotide excision repair
+243230.DR_2275	KEGG	dra03420	Nucleotide excision repair
+243230.DR_0099	KEGG	dra03430	Mismatch repair
+243230.DR_2069	KEGG	dra03430	Mismatch repair
+243230.DR_0099	KEGG	dra03440	Homologous recombination
+243230.DR_0596	KEGG	dra03440	Homologous recombination
+243230.DR_1902	KEGG	dra03440	Homologous recombination
+243230.DR_1916	KEGG	dra03440	Homologous recombination
+243230.DR_0217	KEGG	dra04122	Sulfur relay system
+243230.DR_1279	KEGG	dra04146	Peroxisome
+243230.DR_1546	KEGG	dra04146	Peroxisome
+243230.DR_1998	KEGG	dra04146	Peroxisome
+243230.DR_A0202	KEGG	dra04146	Peroxisome
+243230.DR_A0259	KEGG	dra04146	Peroxisome
+243230.DR_2069	SMART	SM00278	Helix-hairpin-helix DNA-binding motif class 1
+243230.DR_0596	SMART	SM00382	ATPases associated with a variety of cellular activities
+243230.DR_1902	SMART	SM00382	ATPases associated with a variety of cellular activities
+243230.DR_0217	SMART	SM00450	Rhodanese Homology Domain
+243230.DR_1916	SMART	SM00487	DEAD-like helicases superfamily
+243230.DR_2275	SMART	SM00487	DEAD-like helicases superfamily
+243230.DR_1916	SMART	SM00490	Helicase superfamily c-terminal domain
+243230.DR_2275	SMART	SM00490	Helicase superfamily c-terminal domain
+243230.DR_2574	SMART	SM00530	Helix-turn-helix XRE-family like proteins
+243230.DR_2173	SMART	SM00773	Proposed nucleic acid binding domain
+243230.DR_2338	SMART	SM00852	Probable molybdopterin binding domain
+243230.DR_2256	SMART	SM00861	Transketolase, pyrimidine binding domain
+243230.DR_1998	SMART	SM01060	Catalases are antioxidant enzymes that catalyse the conversion of hydrogen peroxide to water and molecular oxygen, serving to protect cells from its toxic effects PUBMED:11351128. Hydrogen peroxide is produced as a consequence of oxidative cellular ...
+243230.DR_A0259	SMART	SM01060	Catalases are antioxidant enzymes that catalyse the conversion of hydrogen peroxide to water and molecular oxygen, serving to protect cells from its toxic effects PUBMED:11351128. Hydrogen peroxide is produced as a consequence of oxidative cellular ...
+243230.DR_2069	SMART	SM00292	Breast cancer carboxy-terminal domain
+243230.DR_0906	SMART	SM00433	TopoisomeraseII
+243230.DR_1913	SMART	SM00434	DNA Topoisomerase IV
+243230.DR_2069	SMART	SM00532	Ligase N family
+243230.DR_2255	InterPro	IPR000182	GNAT domain
+243230.DR_2441	InterPro	IPR000182	GNAT domain
+243230.DR_0189	InterPro	IPR000866	Alkyl hydroperoxide reductase subunit C/ Thiol specific antioxidant
+243230.DR_0846	InterPro	IPR000866	Alkyl hydroperoxide reductase subunit C/ Thiol specific antioxidant
+243230.DR_1208	InterPro	IPR000866	Alkyl hydroperoxide reductase subunit C/ Thiol specific antioxidant
+243230.DR_1209	InterPro	IPR000866	Alkyl hydroperoxide reductase subunit C/ Thiol specific antioxidant
+243230.DR_2242	InterPro	IPR000866	Alkyl hydroperoxide reductase subunit C/ Thiol specific antioxidant
+243230.DR_1571	InterPro	IPR000914	Solute-binding protein family 5 domain
+243230.DR_2574	InterPro	IPR001387	Cro/C1-type, helix-turn-helix domain
+243230.DR_1546	InterPro	IPR001424	Superoxide dismutase, copper/zinc binding domain
+243230.DR_A0202	InterPro	IPR001424	Superoxide dismutase, copper/zinc binding domain
+243230.DR_0685	InterPro	IPR001434	Large cysteine-rich periplasmic protein OmcB-like, DUF11 domain
+243230.DR_2338	InterPro	IPR001453	MoaB/Mog domain
+243230.DR_1916	InterPro	IPR001650	Helicase, C-terminal domain-like
+243230.DR_2275	InterPro	IPR001650	Helicase, C-terminal domain-like
+243230.DR_0217	InterPro	IPR001763	Rhodanese-like domain
+243230.DR_2275	InterPro	IPR001943	UVR domain
+243230.DR_1998	InterPro	IPR002226	Catalase haem-binding site
+243230.DR_A0259	InterPro	IPR002226	Catalase haem-binding site
+243230.DR_2174	InterPro	IPR002300	Aminoacyl-tRNA synthetase, class Ia
+243230.DR_0596	InterPro	IPR003593	AAA+ ATPase domain
+243230.DR_1902	InterPro	IPR003593	AAA+ ATPase domain
+243230.DR_0906	InterPro	IPR003594	Histidine kinase/HSP90-like ATPase domain
+243230.DR_1538	InterPro	IPR003718	OsmC/Ohr family
+243230.DR_1857	InterPro	IPR003718	OsmC/Ohr family
+243230.DR_2256	InterPro	IPR005474	Transketolase, N-terminal
+243230.DR_2256	InterPro	IPR005475	Transketolase-like, pyrimidine-binding domain
+243230.DR_0561	InterPro	IPR006059	Bacterial-type extracellular solute-binding protein
+243230.DR_0139	InterPro	IPR006073	GTP binding domain
+243230.DR_0906	InterPro	IPR006171	TOPRIM domain
+243230.DR_2275	InterPro	IPR006935	Helicase/UvrB, N-terminal
+243230.DR_2173	InterPro	IPR008893	WGR domain
+243230.DR_2174	InterPro	IPR009008	Valyl/Leucyl/Isoleucyl-tRNA synthetase, editing domain
+243230.DR_2256	InterPro	IPR009014	Transketolase C-terminal/Pyruvate-ferredoxin oxidoreductase domain II
+243230.DR_A0275	InterPro	IPR009056	Cytochrome c-like domain
+243230.DR_A0301	InterPro	IPR009056	Cytochrome c-like domain
+243230.DR_2174	InterPro	IPR009080	Aminoacyl-tRNA synthetase, class Ia, anticodon-binding
+243230.DR_1998	InterPro	IPR010582	Catalase immune-responsive domain
+243230.DR_A0259	InterPro	IPR010582	Catalase immune-responsive domain
+243230.DR_2574	InterPro	IPR010982	Lambda repressor-like, DNA-binding domain superfamily
+243230.DR_2069	InterPro	IPR010994	RuvA domain 2-like
+243230.DR_A0145	InterPro	IPR011008	Dimeric alpha-beta barrel
+243230.DR_A0202	InterPro	IPR011042	Six-bladed beta-propeller, TolB-like
+243230.DR_1916	InterPro	IPR011545	DEAD/DEAH-box helicase domain
+243230.DR_1998	InterPro	IPR011614	Catalase core domain
+243230.DR_A0259	InterPro	IPR011614	Catalase core domain
+243230.DR_0099	InterPro	IPR012340	Nucleic acid-binding, OB-fold
+243230.DR_1916	InterPro	IPR012340	Nucleic acid-binding, OB-fold
+243230.DR_2069	InterPro	IPR012340	Nucleic acid-binding, OB-fold
+243230.DR_2174	InterPro	IPR013155	Methionyl/Valyl/Leucyl/Isoleucyl-tRNA synthetase, anticodon-binding
+243230.DR_0906	InterPro	IPR013760	DNA topoisomerase, type IIA-like domain superfamily
+243230.DR_1913	InterPro	IPR013760	DNA topoisomerase, type IIA-like domain superfamily
+243230.DR_0189	InterPro	IPR013766	Thioredoxin domain
+243230.DR_0846	InterPro	IPR013766	Thioredoxin domain
+243230.DR_1208	InterPro	IPR013766	Thioredoxin domain
+243230.DR_1209	InterPro	IPR013766	Thioredoxin domain
+243230.DR_2242	InterPro	IPR013766	Thioredoxin domain
+243230.DR_1916	InterPro	IPR014001	Helicase superfamily 1/2, ATP-binding domain
+243230.DR_2275	InterPro	IPR014001	Helicase superfamily 1/2, ATP-binding domain
+243230.DR_0906	InterPro	IPR014721	Small ribosomal subunit protein uS5 domain 2-type fold, subgroup
+243230.DR_2174	InterPro	IPR014729	Rossmann-like alpha/beta/alpha sandwich fold
+243230.DR_2174	InterPro	IPR015413	Methionyl/Leucyl tRNA synthetase
+243230.DR_1538	InterPro	IPR015946	K homology domain-like, alpha/beta
+243230.DR_1857	InterPro	IPR015946	K homology domain-like, alpha/beta
+243230.DR_2255	InterPro	IPR016181	Acyl-CoA N-acyltransferase
+243230.DR_2441	InterPro	IPR016181	Acyl-CoA N-acyltransferase
+243230.DR_0189	InterPro	IPR017937	Thioredoxin, conserved site
+243230.DR_1998	InterPro	IPR018028	Catalase, mono-functional, haem-containing
+243230.DR_A0259	InterPro	IPR018028	Catalase, mono-functional, haem-containing
+243230.DR_0685	InterPro	IPR018247	EF-Hand 1, calcium-binding site
+243230.DR_0906	InterPro	IPR020568	Ribosomal protein uS5 domain 2-type superfamily
+243230.DR_2256	InterPro	IPR020826	Transketolase binding site
+243230.DR_1998	InterPro	IPR020835	Catalase superfamily
+243230.DR_A0259	InterPro	IPR020835	Catalase superfamily
+243230.DR_1982	InterPro	IPR023753	FAD/NAD(P)-binding domain
+243230.DR_1571	InterPro	IPR023765	Solute-binding protein family 5, conserved site
+243230.DR_1546	InterPro	IPR024134	Superoxide dismutase (Cu/Zn) / superoxide dismutase copper chaperone
+243230.DR_A0202	InterPro	IPR024134	Superoxide dismutase (Cu/Zn) / superoxide dismutase copper chaperone
+243230.DR_1209	InterPro	IPR024706	Peroxiredoxin, AhpC-type
+243230.DR_2242	InterPro	IPR024706	Peroxiredoxin, AhpC-type
+243230.DR_0139	InterPro	IPR027417	P-loop containing nucleoside triphosphate hydrolase
+243230.DR_0596	InterPro	IPR027417	P-loop containing nucleoside triphosphate hydrolase
+243230.DR_1902	InterPro	IPR027417	P-loop containing nucleoside triphosphate hydrolase
+243230.DR_1916	InterPro	IPR027417	P-loop containing nucleoside triphosphate hydrolase
+243230.DR_2275	InterPro	IPR027417	P-loop containing nucleoside triphosphate hydrolase
+243230.DR_2256	InterPro	IPR029061	Thiamin diphosphate-binding fold
+243230.DR_A0259	InterPro	IPR029062	Class I glutamine amidotransferase-like
+243230.DR_1571	InterPro	IPR030678	Peptide/nickel binding protein, MppA-type
+243230.DR_1538	InterPro	IPR036102	OsmC/Ohr superfamily
+243230.DR_1857	InterPro	IPR036102	OsmC/Ohr superfamily
+243230.DR_1982	InterPro	IPR036188	FAD/NAD(P)-binding domain superfamily
+243230.DR_0189	InterPro	IPR036249	Thioredoxin-like superfamily
+243230.DR_0846	InterPro	IPR036249	Thioredoxin-like superfamily
+243230.DR_1208	InterPro	IPR036249	Thioredoxin-like superfamily
+243230.DR_1209	InterPro	IPR036249	Thioredoxin-like superfamily
+243230.DR_2242	InterPro	IPR036249	Thioredoxin-like superfamily
+243230.DR_0596	InterPro	IPR036388	Winged helix-like DNA-binding domain superfamily
+243230.DR_0596	InterPro	IPR036390	Winged helix DNA-binding domain superfamily
+243230.DR_1546	InterPro	IPR036423	Superoxide dismutase-like, copper/zinc binding domain superfamily
+243230.DR_A0202	InterPro	IPR036423	Superoxide dismutase-like, copper/zinc binding domain superfamily
+243230.DR_2338	InterPro	IPR036425	MoaB/Mog-like domain superfamily
+243230.DR_0217	InterPro	IPR036873	Rhodanese-like domain superfamily
+243230.DR_2275	InterPro	IPR036876	UVR domain superfamily
+243230.DR_0906	InterPro	IPR036890	Histidine kinase/HSP90-like ATPase superfamily
+243230.DR_A0275	InterPro	IPR036909	Cytochrome c-like domain superfamily
+243230.DR_A0301	InterPro	IPR036909	Cytochrome c-like domain superfamily
+243230.DR_2173	InterPro	IPR036930	WGR domain superfamily
+243230.DR_1571	InterPro	IPR039424	Solute-binding protein family 5
+243230.DR_2275	InterPro	IPR041471	UvrB, interaction domain
+243230.DR_1916	InterPro	IPR047112	ATP-dependent DNA helicase RecG/Transcription-repair-coupling factor
+243230.DR_0685	InterPro	IPR047589	DUF11 repeat
+243230.DR_2173	InterPro	IPR049809	YehF/YfeS-like, WGR domain
+243230.DR_1982	InterPro	IPR050097	Ferredoxin--NADP reductase type 2
+243230.DR_0189	InterPro	IPR050553	Thioredoxin family ResA/DsbE subfamily
+243230.DR_2574	InterPro	IPR050807	Transcriptional regulator/dioxygenase, bacterial-type
+243230.DR_2255	InterPro	IPR050832	Bacterial Acetyltransferase
+243230.DR_0846	InterPro	IPR050924	Thiol-specific peroxidase BCP/PrxQ
+243230.DR_1208	InterPro	IPR050924	Thiol-specific peroxidase BCP/PrxQ
+243230.DR_1209	InterPro	IPR050924	Thiol-specific peroxidase BCP/PrxQ
+243230.DR_0685	InterPro	IPR051172	Chlamydia Large Cysteine-rich Periplasmic OmcB
+243230.DR_A0275	InterPro	IPR051459	Cytochrome c-type Dehydrogenase
+243230.DR_0167	InterPro	IPR052345	Radiation response metalloprotease
+243230.DR_2256	InterPro	IPR055152	Transketolase-like, C-terminal domain
+243230.DR_0099	InterPro	IPR000424	Primosome PriB/single-strand DNA-binding
+243230.DR_0906	InterPro	IPR000565	DNA topoisomerase, type IIA, subunit B
+243230.DR_1279	InterPro	IPR001189	Manganese/iron superoxide dismutase
+243230.DR_0906	InterPro	IPR001241	DNA topoisomerase, type IIA
+243230.DR_0217	InterPro	IPR001307	Thiosulphate sulfurtransferase, conserved site
+243230.DR_2069	InterPro	IPR001357	BRCT domain
+243230.DR_2069	InterPro	IPR001679	NAD-dependent DNA ligase
+243230.DR_1913	InterPro	IPR002205	DNA topoisomerase, type IIA, domain A
+243230.DR_0906	InterPro	IPR002288	DNA gyrase B subunit, C-terminal
+243230.DR_2174	InterPro	IPR002302	Leucine-tRNA ligase
+243230.DR_1378	InterPro	IPR002579	Peptide methionine sulphoxide reductase MrsB domain
+243230.DR_2069	InterPro	IPR004149	Zinc-finger, NAD-dependent DNA ligase C4-type
+243230.DR_2069	InterPro	IPR004150	NAD-dependent DNA ligase, OB-fold
+243230.DR_0596	InterPro	IPR004605	Holliday junction branch migration complex subunit RuvB
+243230.DR_1916	InterPro	IPR004609	ATP-dependent DNA helicase RecG
+243230.DR_2275	InterPro	IPR004807	UvrABC system, subunit B
+243230.DR_A0301	InterPro	IPR004852	Di-haem cytochrome c peroxidase
+243230.DR_2256	InterPro	IPR005478	Transketolase, bacterial-like
+243230.DR_1913	InterPro	IPR005743	DNA gyrase, subunit A
+243230.DR_1982	InterPro	IPR005982	Thioredoxin reductase
+243230.DR_0561	InterPro	IPR006060	Maltose/Cyclodextrin ABC transporter, substrate-binding protein
+243230.DR_A0145	InterPro	IPR006314	Dyp-type peroxidase
+243230.DR_1902	InterPro	IPR006345	ATP-dependent RecD2 DNA helicase
+243230.DR_1913	InterPro	IPR006691	DNA gyrase/topoisomerase IV, subunit A, C-terminal repeat
+243230.DR_2338	InterPro	IPR008135	Competence-induced protein CinA
+243230.DR_2338	InterPro	IPR008136	CinA, C-terminal
+243230.DR_1982	InterPro	IPR008255	Pyridine nucleotide-disulphide oxidoreductase, class-II, active site
+243230.DR_1297	InterPro	IPR008526	Inner membrane protein YedI
+243230.DR_0596	InterPro	IPR008823	RuvB, winged helix, C-terminal domain
+243230.DR_0596	InterPro	IPR008824	RuvB-like, AAA+ ATPase domain
+243230.DR_0167	InterPro	IPR010359	IrrE N-terminal-like domain
+243230.DR_1378	InterPro	IPR011057	Mss4-like superfamily
+243230.DR_0099	InterPro	IPR011344	Single-stranded DNA-binding protein
+243230.DR_0906	InterPro	IPR013506	DNA topoisomerase, type IIA, subunit B, domain 2
+243230.DR_1913	InterPro	IPR013757	DNA topoisomerase, type IIA, alpha-helical domain superfamily
+243230.DR_1913	InterPro	IPR013758	DNA topoisomerase, type IIA, domain A, alpha-beta
+243230.DR_0906	InterPro	IPR013759	DNA topoisomerase, type IIA, subunit B, C-terminal
+243230.DR_2069	InterPro	IPR013839	NAD-dependent DNA ligase, adenylation
+243230.DR_2069	InterPro	IPR013840	NAD-dependent DNA ligase, N-terminal
+243230.DR_2173	InterPro	IPR015315	Protein of unknown function DUF1963
+243230.DR_0139	InterPro	IPR016496	GTPase HflX
+243230.DR_0906	InterPro	IPR018522	DNA topoisomerase, type IIA, conserved site
+243230.DR_1279	InterPro	IPR019831	Manganese/iron superoxide dismutase, N-terminal
+243230.DR_1279	InterPro	IPR019832	Manganese/iron superoxide dismutase, C-terminal
+243230.DR_1279	InterPro	IPR019833	Manganese/iron superoxide dismutase, binding site
+243230.DR_1538	InterPro	IPR019904	Peroxiredoxin OsmC
+243230.DR_1857	InterPro	IPR019953	Organic hydroperoxide resistance protein famiy
+243230.DR_0070	InterPro	IPR024305	Single-stranded DNA binding protein DdrB-like
+243230.DR_A0259	InterPro	IPR024708	Catalase active site
+243230.DR_1998	InterPro	IPR024711	Catalase, mono-functional, haem-containing, clades 1 and 3
+243230.DR_A0259	InterPro	IPR024712	Catalase, mono-functional, haem-containing, clade 2
+243230.DR_2275	InterPro	IPR024759	UvrB, YAD/RRR-motif-containing domain
+243230.DR_0139	InterPro	IPR025121	GTPase HflX, N-terminal
+243230.DR_2174	InterPro	IPR025709	Leucyl-tRNA synthetase, editing domain
+243230.DR_A0301	InterPro	IPR026259	Di-c-type haem protein, MauG/cytochrome c peroxidase
+243230.DR_1902	InterPro	IPR027785	UvrD-like helicase C-terminal domain
+243230.DR_1378	InterPro	IPR028427	Peptide methionine sulfoxide reductase MsrB
+243230.DR_1902	InterPro	IPR029493	ATP-dependent RecD2 DNA helicase-like, helix-hairpin-helix domain
+243230.DR_0139	InterPro	IPR030394	HflX-type guanine nucleotide-binding (G) domain
+243230.DR_0139	InterPro	IPR032305	GTP-binding protein, middle domain
+243230.DR_2256	InterPro	IPR033247	Transketolase family
+243230.DR_1916	InterPro	IPR033454	RecG, wedge domain
+243230.DR_0906	InterPro	IPR034160	DNA gyrase subunit B, TOPRIM domain
+243230.DR_1913	InterPro	IPR035516	DNA gyrase/topoisomerase IV, subunit A, C-terminal
+243230.DR_2173	InterPro	IPR035948	YwqG-like superfamily
+243230.DR_1279	InterPro	IPR036314	Manganese/iron superoxide dismutase, C-terminal domain superfamily
+243230.DR_1279	InterPro	IPR036324	Manganese/iron superoxide dismutase, N-terminal domain superfamily
+243230.DR_2069	InterPro	IPR036420	BRCT domain superfamily
+243230.DR_2338	InterPro	IPR036653	CinA-like, C-terminal
+243230.DR_0423	InterPro	IPR041247	Rad52 family
+243230.DR_A0259	InterPro	IPR041399	Large catalase, C-terminal domain
+243230.DR_2338	InterPro	IPR041424	CinA, KH domain
+243230.DR_0596	InterPro	IPR041445	RuvB, AAA lid domain
+243230.DR_1902	InterPro	IPR041451	ATP-dependent RecD2 DNA helicase, SH3 domain
+243230.DR_0219	InterPro	IPR041519	RiboL-PSP-HEPN
+243230.DR_2069	InterPro	IPR041663	DisA/LigA, helix-hairpin-helix motif
+243230.DR_0139	InterPro	IPR042108	GTPase HflX, N-terminal domain superfamily
+243230.DR_A0259	InterPro	IPR043156	Catalase, mono-functional, haem-containing, clade 2, helical domain
+243230.DR_0167	InterPro	IPR044853	IrrE, HTH domain
+243230.DR_1916	InterPro	IPR045562	ATP-dependent DNA helicase RecG, domain 3, C-terminal
+243230.DR_A0145	InterPro	IPR049509	DyP dimeric alpha+beta barrel domain
+243230.DR_2256	InterPro	IPR049557	Transketolase conserved site
+243230.DR_2338	InterPro	IPR050101	Competence-damage inducible protein CinA
+243230.DR_1913	InterPro	IPR050220	Type II DNA Topoisomerases
+243230.DR_2242	InterPro	IPR050455	Thiol Peroxidase Tpx Subfamily
+243230.DR_1902	InterPro	IPR050534	Coronaviruses polyprotein 1ab
+243230.DR_0217	InterPro	IPR051126	Thiosulfate sulfurtransferase domain-containing protein
+243230.DR_A0301	InterPro	IPR051395	Cytochrome c-dependent Peroxidase and MauG
+243230.DR_1538	InterPro	IPR052707	OsmC/Ohr Peroxiredoxin
+243230.DR_1902	InterPro	IPR055446	ATP-dependent RecD2 DNA helicase, OB-fold domain
+243230.DR_A0275	Pfam	PF00034	Cytochrome c
+243230.DR_A0301	Pfam	PF00034	Cytochrome c
+243230.DR_1982	Pfam	PF00070	Pyridine nucleotide-disulphide oxidoreductase
+243230.DR_1546	Pfam	PF00080	Copper/zinc superoxide dismutase (SODC)
+243230.DR_A0202	Pfam	PF00080	Copper/zinc superoxide dismutase (SODC)
+243230.DR_2174	Pfam	PF00133	tRNA synthetases class I (I, L, M and V)
+243230.DR_1571	Pfam	PF00496	Bacterial extracellular solute-binding proteins, family 5 Middle
+243230.DR_0189	Pfam	PF00578	AhpC/TSA family
+243230.DR_0846	Pfam	PF00578	AhpC/TSA family
+243230.DR_1208	Pfam	PF00578	AhpC/TSA family
+243230.DR_1209	Pfam	PF00578	AhpC/TSA family
+243230.DR_2242	Pfam	PF00578	AhpC/TSA family
+243230.DR_2441	Pfam	PF00583	Acetyltransferase (GNAT) family
+243230.DR_2256	Pfam	PF00676	Dehydrogenase E1 component
+243230.DR_0685	Pfam	PF01345	Domain of unknown function DUF11
+243230.DR_0139	Pfam	PF01926	50S ribosome-binding GTPase
+243230.DR_A0259	Pfam	PF01965	DJ-1/PfpI family
+243230.DR_2275	Pfam	PF02151	UvrB/uvrC motif
+243230.DR_1538	Pfam	PF02566	OsmC-like protein
+243230.DR_1857	Pfam	PF02566	OsmC-like protein
+243230.DR_2256	Pfam	PF02780	Transketolase, C-terminal domain
+243230.DR_1982	Pfam	PF03486	HI0933-like protein Rossmann domain
+243230.DR_1998	Pfam	PF06628	Catalase-related immune-responsive
+243230.DR_A0259	Pfam	PF06628	Catalase-related immune-responsive
+243230.DR_2174	Pfam	PF08264	Anticodon-binding domain of tRNA ligase
+243230.DR_A0202	Pfam	PF08450	SMP-30/Gluconolactonase/LRE-like region
+243230.DR_2174	Pfam	PF09334	tRNA synthetases class I (M)
+243230.DR_0561	Pfam	PF13416	Bacterial extracellular solute-binding protein
+243230.DR_1902	Pfam	PF13538	UvrD-like helicase C-terminal domain
+243230.DR_2255	Pfam	PF13673	Acetyltransferase (GNAT) domain
+243230.DR_1902	Pfam	PF14520	Helix-hairpin-helix domain
+243230.DR_1279	Pfam	PF00081	Iron/manganese superoxide dismutases, alpha-hairpin domain
+243230.DR_0099	Pfam	PF00436	Single-strand binding protein family
+243230.DR_1378	Pfam	PF01641	SelR domain
+243230.DR_2338	Pfam	PF02464	Competence-damaged protein
+243230.DR_1279	Pfam	PF02777	Iron/manganese superoxide dismutases, C-terminal domain
+243230.DR_A0301	Pfam	PF03150	Di-haem cytochrome c peroxidase
+243230.DR_1913	Pfam	PF03989	DNA gyrase C-terminal domain, beta-propeller
+243230.DR_0423	Pfam	PF04098	Rad52/22 family double-strand break repair protein
+243230.DR_0596	Pfam	PF05491	RuvB C-terminal winged helix domain
+243230.DR_1297	Pfam	PF05661	Protein of unknown function (DUF808)
+243230.DR_0167	Pfam	PF06114	IrrE N-terminal-like domain
+243230.DR_2173	Pfam	PF09234	Domain of unknown function (DUF1963)
+243230.DR_2275	Pfam	PF12344	Ultra-violet resistance protein B
+243230.DR_0070	Pfam	PF12747	DdrB-like protein
+243230.DR_0139	Pfam	PF13167	GTP-binding GTPase N-terminal
+243230.DR_0139	Pfam	PF16360	GTP-binding GTPase Middle Region
+243230.DR_1916	Pfam	PF17191	RecG wedge domain
+243230.DR_0189	RCTM	MAP-1222499	Latent infection - Other responses of Mtb to phagocytosis
+243230.DR_0846	RCTM	MAP-1222499	Latent infection - Other responses of Mtb to phagocytosis
+243230.DR_1208	RCTM	MAP-1222499	Latent infection - Other responses of Mtb to phagocytosis
+243230.DR_1209	RCTM	MAP-1222499	Latent infection - Other responses of Mtb to phagocytosis
+243230.DR_1279	RCTM	MAP-1222499	Latent infection - Other responses of Mtb to phagocytosis
+243230.DR_1546	RCTM	MAP-1222499	Latent infection - Other responses of Mtb to phagocytosis
+243230.DR_1982	RCTM	MAP-1222499	Latent infection - Other responses of Mtb to phagocytosis
+243230.DR_2242	RCTM	MAP-1222499	Latent infection - Other responses of Mtb to phagocytosis
+243230.DR_0189	RCTM	MAP-1643685	Disease
+243230.DR_0846	RCTM	MAP-1643685	Disease
+243230.DR_0906	RCTM	MAP-1643685	Disease
+243230.DR_1208	RCTM	MAP-1643685	Disease
+243230.DR_1209	RCTM	MAP-1643685	Disease
+243230.DR_1279	RCTM	MAP-1643685	Disease
+243230.DR_1546	RCTM	MAP-1643685	Disease
+243230.DR_1571	RCTM	MAP-1643685	Disease
+243230.DR_1913	RCTM	MAP-1643685	Disease
+243230.DR_1982	RCTM	MAP-1643685	Disease
+243230.DR_2242	RCTM	MAP-1643685	Disease
+243230.DR_A0145	RCTM	MAP-1643685	Disease
+243230.DR_1998	RCTM	MAP-168249	Innate Immune System
+243230.DR_A0259	RCTM	MAP-168249	Innate Immune System
+243230.DR_1998	RCTM	MAP-168256	Immune System
+243230.DR_A0259	RCTM	MAP-168256	Immune System
+243230.DR_0189	RCTM	MAP-5663205	Infectious disease
+243230.DR_0846	RCTM	MAP-5663205	Infectious disease
+243230.DR_0906	RCTM	MAP-5663205	Infectious disease
+243230.DR_1208	RCTM	MAP-5663205	Infectious disease
+243230.DR_1209	RCTM	MAP-5663205	Infectious disease
+243230.DR_1279	RCTM	MAP-5663205	Infectious disease
+243230.DR_1546	RCTM	MAP-5663205	Infectious disease
+243230.DR_1571	RCTM	MAP-5663205	Infectious disease
+243230.DR_1913	RCTM	MAP-5663205	Infectious disease
+243230.DR_1982	RCTM	MAP-5663205	Infectious disease
+243230.DR_2242	RCTM	MAP-5663205	Infectious disease
+243230.DR_A0145	RCTM	MAP-5663205	Infectious disease
+243230.DR_0189	RCTM	MAP-9635486	Infection with Mycobacterium tuberculosis
+243230.DR_0846	RCTM	MAP-9635486	Infection with Mycobacterium tuberculosis
+243230.DR_1208	RCTM	MAP-9635486	Infection with Mycobacterium tuberculosis
+243230.DR_1209	RCTM	MAP-9635486	Infection with Mycobacterium tuberculosis
+243230.DR_1279	RCTM	MAP-9635486	Infection with Mycobacterium tuberculosis
+243230.DR_1546	RCTM	MAP-9635486	Infection with Mycobacterium tuberculosis
+243230.DR_1982	RCTM	MAP-9635486	Infection with Mycobacterium tuberculosis
+243230.DR_2242	RCTM	MAP-9635486	Infection with Mycobacterium tuberculosis
+243230.DR_A0145	RCTM	MAP-9638482	Metal ion assimilation from the host
+243230.DR_0906	RCTM	MAP-9640148	Infection with Enterobacteria
+243230.DR_1913	RCTM	MAP-9640148	Infection with Enterobacteria
+243230.DR_A0145	RCTM	MAP-9640148	Infection with Enterobacteria
+243230.DR_0189	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_0846	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_0906	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_1208	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_1209	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_1279	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_1546	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_1571	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_1913	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_1982	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_2242	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_A0145	RCTM	MAP-9824439	Bacterial Infection Pathways
+243230.DR_2338	NetworkNeighborAL	CL:1405	Mixed, incl. Pyrimidine metabolism, and Nicotinate and nicotinamide metabolism
+243230.DR_2338	NetworkNeighborAL	CL:1452	Mixed, incl. TrkA-N domain, and DSBA-like thioredoxin domain
+243230.DR_0685	NetworkNeighborAL	CL:1949	Mixed, incl. Innate Immune System, and Cell periphery
+243230.DR_A0275	NetworkNeighborAL	CL:1949	Mixed, incl. Innate Immune System, and Cell periphery
+243230.DR_0685	NetworkNeighborAL	CL:2117	Mixed, incl. Proton-transporting two-sector ATPase complex, and Domain of unknown function DUF11
+243230.DR_A0275	NetworkNeighborAL	CL:2117	Mixed, incl. Proton-transporting two-sector ATPase complex, and Domain of unknown function DUF11
+243230.DR_0217	NetworkNeighborAL	CL:2698	Mixed, incl. Biosynthesis of cofactors, and Sulfur metabolism
+243230.DR_A0301	NetworkNeighborAL	CL:2698	Mixed, incl. Biosynthesis of cofactors, and Sulfur metabolism
+243230.DR_0217	NetworkNeighborAL	CL:2699	Mixed, incl. Biosynthesis of cofactors, and Sulfur metabolism
+243230.DR_A0301	NetworkNeighborAL	CL:2699	Mixed, incl. Biosynthesis of cofactors, and Sulfur metabolism
+243230.DR_0217	NetworkNeighborAL	CL:2700	Mixed, incl. Biosynthesis of cofactors, and Sulfur metabolism
+243230.DR_0217	NetworkNeighborAL	CL:2778	Mixed, incl. Sulfur metabolism, and Prosthetic group metabolic process
+243230.DR_0217	NetworkNeighborAL	CL:2810	Sulfur metabolism, and CbiX
+243230.DR_A0301	NetworkNeighborAL	CL:2840	Mixed, incl. Metallo-beta-lactamase superfamily, and Copper ion transport
+243230.DR_A0301	NetworkNeighborAL	CL:2842	Mixed, incl. Copper ion transport, and Response to metal ion
+243230.DR_0846	NetworkNeighborAL	CL:2901	Mixed, incl. Signaling, and GGDEF domain
+243230.DR_A0145	NetworkNeighborAL	CL:2901	Mixed, incl. Signaling, and GGDEF domain
+243230.DR_A0145	NetworkNeighborAL	CL:2902	Mixed, incl. Phosphorelay signal transduction system, and GGDEF domain
+243230.DR_A0145	NetworkNeighborAL	CL:2903	Phosphorelay signal transduction system, and GGDEF domain
+243230.DR_A0145	NetworkNeighborAL	CL:3032	Mixed, incl. Catalase superfamily, and Peroxidase
+243230.DR_0139	NetworkNeighborAL	CL:305	Mixed, incl. GTP binding domain, and K Homology domain, type 1
+243230.DR_0846	NetworkNeighborAL	CL:3079	Mixed, incl. Pilin-like, and Secretion
+243230.DR_0846	NetworkNeighborAL	CL:3080	Mixed, incl. Pilin-like, and Secretion
+243230.DR_0846	NetworkNeighborAL	CL:3142	Mixed, incl. Thioredoxin peroxidase activity, and Bacterial cell wall metabolism enzyme
+243230.DR_1538	NetworkNeighborAL	CL:3166	Mostly uncharacterized, incl. External encapsulating structure, and OsmC/Ohr family
+243230.DR_1857	NetworkNeighborAL	CL:3166	Mostly uncharacterized, incl. External encapsulating structure, and OsmC/Ohr family
+243230.DR_1538	NetworkNeighborAL	CL:3167	Mostly uncharacterized, incl. OsmC/Ohr family, and YegS/DAGK, C-terminal domain
+243230.DR_1857	NetworkNeighborAL	CL:3167	Mostly uncharacterized, incl. OsmC/Ohr family, and YegS/DAGK, C-terminal domain
+243230.DR_1538	NetworkNeighborAL	CL:3168	Mixed, incl. YegS/DAGK, C-terminal domain, and OsmC/Ohr family
+243230.DR_1857	NetworkNeighborAL	CL:3168	Mixed, incl. YegS/DAGK, C-terminal domain, and OsmC/Ohr family
+243230.DR_1538	NetworkNeighborAL	CL:3200	YegS/DAGK, C-terminal domain, and Acid phosphatase homologues
+243230.DR_2174	NetworkNeighborAL	CL:322	Aminoacyl-tRNA biosynthesis
+243230.DR_2174	NetworkNeighborAL	CL:325	Aminoacyl-tRNA synthetase
+243230.DR_2174	NetworkNeighborAL	CL:327	Aminoacyl-tRNA synthetase, class Ia, anticodon-binding
+243230.DR_0561	NetworkNeighborAL	CL:3571	Mixed, incl. Transmembrane transport, and Starch and sucrose metabolism
+243230.DR_1571	NetworkNeighborAL	CL:3571	Mixed, incl. Transmembrane transport, and Starch and sucrose metabolism
+243230.DR_1571	NetworkNeighborAL	CL:3572	Mixed, incl. Transmembrane transport, and Metal ion assimilation from the host
+243230.DR_1571	NetworkNeighborAL	CL:3573	Mixed, incl. MetI-like superfamily, and Amide transport
+243230.DR_1571	NetworkNeighborAL	CL:3574	Mixed, incl. ATP-binding cassette (ABC) transporter complex, and MetI-like superfamily
+243230.DR_1571	NetworkNeighborAL	CL:3575	Mixed, incl. MetI-like superfamily, and Peptide transport
+243230.DR_1571	NetworkNeighborAL	CL:3576	Mixed, incl. Peptide transport, and ABC transporter type 1, GsiC-like, N-terminal domain
+243230.DR_1571	NetworkNeighborAL	CL:3580	Peptide transport, and ABC transporter type 1, GsiC-like, N-terminal domain
+243230.DR_1571	NetworkNeighborAL	CL:3582	Mixed, incl. Oligopeptide/dipeptide ABC transporter, C-terminal, and ABC transporter type 1, GsiC-like, N-terminal domain
+243230.DR_0561	NetworkNeighborAL	CL:3760	Starch and sucrose metabolism, and Carbohydrate transport
+243230.DR_0561	NetworkNeighborAL	CL:3762	Starch and sucrose metabolism, and Carbohydrate transport
+243230.DR_0561	NetworkNeighborAL	CL:3795	Carbohydrate transport, and Binding-protein-dependent ABC transporter permease
+243230.DR_2441	NetworkNeighborAL	CL:3828	Mixed, incl. GNAT domain, and NUDIX domain
+243230.DR_2441	NetworkNeighborAL	CL:3829	Mixed, incl. GNAT domain, and NUDIX domain
+243230.DR_2441	NetworkNeighborAL	CL:3830	Mixed, incl. GNAT domain, and NUDIX domain
+243230.DR_2441	NetworkNeighborAL	CL:3831	Mixed, incl. GNAT domain, and Serine aminopeptidase, S33
+243230.DR_2441	NetworkNeighborAL	CL:3832	Mixed, incl. GNAT domain, and Serine aminopeptidase, S33
+243230.DR_2441	NetworkNeighborAL	CL:3833	Mixed, incl. Acetyltransferase (GNAT) family, and Zinc-binding dehydrogenase
+243230.DR_2441	NetworkNeighborAL	CL:3834	Mixed, incl. Acetyltransferase (GNAT) family, and DUS-like, FMN-binding domain
+243230.DR_2173	NetworkNeighborAL	CL:4516	Mostly uncharacterized, incl. Subtilase family, and Transcription regulator activity
+243230.DR_A0165	NetworkNeighborAL	CL:4516	Mostly uncharacterized, incl. Subtilase family, and Transcription regulator activity
+243230.DR_2173	NetworkNeighborAL	CL:4517	Mostly uncharacterized, incl. Subtilase family, and Hydrolase activity, acting on ester bonds
+243230.DR_A0165	NetworkNeighborAL	CL:4517	Mostly uncharacterized, incl. Subtilase family, and Hydrolase activity, acting on ester bonds
+243230.DR_2173	NetworkNeighborAL	CL:4518	Mostly uncharacterized, incl. Infectious disease, and Phosphatase activity
+243230.DR_A0165	NetworkNeighborAL	CL:4518	Mostly uncharacterized, incl. Infectious disease, and Phosphatase activity
+243230.DR_1279	NetworkNeighborAL	CL:458	Mixed, incl. Response to oxidative stress, and Response to heat
+243230.DR_1378	NetworkNeighborAL	CL:458	Mixed, incl. Response to oxidative stress, and Response to heat
+243230.DR_1546	NetworkNeighborAL	CL:458	Mixed, incl. Response to oxidative stress, and Response to heat
+243230.DR_1998	NetworkNeighborAL	CL:458	Mixed, incl. Response to oxidative stress, and Response to heat
+243230.DR_2242	NetworkNeighborAL	CL:458	Mixed, incl. Response to oxidative stress, and Response to heat
+243230.DR_A0202	NetworkNeighborAL	CL:458	Mixed, incl. Response to oxidative stress, and Response to heat
+243230.DR_A0259	NetworkNeighborAL	CL:458	Mixed, incl. Response to oxidative stress, and Response to heat
+243230.DR_2173	NetworkNeighborAL	CL:4604	Mixed, incl. Phosphatase activity, and RNA processing
+243230.DR_A0165	NetworkNeighborAL	CL:4604	Mixed, incl. Phosphatase activity, and RNA processing
+243230.DR_2173	NetworkNeighborAL	CL:4605	Mostly uncharacterized, incl. Diadenosine polyphosphate hydrolase, and WGR domain
+243230.DR_A0165	NetworkNeighborAL	CL:4605	Mostly uncharacterized, incl. Diadenosine polyphosphate hydrolase, and WGR domain
+243230.DR_2173	NetworkNeighborAL	CL:4606	Mostly uncharacterized, incl. WGR domain, and Protein of unknown function DUF2171
+243230.DR_A0165	NetworkNeighborAL	CL:4606	Mostly uncharacterized, incl. WGR domain, and Protein of unknown function DUF2171
+243230.DR_2173	NetworkNeighborAL	CL:4608	Mixed, incl. WGR domain, and NAD+ poly-ADP-ribosyltransferase activity
+243230.DR_A0165	NetworkNeighborAL	CL:4608	Mixed, incl. WGR domain, and NAD+ poly-ADP-ribosyltransferase activity
+243230.DR_1279	NetworkNeighborAL	CL:484	Response to oxidative stress, and E1-E2 ATPase
+243230.DR_1378	NetworkNeighborAL	CL:484	Response to oxidative stress, and E1-E2 ATPase
+243230.DR_1546	NetworkNeighborAL	CL:484	Response to oxidative stress, and E1-E2 ATPase
+243230.DR_1998	NetworkNeighborAL	CL:484	Response to oxidative stress, and E1-E2 ATPase
+243230.DR_2242	NetworkNeighborAL	CL:484	Response to oxidative stress, and E1-E2 ATPase
+243230.DR_A0202	NetworkNeighborAL	CL:484	Response to oxidative stress, and E1-E2 ATPase
+243230.DR_A0259	NetworkNeighborAL	CL:484	Response to oxidative stress, and E1-E2 ATPase
+243230.DR_1279	NetworkNeighborAL	CL:485	Reactive oxygen species metabolic process
+243230.DR_1546	NetworkNeighborAL	CL:485	Reactive oxygen species metabolic process
+243230.DR_1998	NetworkNeighborAL	CL:485	Reactive oxygen species metabolic process
+243230.DR_A0202	NetworkNeighborAL	CL:485	Reactive oxygen species metabolic process
+243230.DR_A0259	NetworkNeighborAL	CL:485	Reactive oxygen species metabolic process
+243230.DR_1378	NetworkNeighborAL	CL:496	Oxidoreductase activity, acting on a sulfur group of donors, disulfide as acceptor, and Peroxiredoxin, AhpC-type
+243230.DR_2242	NetworkNeighborAL	CL:496	Oxidoreductase activity, acting on a sulfur group of donors, disulfide as acceptor, and Peroxiredoxin, AhpC-type
+243230.DR_0189	NetworkNeighborAL	CL:5001	Mostly uncharacterized, incl. DDE transposase sub-family, and GNAT domain
+243230.DR_0189	NetworkNeighborAL	CL:5002	Mostly uncharacterized, incl. DDE transposase sub-family, and GNAT domain
+243230.DR_0189	NetworkNeighborAL	CL:5003	Mixed, incl. GNAT domain, and Oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen
+243230.DR_0189	NetworkNeighborAL	CL:5004	Mostly uncharacterized, incl. Carboxysome, and Glutaredoxin
+243230.DR_0189	NetworkNeighborAL	CL:5021	Mixed, incl. DUF218 domain, and Thioredoxin family ResA/DsbE subfamily
+243230.DR_1143	NetworkNeighborAL	CL:512	Mixed, incl. GIY-YIG endonuclease, and Pyridoxamine 5-phosphate oxidase like
+243230.DR_0003	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_0070	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_0099	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_0167	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_0326	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_0423	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_0596	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_0906	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_1902	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_1913	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_1916	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_2275	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_A0346	NetworkNeighborAL	CL:531	DNA repair, and DNA replication
+243230.DR_0099	NetworkNeighborAL	CL:533	Homologous recombination, and DNA repair complex
+243230.DR_0596	NetworkNeighborAL	CL:533	Homologous recombination, and DNA repair complex
+243230.DR_0906	NetworkNeighborAL	CL:533	Homologous recombination, and DNA repair complex
+243230.DR_1902	NetworkNeighborAL	CL:533	Homologous recombination, and DNA repair complex
+243230.DR_1913	NetworkNeighborAL	CL:533	Homologous recombination, and DNA repair complex
+243230.DR_1916	NetworkNeighborAL	CL:533	Homologous recombination, and DNA repair complex
+243230.DR_2275	NetworkNeighborAL	CL:533	Homologous recombination, and DNA repair complex
+243230.DR_0596	NetworkNeighborAL	CL:534	DNA repair, and Nucleic acid conformation isomerase activity
+243230.DR_0906	NetworkNeighborAL	CL:534	DNA repair, and Nucleic acid conformation isomerase activity
+243230.DR_1902	NetworkNeighborAL	CL:534	DNA repair, and Nucleic acid conformation isomerase activity
+243230.DR_1913	NetworkNeighborAL	CL:534	DNA repair, and Nucleic acid conformation isomerase activity
+243230.DR_1916	NetworkNeighborAL	CL:534	DNA repair, and Nucleic acid conformation isomerase activity
+243230.DR_2275	NetworkNeighborAL	CL:534	DNA repair, and Nucleic acid conformation isomerase activity
+243230.DR_0596	NetworkNeighborAL	CL:536	DNA repair, and UvrD-like helicase C-terminal domain
+243230.DR_1902	NetworkNeighborAL	CL:536	DNA repair, and UvrD-like helicase C-terminal domain
+243230.DR_2275	NetworkNeighborAL	CL:536	DNA repair, and UvrD-like helicase C-terminal domain
+243230.DR_0596	NetworkNeighborAL	CL:537	Endodeoxyribonuclease complex, and Double-strand break repair
+243230.DR_2275	NetworkNeighborAL	CL:537	Endodeoxyribonuclease complex, and Double-strand break repair
+243230.DR_0219	NetworkNeighborAL	CL:5389	Mostly uncharacterized, incl. Iron-sulfur cluster assembly, and Sulfurtransferase activity
+243230.DR_1297	NetworkNeighborAL	CL:5475	Mostly uncharacterized, incl. Acetyltransferase (GNAT) domain, and RNase H
+243230.DR_2255	NetworkNeighborAL	CL:5475	Mostly uncharacterized, incl. Acetyltransferase (GNAT) domain, and RNase H
+243230.DR_1297	NetworkNeighborAL	CL:5499	Mostly uncharacterized, incl. MFS_1 like family, and Diverse Substrate Transporter
+243230.DR_2255	NetworkNeighborAL	CL:5499	Mostly uncharacterized, incl. MFS_1 like family, and Diverse Substrate Transporter
+243230.DR_1297	NetworkNeighborAL	CL:5500	Mixed, incl. Diverse Substrate Transporter, and Transposase IS4-like domain
+243230.DR_0596	NetworkNeighborAL	CL:551	Endodeoxyribonuclease complex
+243230.DR_2275	NetworkNeighborAL	CL:551	Endodeoxyribonuclease complex
+243230.DR_2255	NetworkNeighborAL	CL:5511	MFS_1 like family, and Bacterial Acetyltransferase
+243230.DR_1208	NetworkNeighborAL	CL:5542	Mixed, incl. HUH transposase Y1 type, and Helix-turn-helix domain
+243230.DR_1209	NetworkNeighborAL	CL:5542	Mixed, incl. HUH transposase Y1 type, and Helix-turn-helix domain
+243230.DR_2574	NetworkNeighborAL	CL:5542	Mixed, incl. HUH transposase Y1 type, and Helix-turn-helix domain
+243230.DR_2574	NetworkNeighborAL	CL:5611	Mostly uncharacterized, incl. Heavy-metal-associated domain, and Helix-turn-helix XRE-family like proteins
+243230.DR_2574	NetworkNeighborAL	CL:5612	Mostly uncharacterized, incl. Helix-turn-helix XRE-family like proteins, and Glutaredoxin
+243230.DR_2574	NetworkNeighborAL	CL:5638	Helix-turn-helix XRE-family like proteins, and Glutaredoxin
+243230.DR_0099	NetworkNeighborAL	CL:593	DNA polymerase activity, and DNA polymerase complex
+243230.DR_0003	NetworkNeighborAL	CL:609	Response to gamma radiation, and Peptidase S24/S26A/S26B/S26C
+243230.DR_0070	NetworkNeighborAL	CL:609	Response to gamma radiation, and Peptidase S24/S26A/S26B/S26C
+243230.DR_0167	NetworkNeighborAL	CL:609	Response to gamma radiation, and Peptidase S24/S26A/S26B/S26C
+243230.DR_0326	NetworkNeighborAL	CL:609	Response to gamma radiation, and Peptidase S24/S26A/S26B/S26C
+243230.DR_0423	NetworkNeighborAL	CL:609	Response to gamma radiation, and Peptidase S24/S26A/S26B/S26C
+243230.DR_A0346	NetworkNeighborAL	CL:609	Response to gamma radiation, and Peptidase S24/S26A/S26B/S26C
+243230.DR_2256	NetworkNeighborAL	CL:675	Microbial metabolism in diverse environments, and Carboxylic acid metabolic process
+243230.DR_0139	NetworkNeighborAL	CL:84	Gene expression, and Bacterial secretion system
+243230.DR_2174	NetworkNeighborAL	CL:84	Gene expression, and Bacterial secretion system
+243230.DR_0139	NetworkNeighborAL	CL:86	Gene expression, and Bacterial secretion system
+243230.DR_2174	NetworkNeighborAL	CL:86	Gene expression, and Bacterial secretion system
+243230.DR_0139	NetworkNeighborAL	CL:88	Translation, and Ribonucleoprotein complex binding
+243230.DR_2174	NetworkNeighborAL	CL:88	Translation, and Ribonucleoprotein complex binding
+243230.DR_2256	NetworkNeighborAL	CL:897	Pentose phosphate pathway, and Glycolysis / Gluconeogenesis
+243230.DR_2256	NetworkNeighborAL	CL:898	Pentose phosphate pathway, and Glycolysis / Gluconeogenesis
+243230.DR_2256	NetworkNeighborAL	CL:899	Pentose phosphate pathway, and Glycolysis / Gluconeogenesis
+243230.DR_0139	NetworkNeighborAL	CL:90	Translation, and Ribonucleoprotein complex binding
+243230.DR_2174	NetworkNeighborAL	CL:90	Translation, and Ribonucleoprotein complex binding
+243230.DR_2256	NetworkNeighborAL	CL:900	Nicotinamide nucleotide metabolic process, and Phosphoenolpyruvate carboxykinase activity
+243230.DR_2256	NetworkNeighborAL	CL:902	Carbon fixation by Calvin cycle, and Glycolysis
+243230.DR_0139	NetworkNeighborAL	CL:93	Ribosome, and Translation factor activity

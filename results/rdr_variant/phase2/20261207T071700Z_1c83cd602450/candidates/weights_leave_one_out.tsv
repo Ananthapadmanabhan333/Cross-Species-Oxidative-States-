@@ -1,0 +1,9 @@
+dropped_component	spearman_vs_base	top20_overlap
+ec	0.975306540903	0.65
+go	0.973582996769	0.65
+pathway	0.963107681453	1
+literature	0.855932333427	0.7
+perturbation	0.857524224126	0.85
+module	0.982979598937	0.95
+role	0.912042828011	1
+homology	0.992629714761	0.6

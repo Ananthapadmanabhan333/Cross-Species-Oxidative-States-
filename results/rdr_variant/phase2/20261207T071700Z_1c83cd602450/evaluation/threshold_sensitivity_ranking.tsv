@@ -1,0 +1,7 @@
+threshold	top20_overlap_with_primary	eligible_pairs	candidate_analogues
+0.4	0.8	13743	81
+0.5	0.9	12825	81
+0.6	0.95	9584	81
+0.7	1	8096	81
+0.8	0.95	7373	81
+0.9	0.85	5086	81

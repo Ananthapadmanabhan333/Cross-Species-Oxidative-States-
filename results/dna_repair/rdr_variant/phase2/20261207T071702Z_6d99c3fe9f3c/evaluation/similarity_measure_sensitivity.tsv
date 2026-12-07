@@ -1,0 +1,4 @@
+measure	top20_overlap_with_primary	candidate_analogues	rank_of_recA_RAD51	rank_of_ligA_LIG1	rank_of_mutL_MLH1
+ochiai	1	90	127	301	115
+simgic	0.9	67	371	357	302
+min	0.5	108	11	465	4

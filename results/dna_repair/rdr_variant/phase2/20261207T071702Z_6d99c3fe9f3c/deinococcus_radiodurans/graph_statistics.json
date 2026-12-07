@@ -1,0 +1,19 @@
+{
+  "nodes": 75,
+  "edges": 138,
+  "density": 0.04973,
+  "isolated_nodes": 27,
+  "connected_nodes": 48,
+  "connected_components": 28,
+  "non_trivial_components": 1,
+  "largest_component_nodes": 48,
+  "largest_component_edges": 138,
+  "degree_mean": 3.68,
+  "degree_median": 2.0,
+  "degree_max": 25,
+  "transitivity": 0.389578,
+  "average_clustering": 0.348367,
+  "lcc_average_shortest_path_hops": 2.542553,
+  "lcc_diameter_hops": 6,
+  "degree_assortativity": -0.188615
+}
