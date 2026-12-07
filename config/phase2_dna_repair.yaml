@@ -69,7 +69,8 @@ alignment:
   max_iterations: 500
   tolerance: 1.0e-9
   null_permutations: 1000       # random one-to-one maps (weak baseline: no optimisation)
-  rewired_null_samples: 100     # degree-preserving rewired D. radiodurans graphs, aligned identically
+  rewired_null_samples: 1000      # degree-preserving rewired D. radiodurans graphs, aligned identically
+                                  # (1,000 so that p is not limited to >= 0.0099)
 
 kegg:
   # KEGG REST link/ko/<org>: KO assignment of every gene, fetched once per organism and cached.
@@ -94,7 +95,38 @@ coverage_variant:
   enabled: true
   alphas: [1.0, 0.8]
   max_iterations: 200
-  rewired_null_samples: 200     # 27-node graph: cheap, and 20 samples cannot resolve p < 0.048
+  rewired_null_samples: 1000    # same resolution as the main alignment tests
+
+channel_robustness:
+  # STRING passes evidence between orthologs ("transferred" channels), so edge conservation between
+  # orthologous pairs is partly built into the combined score. Both species' networks are rebuilt
+  # from STRING v12.5 per-channel scores (protein.links.full, CC BY 4.0) without the transferred
+  # and/or text-mining channels, re-thresholded at the primary threshold, and every IsoRank test is
+  # repeated. Prepared by scripts/extract_string_channels.py.
+  enabled: true
+  files:
+    deinococcus_radiodurans: data/string_channels/243230.protein.links.full.v12.5.txt.gz
+    homo_sapiens: data/string_channels/9606.protein.links.full.v12.5.seed_subset.txt.gz
+  variants: [no_transferred, no_textmining, direct_no_textmining, direct_experiments_coexpression]
+  alphas: [1.0, 0.8, 0.5]
+  rewired_null_samples: 1000
+  min_edges_for_alignment: 5   # fewer D. radiodurans edges: the test is not run (reported as skipped)
+
+benchmark:
+  # Known non-homologous isofunctional enzymes (Omelchenko et al. 2010, Biol Direct 5:31, Table S2)
+  # described by the Pfam families of each structural form; see src/analysis/benchmark.py.
+  enabled: true
+  known_analogues: config/known_analogues.tsv
+
+# Deinococcus-specific factors reported individually, including when nothing is found.
+genus_specific_proteins:
+  - {locus_tag: DR_0423, name: DdrA}
+  - {locus_tag: DR_0070, name: DdrB}
+  - {locus_tag: DR_0003, name: DdrC}
+  - {locus_tag: DR_0326, name: DdrD}
+  - {locus_tag: DR_A0346, name: PprA}
+  - {locus_tag: DR_0167, name: IrrE}
+  - {locus_tag: DR_2574, name: DdrO}
 
 ranking:
   # Weights for evidence components (each component scored 0-1, or missing). Score of a pair =

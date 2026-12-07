@@ -1,0 +1,44 @@
+# D. radiodurans radiation/desiccation response (RDR) regulon: the DdrO repressor, the IrrE (PprI)
+# protease that cleaves it, and the genes Eugenie et al. 2021 (Cells 10:2536, doi:10.3390/cells10102536,
+# Table 2) place in the DdrO regulon because they meet all three criteria: DdrO ChIP-seq peak,
+# DdrO-dependent induction (RNA-seq) and an RDR motif. The two transposase rows that Table 2 marks
+# "ambiguous" are left out. IrrE is not DdrO-regulated; it is added as the regulon's activator
+# (Devigne et al. 2015, Mol Microbiol 96:1069, doi:10.1111/mmi.12991).
+# ssb is listed under its UniProt/STRING locus tag DR_0099 (Table 2 gives the White et al. 1999 ID
+# DR0100). mutS (DR1039) and helD (DR1572) have no UniProtKB or STRING entry for strain R1; they stay
+# listed and are reported as unresolved by Phase 1.
+locus_tag	gene	table2_group	source
+DR_0003	ddrC	Replication, recombination, and repair	Eugenie2021_Table2
+DR_0070	ddrB	Replication, recombination, and repair	Eugenie2021_Table2
+DR_0099	ssb	Replication, recombination, and repair	Eugenie2021_Table2
+DR_0326	ddrD	Replication, recombination, and repair	Eugenie2021_Table2
+DR_0423	ddrA	Replication, recombination, and repair	Eugenie2021_Table2
+DR_0596	ruvB	Replication, recombination, and repair	Eugenie2021_Table2
+DR_0906	gyrB	Replication, recombination, and repair	Eugenie2021_Table2
+DR_1039	mutS	Replication, recombination, and repair	Eugenie2021_Table2
+DR_1916	recG	Replication, recombination, and repair	Eugenie2021_Table2
+DR_1572	helD	Replication, recombination, and repair	Eugenie2021_Table2
+DR_1902	recD	Replication, recombination, and repair	Eugenie2021_Table2
+DR_1913	gyrA	Replication, recombination, and repair	Eugenie2021_Table2
+DR_2069	ligA	Replication, recombination, and repair	Eugenie2021_Table2
+DR_2275	uvrB	Replication, recombination, and repair	Eugenie2021_Table2
+DR_2338	cinA	Replication, recombination, and repair	Eugenie2021_Table2
+DR_A0346	pprA	Replication, recombination, and repair	Eugenie2021_Table2
+DR_2574	ddrO	Regulation of transcription	Eugenie2021_Table2
+DR_0139	hflX	Translation and post-translational modification	Eugenie2021_Table2
+DR_2174	leuS	Translation and post-translational modification	Eugenie2021_Table2
+DR_2255		Translation and post-translational modification	Eugenie2021_Table2
+DR_2441	ddrN	Translation and post-translational modification	Eugenie2021_Table2
+DR_0217		Metabolism and metabolic transport	Eugenie2021_Table2
+DR_0561		Metabolism and metabolic transport	Eugenie2021_Table2
+DR_1297		Metabolism and metabolic transport	Eugenie2021_Table2
+DR_2256	tkt	Metabolism and metabolic transport	Eugenie2021_Table2
+DR_A0275		Metabolism and metabolic transport	Eugenie2021_Table2
+DR_0219	ddrF	Unknown function	Eugenie2021_Table2
+DR_0685		Unknown function	Eugenie2021_Table2
+DR_1143		Unknown function	Eugenie2021_Table2
+DR_1571		Unknown function	Eugenie2021_Table2
+DR_2173		Unknown function	Eugenie2021_Table2
+DR_A0165		Unknown function	Eugenie2021_Table2
+DR_C0023		Unknown function	Eugenie2021_Table2
+DR_0167	irrE	Regulator (activator)	Devigne2015

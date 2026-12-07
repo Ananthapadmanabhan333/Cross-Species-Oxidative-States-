@@ -1,8 +1,8 @@
 # Phase 2 findings: oxidative-stress defence networks, D. radiodurans vs human
 
-Reference run: `results/phase2/20261111T155419Z_860ea5376e14/` (generated report:
-`technical_report.md`). Seed-sensitivity runs: `20261111T155550Z_08cd65edddb8` (seed 1) and
-`20261111T155716Z_39fa731cabef` (seed 987654). Input: Phase 1 run `20261025T174736Z_5bbc7e723df4`
+Reference run: `results/phase2/20261207T071654Z_3de3b960a31b/` (generated report:
+`technical_report.md`). Seed-sensitivity runs: `20261207T071654Z_ee0cc245f3db` (seed 1) and
+`20261207T071657Z_8162104afdfa` (seed 987654). Input: Phase 1 run `20261025T174736Z_5bbc7e723df4`
 (STRING 12.5, UniProt 2026_03), re-verified by checksum before analysis.
 
 This revision adds three things:
@@ -73,19 +73,23 @@ Annotation-level evidence is therefore informative, while topology-level evidenc
 
 ## 3. Network alignment: no evidence of a conserved topology
 
-| network | prior | edges conserved | p vs random mapping | p vs degree-preserving rewired null |
-|---|---|---|---|---|
-| GO seeds (11 edges) | none (α = 1) | 9 | 0.001 | 0.10 (100 samples) |
-| GO seeds | homology (α = 0.8 / 0.5) | 8 / 7 | 0.001 | 0.63 / 0.88 |
-| KO-projected (16 edges) | none (α = 1) | 9 | 0.001 | 1.0 (200 samples) |
-| KO-projected | shared KO (α = 0.8) | 13 | 0.001 | 0.02 (200 samples) |
+1,000 degree-preserving rewired networks per test; Holm adjustment over the five tests.
+
+| network | prior | edges conserved (null mean) | p vs random mapping | p vs rewired null | Holm p |
+|---|---|---|---|---|---|
+| GO seeds (11 edges) | none (α = 1) | 9 (7.4) | 0.001 | 0.12 | 0.49 |
+| GO seeds | homology (α = 0.8) | 8 (7.6) | 0.001 | 0.65 | 1.00 |
+| GO seeds | homology (α = 0.5) | 7 (7.4) | 0.001 | 0.90 | 1.00 |
+| KO-projected (16 edges) | none (α = 1) | 9 (11.4) | 0.001 | 1.00 | 1.00 |
+| KO-projected | shared KO (α = 0.8) | 13 (8.8) | 0.001 | 0.010 | 0.050 |
 
 - **Topology alone shows no conservation** beyond what degree sequences and the density of the
   human network allow, whether coverage is low or modestly enlarged.
-- **The one low p-value (0.02) comes from the KO-prior alignment of the enlarged network.** It is
-  not independent evidence: STRING transfers association evidence between orthologs of different
-  organisms, so conservation between KO-orthologous pairs is partly built into the input scores.
+- **The one low p-value (0.010, Holm 0.050) comes from the KO-prior alignment of the enlarged
+  network.** It is not independent evidence: that network is defined by orthology, and STRING
+  transfers association evidence between orthologs (section 3.1).
 - **Beating random mappings (p = 0.001) only shows that the optimiser works.**
+- Earlier versions used 100 (KO-projected: 200) rewired samples: p = 0.10, 0.63, 0.88, 1.0, 0.02.
 
 ## 4. Candidate relationships
 

@@ -62,8 +62,8 @@ IntAct-confirmed edges (binary only) & 0 of 11 & 217 of 2,210 (9.8\%) \\
     NFE2L2/KEAP1), plus proteasome and mitochondrial modules. Both bacterial modules match the
     human antioxidant module best.
   \item \textbf{Alignment.} Global alignment (IsoRank) conserves more edges than random
-    mappings, but not more than degree-preserving rewired networks (p = 0.10 without prior;
-    0.63--0.88 with a homology prior). \textbf{Topology alone shows no conserved wiring.}
+    mappings, but not more than 1,000 degree-preserving rewired networks (p = 0.12 without prior;
+    0.65--0.90 with a homology prior). \textbf{Topology alone shows no conserved wiring.}
   \item \textbf{Orthologs (sanity check).} Reciprocal best hits recover katA--CAT, sodA--SOD2,
     msrB--MSRB3 and the bacterial peroxiredoxin with PRDX2.
   \item \textbf{Candidate analogues.} Superoxide dismutation by unrelated families: bacterial
@@ -104,10 +104,12 @@ IntAct-confirmed edges (binary only) & 0 of 119 & 272 of 5,285 (5.1\%) \\
     (recA, lexA, ddrA, ddrB, pprA).
   \item \textbf{Module correspondence is weak.} Several bacterial modules match the human
     base-excision module best, because generic repair terms dominate the module profiles.
-  \item \textbf{Alignment.} Without a prior there is no significant conservation (p = 0.08 against
-    rewired networks). Anchored on homologs, conservation exceeds chance (p = 0.01--0.02), but STRING
-    transfers evidence between orthologs, so this is not independent evidence of conserved
-    wiring.
+  \item \textbf{Alignment.} Without a prior there is no significant conservation (p = 0.07 against
+    1,000 rewired networks). Anchored on homologs, conservation exceeds chance (p = 0.004 and 0.001,
+    Holm-adjusted $\leq 0.012$), but it disappears when the networks are rebuilt without the evidence
+    STRING transfers between orthologs (p = 0.045, Holm 0.22) or without text mining
+    (p $\geq 0.35$). \textbf{The apparent conservation comes from STRING's evidence transfer, not
+    from conserved wiring.}
   \item \textbf{Orthologs.} nth--NTHL1, DR\_0354--APEX1, DR\_2285--MUTYH, ung--UNG,
     mutL--MLH1, recA--DMC1; homologs include recA--RAD51, RecQ--WRN and ddrA--RAD52
     \cite{harris2004}.
@@ -119,8 +121,8 @@ IntAct-confirmed edges (binary only) & 0 of 119 & 272 of 5,285 (5.1\%) \\
   \item \textbf{Curated evidence changes interpretations.} lexA deletion does not change
     radiation survival \cite{jolivet2006}, despite its GO ``DNA repair'' label; pprA loss
     reduces radiation resistance \cite{narumi2004}, but $\Delta$pprA repairs double-strand
-    breaks efficiently and its defect lies in segregation \cite{devigne2013}. pprA has no
-    supported human counterpart.
+    breaks efficiently and its defect lies in segregation \cite{devigne2013}. pprA's best human
+    partner, SWI5, shares only GO annotation with it; the same holds for DdrA and DdrB.
 \end{itemize}
 
 \subsection{Ranking and robustness (Phase 4)}
@@ -178,11 +180,14 @@ phase & done & not done / different \\
 \subsection{Limitations}
 
 \begin{itemize}
-  \item STRING edges are functional associations, partly transferred between organisms through
-    orthology. IntAct, BioGRID and MINT hold no physical interactions for the bacterial seed
+  \item STRING edges are functional associations, mostly transferred between organisms through
+    orthology or text-mined (DNA repair: 119 bacterial edges, 18 without either). IntAct, BioGRID and MINT hold no physical interactions for the bacterial seed
     proteins, so physical-interaction comparison across the two species is not possible.
   \item Most bacterial GO annotation is electronic. ``No detected homology'' cannot exclude
-    very remote homology.
+    very remote homology, although no candidate analogue shares a fold with its partner in
+    AlphaFold models (TM-score $\leq 0.43$; all ortholog controls are similar).
+  \item For enzymes with an EC number, ``same EC, no detected homology'' recovers the known
+    non-homologous isofunctional enzymes (11 of 24 pairs) as well as the full ranking does.
   \item Curated mutant evidence covers 12 bacterial proteins, from abstracts only. Human
     perturbation evidence comes only from GO evidence codes.
   \item Broad EC numbers (e.g. EC 2.7.7.7, any DNA polymerase) inflate some analogues.
@@ -206,9 +211,9 @@ Code, cached data, reference runs and detailed reports are in the project reposi
 
 \begin{itemize}
   \item Repository: \url{https://github.com/Ananthapadmanabhan333/Cross-Species-Oxidative-States-}
-    (release \texttt{v0.3.0})
-  \item Oxidative-stress reference run: \texttt{20261111T155419Z\_860ea5376e14}
-  \item DNA-repair reference run: \texttt{20261111T155841Z\_73788e2787df}
+    (release \texttt{v0.5.0})
+  \item Oxidative-stress reference run: \texttt{20261207T071654Z\_3de3b960a31b}
+  \item DNA-repair reference run: \texttt{20261206T213822Z\_3fcbccd87e1a}
 \end{itemize}
 
 \begin{thebibliography}{9}

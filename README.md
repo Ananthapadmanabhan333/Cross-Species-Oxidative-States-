@@ -23,18 +23,29 @@ checksummed, and CI re-runs the reference analyses on every push.
 | | Oxidative stress | DNA repair |
 |---|---|---|
 | Networks (*D. radiodurans* / human proteins, STRING score ≥ 0.7) | 16 / 382 | 52 / 426 |
-| Topology conserved beyond degree-preserving nulls? | no (p = 0.10) | no (p = 0.08); with a homology prior p = 0.01–0.02 |
+| Topology conserved beyond 1,000 degree-preserving nulls? | no (p = 0.12) | no (p = 0.07) |
+| Homology-anchored alignment | not significant | p ≤ 0.004 (Holm ≤ 0.012), **but not without STRING's transferred or text-mined evidence** (p ≥ 0.045, Holm ≥ 0.22) |
+| Bacterial edges without transferred evidence and text mining | 5 of 11 | 18 of 119 |
+| Known non-homologous enzyme pairs recovered (candidate rule / same EC, no homology) | 4 / 4 of 16 | 7 / 7 of 8 |
+| Candidate analogues sharing a fold with their partner (AlphaFold, Foldseek) | 0 of 70 | 0 of 89 |
 | Clearest candidate analogues | Mn/Fe vs Cu/Zn superoxide dismutases | Fpg/MutM vs HhH-GPD DNA glycosylases (e.g. MutM–OGG1) |
 | Experimentally confirmed bacterial interactions (IntAct, BioGRID, MINT) | none | none |
 
 - **Orthologs are recovered** as a sanity check (e.g. *katA*–CAT, *sodA*–SOD2, *nth*–NTHL1,
   *ung*–UNG), not as a discovery.
-- **Topology alone does not identify equivalent proteins.** Proposed analogues rest on shared
-  catalytic activity with independent support, not on network position.
+- **Network conservation is not independent evidence here.** The bacterial STRING networks are
+  built mostly from evidence transferred from orthologs and from text mining, and the only
+  positive alignment result disappears without it.
+- **The EC number does most of the work.** For enzymes with an EC number, "same EC, no detected
+  homology" finds the known analogues as well as the full score; the other components order those
+  pairs and find analogues without EC annotation (OsmC-family peroxiredoxins). No candidate
+  analogue shares a fold with its partner, while every ortholog control does.
 - **Curated mutant studies change interpretations.** A ΔMnSOD mutant survives gamma radiation
   *better*, pointing to non-protein Mn²⁺ antioxidants; *lexA* deletion does not affect survival
-  despite its "DNA repair" annotation; PprA acts in DNA segregation and has no supported human
-  counterpart.
+  despite its "DNA repair" annotation; PprA acts in DNA segregation, and its best human partner
+  (SWI5) shares only GO annotation.
+
+The response to the external review is in [docs/REVIEW_RESPONSE.md](docs/REVIEW_RESPONSE.md).
 
 Details: [oxidative stress](docs/PHASE2_FINDINGS.md) · [DNA repair](docs/DNA_REPAIR_FINDINGS.md) ·
 [methods](docs/PHASE2_METHODS.md) · [paper draft (IEEE format)](docs/overleaf/paper.tex) ·
@@ -93,15 +104,15 @@ release instead. Then re-run offline:
 
 | Process | Phase 1 (networks) | Phase 2 (analysis) |
 |---|---|---|
-| Oxidative stress | `results/20261025T174736Z_5bbc7e723df4` | `results/phase2/20261111T155419Z_860ea5376e14` |
-| DNA repair | `results/dna_repair/20261102T161839Z_7128c0f5ca4e` | `results/dna_repair/phase2/20261111T155841Z_73788e2787df` |
+| Oxidative stress | `results/20261025T174736Z_5bbc7e723df4` | `results/phase2/20261207T071654Z_3de3b960a31b` |
+| DNA repair | `results/dna_repair/20261102T161839Z_7128c0f5ca4e` | `results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a` |
 
 ```bash
 .venv/bin/python -m extremonet.analysis --config config/phase2_analysis.yaml --mode offline
 ```
 
 ```bash
-.venv/bin/python scripts/check_reproduction.py results/phase2/20261111T155419Z_860ea5376e14 results/phase2/<new_run_id>
+.venv/bin/python scripts/check_reproduction.py results/phase2/20261207T071654Z_3de3b960a31b results/phase2/<new_run_id>
 ```
 
 `check_reproduction.py` requires every result table to be byte-identical and every JSON summary
@@ -130,6 +141,17 @@ Random-seed sensitivity (two alternative seeds per process are committed):
 ```
 
 The DNA-repair equivalents use `config/phase1_dna_repair.yaml` and `config/phase2_dna_repair.yaml`.
+The seed-set expansion variants (GO seeds plus the DdrO/IrrE regulon) use the `*_rdr.yaml` configs.
+
+Supporting scripts:
+
+- `scripts/extract_string_channels.py` rebuilds `data/string_channels/` (STRING v12.5 per-channel
+  link tables used by the channel-robustness analysis) from the STRING download files.
+- `scripts/structure_check.py <phase2_run> [...]` compares candidate analogues, known analogues,
+  distant homologs and ortholog controls on AlphaFold DB models with Foldseek (runs Foldseek in WSL
+  on Windows; needs `~/foldseek/bin/foldseek`). Results go to `results/structure/<timestamp>/`.
+- `scripts/summarise_runs.py <phase2_run> [...] [--structure results/structure/<id>]` prints every
+  number the manuscript reports.
 
 - `--mode online|refresh|offline` sets data acquisition: use the cache when possible, always
   re-fetch, or never touch the network.

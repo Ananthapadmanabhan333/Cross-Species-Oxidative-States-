@@ -139,6 +139,32 @@ def phase2_setup(config, tmp_path, monkeypatch):
     curated = tmp_path / "curated.tsv"
     curated.write_text(CURATED)
     cfg["curated_evidence"] = str(curated)
+    # synthetic STRING per-channel files: one direct experimental edge and one edge carried only by
+    # transferred text mining, per species
+    header = ("protein1 protein2 neighborhood neighborhood_transferred fusion cooccurence homology coexpression "
+              "coexpression_transferred experiments experiments_transferred database database_transferred "
+              "textmining textmining_transferred combined_score\n")
+
+    def channel_file(name, direct_pair, transferred_pair):
+        import gzip
+        lines = [header]
+        for (a, b), col in ((direct_pair, 9), (transferred_pair, 14)):
+            for x, y in ((a, b), (b, a)):
+                values = ["0"] * 13
+                values[col - 2] = "900"
+                lines.append(" ".join([x, y, *values, "900"]) + "\n")
+        path = tmp_path / name
+        with gzip.open(path, "wt", encoding="utf-8") as handle:
+            handle.writelines(lines)
+        return str(path)
+
+    cfg["channel_robustness"].update({
+        "files": {"deinococcus_radiodurans": channel_file("dr.gz", ("243230.DR_T001", "243230.DR_T002"),
+                                                          ("243230.DR_T003", "243230.DR_T004")),
+                  "homo_sapiens": channel_file("hs.gz", ("9606.ENSPTEST01", "9606.ENSPTEST02"),
+                                               ("9606.ENSPTEST02", "9606.ENSPTEST03"))},
+        "rewired_null_samples": 2, "min_edges_for_alignment": 1})
+    cfg["benchmark"]["known_analogues"] = str(REPO_ROOT / "config" / "known_analogues.tsv")
     cfg["_phase1"] = config
     return cfg, session, p1
 
@@ -192,6 +218,19 @@ def test_phase2_end_to_end(phase2_setup, tmp_path):
     conf = pd.read_csv(out / "homo_sapiens" / "edges_with_experimental_confirmation.tsv", sep="\t")
     assert conf.loc[conf["intact_confirmed"], ["node_u", "node_v"]].values.tolist() == [
         ["9606.ENSPTEST01", "9606.ENSPTEST02"]]
+    # channel robustness: dropping transferred evidence removes the transferred-only edge
+    nets = {(r["variant"], r["network"]): r["edges"] for r in summary["channel_robustness"]["networks"]}
+    assert nets[("all_channels", "seed_deinococcus_radiodurans")] == 2
+    assert nets[("no_transferred", "seed_deinococcus_radiodurans")] == 1
+    assert nets[("direct_experiments_coexpression", "seed_homo_sapiens")] == 1
+    assert (out / "robustness" / "channel_alignment_tests.tsv").is_file()
+    tests = pd.read_csv(out / "cross_species" / "alignment_multiple_testing.tsv", sep="\t")
+    assert len(tests) > 0 and (tests["p_holm"] >= tests["p_vs_rewired_null"] - 1e-12).all()
+    # benchmark: Fe/Mn-type synthetic SOD (PF00081) vs Cu/Zn-type (PF00080), same EC -> known analogue
+    bm = summary["known_analogue_benchmark"]
+    assert bm["positives"] == 1
+    assert {r["rule"]: r["positives_recovered"] for r in bm["rules"]}["candidate_analogue_rule"] == 1
+    assert all(r["finding"] == "not in this seed set" for r in summary["genus_specific_factors"])
     manifest = json.loads(result["manifest"].read_text())
     for item in manifest["outputs"]:
         assert sha256_file(tmp_path / item["path"]) == item["sha256"]

@@ -1,0 +1,17 @@
+ec_node	dr_string_id	name_dr	form_dr	hs_string_id	name_hs	form_hs	rank	score	eligible	category	homology_tier	ec	go	pathway	literature	perturbation	module	role
+1.11.1.15	243230.DR_1538	DR_1538	OsmC-like peroxiredoxin	9606.ENSP00000262746	PRDX1	thioredoxin-fold peroxiredoxin	63	0.592074013382	True	shared_function_annotation	none_detected		0.306913377941		1	1		
+1.11.1.15	243230.DR_1538	DR_1538	OsmC-like peroxiredoxin	9606.ENSP00000301522	PRDX2	thioredoxin-fold peroxiredoxin	106	0.563681045766	True	unsupported	none_detected		0.212270152552		1	1		
+1.11.1.15	243230.DR_1538	DR_1538	OsmC-like peroxiredoxin	9606.ENSP00000298510	PRDX3	thioredoxin-fold peroxiredoxin	66	0.587010536224	True	unsupported	none_detected		0.290035120748		1	1		
+1.11.1.15	243230.DR_1538	DR_1538	OsmC-like peroxiredoxin	9606.ENSP00000368646	PRDX4	thioredoxin-fold peroxiredoxin	58	0.594204478308	True	shared_function_annotation	none_detected		0.314014927695		1	1		
+1.11.1.15	243230.DR_1538	DR_1538	OsmC-like peroxiredoxin	9606.ENSP00000265462	PRDX5	thioredoxin-fold peroxiredoxin	46	0.615651554342	True	shared_function_annotation	none_detected		0.38550518114		1	1		
+1.11.1.15	243230.DR_1538	DR_1538	OsmC-like peroxiredoxin	9606.ENSP00000342026	PRDX6	thioredoxin-fold peroxiredoxin	64	0.590622592329	True	shared_function_annotation	none_detected		0.302075307762		1	1		
+1.11.1.15	243230.DR_1857	DR_1857	OsmC-like peroxiredoxin	9606.ENSP00000262746	PRDX1	thioredoxin-fold peroxiredoxin		0.252577157912	False	unsupported	none_detected		0.0485390877661		0.625			
+1.11.1.15	243230.DR_1857	DR_1857	OsmC-like peroxiredoxin	9606.ENSP00000301522	PRDX2	thioredoxin-fold peroxiredoxin	1242	0.397571310316	True	unsupported	none_detected		0.0335710343875		0.625	1		
+1.11.1.15	243230.DR_1857	DR_1857	OsmC-like peroxiredoxin	9606.ENSP00000298510	PRDX3	thioredoxin-fold peroxiredoxin	1160	0.401260925257	True	unsupported	none_detected		0.0458697508583		0.625	1		
+1.11.1.15	243230.DR_1857	DR_1857	OsmC-like peroxiredoxin	9606.ENSP00000368646	PRDX4	thioredoxin-fold peroxiredoxin		0.252998330593	False	unsupported	none_detected		0.0496622149138		0.625			
+1.11.1.15	243230.DR_1857	DR_1857	OsmC-like peroxiredoxin	9606.ENSP00000265462	PRDX5	thioredoxin-fold peroxiredoxin	1113	0.405790571053	True	unsupported	none_detected		0.0609685701782		0.625	1		
+1.11.1.15	243230.DR_1857	DR_1857	OsmC-like peroxiredoxin	9606.ENSP00000342026	PRDX6	thioredoxin-fold peroxiredoxin	1155	0.401832180605	True	unsupported	none_detected		0.0477739353487		0.625	1		
+1.15.1.1	243230.DR_A0202	DR_A0202	Cu/Zn superoxide dismutase	9606.ENSP00000446252	SOD2	Fe/Mn superoxide dismutase	82	0.575419139393	True	candidate_analogue	none_detected	1	0.252678928408	0.39971937337	0.75	1	0.461607447648	0.688986493616
+1.15.1.1	243230.DR_1279	sodA	Fe/Mn superoxide dismutase	9606.ENSP00000270142	SOD1	Cu/Zn superoxide dismutase	121	0.551036485012	True	candidate_analogue	none_detected	1	0.222695168261	0.418730416217	1	0.5	0.461607447648	0.586619025755
+1.15.1.1	243230.DR_1279	sodA	Fe/Mn superoxide dismutase	9606.ENSP00000371554	SOD3	Cu/Zn superoxide dismutase	19	0.6886833347	True	candidate_analogue	none_detected	1	0.796850297474		1	0.5	0.461607447648	0.696925451092
+1.15.1.1	243230.DR_1546	sodC	Cu/Zn superoxide dismutase	9606.ENSP00000446252	SOD2	Fe/Mn superoxide dismutase	78	0.578312912287	True	candidate_analogue	none_detected	1	0.252678928408	0.39971937337	0.75	1	0.461607447648	0.717924222554

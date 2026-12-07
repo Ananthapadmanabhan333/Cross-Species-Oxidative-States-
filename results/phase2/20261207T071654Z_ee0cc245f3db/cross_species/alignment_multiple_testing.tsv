@@ -1,0 +1,6 @@
+network	alpha	edges_in_dr	edges_conserved	rewired_null_samples	rewired_null_mean_conserved	p_vs_rewired_null	p_holm	p_bh
+seed	1	11	9	1000	7.392	0.108891108891	0.435564435564	0.272227772228
+seed	0.8	11	8	1000	7.566	0.643356643357	1	1
+seed	0.5	11	7	1000	7.454	0.919080919081	1	1
+ko_projected	1	16	9	1000	11.313	1	1	1
+ko_projected	0.8	16	13	1000	8.949	0.022977022977	0.114885114885	0.114885114885

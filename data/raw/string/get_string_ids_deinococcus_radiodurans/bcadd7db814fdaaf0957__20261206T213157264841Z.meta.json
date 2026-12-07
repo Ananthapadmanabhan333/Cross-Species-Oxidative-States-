@@ -1,0 +1,24 @@
+{
+  "source": "string",
+  "endpoint": "get_string_ids_deinococcus_radiodurans",
+  "description": "map 48 identifiers to STRING (species=1299)",
+  "request_key": "bcadd7db814fdaaf0957",
+  "method": "POST",
+  "url": "https://string-db.org/api/json/get_string_ids",
+  "params": {
+    "caller_identity": "extremonet_phase1",
+    "echo_query": "1",
+    "identifiers": "O32504\rO32508\rQ59337\rQ9RRB8\rQ9RRP7\rQ9RS52\rQ9RS71\rQ9RS72\rQ9RS85\rQ9RSF0\rQ9RSF1\rQ9RSQ5\rQ9RSY7\rQ9RT50\rQ9RT53\rQ9RT63\rQ9RTA8\rQ9RU24\rQ9RU48\rQ9RU56\rQ9RUK6\rQ9RUT5\rQ9RUV2\rQ9RV21\rQ9RV22\rQ9RV86\rQ9RVW5\rQ9RW23\rQ9RWI3\rQ9RWV4\rQ9RX92\rQ9RXI7\rQ9RXT7\rQ9RXT9\rQ9RXW6\rQ9RXY7\rQ9RY13\rQ9RY51\rQ9RY80\rQ9RYE6\rQ9RYL1\rQ9RYN5\rQ9RYQ0\rQ9RYV4\rQ9RYY8\rQ9RZ08\rQ9RZG4\rQ9X719",
+    "limit": "1",
+    "species": "1299"
+  },
+  "retrieved_at_utc": "2026-12-06T21:31:57.264841+00:00",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "text/json; charset=utf-8",
+    "date": "Sun, 06 Dec 2026 21:31:57 GMT"
+  },
+  "bytes": 18641,
+  "sha256": "489124a1ba2d65c07c7d4636dee952e8f1470d413c297cba5a0893365dbc0616",
+  "data_file": "bcadd7db814fdaaf0957__20261206T213157264841Z.json"
+}

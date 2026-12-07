@@ -40,6 +40,18 @@ class UniProtClient:
             description=f"UniProtKB entries annotated with {', '.join(go_terms)} for {taxon_query}",
         )
 
+    def fetch_extra_seeds(self, locus_tags: list[str], taxon_query: str, species_key: str,
+                          label: str) -> RawResponse:
+        """UniProtKB entries for a literature-defined gene list, matched by ordered locus name."""
+        genes = " OR ".join(f"(gene:{tag})" for tag in sorted(locus_tags))
+        params: dict[str, Any] = {"query": f"({genes}) AND ({taxon_query})", "format": "tsv",
+                                  "fields": ",".join(SEED_FIELDS)}
+        return self.http.fetch(
+            source="uniprot", endpoint=f"extra_seeds_{species_key}", url=f"{self.base_url}/stream",
+            params=params, method="GET", ext="tsv",
+            description=f"UniProtKB entries for the {label} gene list ({len(locus_tags)} locus tags) for {taxon_query}",
+        )
+
     def fetch_entry_count(self, taxon_query: str, reviewed_only: bool, species_key: str) -> tuple[int, RawResponse]:
         """Number of UniProtKB entries for the organism (context for annotation coverage)."""
         query = f"({taxon_query})" + (" AND (reviewed:true)" if reviewed_only else "")

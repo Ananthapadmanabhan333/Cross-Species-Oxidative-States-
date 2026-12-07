@@ -1,0 +1,8 @@
+locus_tag	name	string_id	in_seed_set	degree	module	best_human_hit	best_hit_bitscore	eligible_pairs	pairs_above_speculative	homologous_partners	best_supported_partner	category	score	rank	finding
+DR_0423	DdrA	243230.DR_0423	True	3	4			426	2	RAD52 (homolog)	SWI5	shared_function_annotation	0.578243264788	241	shared_function_annotation with SWI5
+DR_0070	DdrB	243230.DR_0070	True	3	4			426	1		SWI5	shared_function_annotation	0.5785764559	240	shared_function_annotation with SWI5
+DR_0003	DdrC	243230.DR_0003	False												not in this seed set
+DR_0326	DdrD	243230.DR_0326	False												not in this seed set
+DR_A0346	PprA	243230.DR_A0346	True	4	4			426	1		SWI5	shared_function_annotation	0.544789087318	444	shared_function_annotation with SWI5
+DR_0167	IrrE	243230.DR_0167	False												not in this seed set
+DR_2574	DdrO	243230.DR_2574	False												not in this seed set

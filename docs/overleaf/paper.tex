@@ -34,17 +34,20 @@ protective proteins have no human ortholog. We asked whether protein-network ana
 human proteins that perform analogous functions without shared ancestry. We built STRING v12.5
 functional-association networks (combined score $\geq 0.7$) of the Gene Ontology--defined
 oxidative-stress and DNA-repair proteins of both species. We characterised their topology and
-Louvain modules, aligned them with IsoRank against degree-preserving null models, and ranked every
-cross-species protein pair with a transparent score that combines catalytic activity, GO and KEGG
-annotation, experimental literature, mutant phenotypes, network context and graded homology.
-Topology alone showed no conservation beyond degree-matched random graphs. Homology-anchored
-alignment of the DNA-repair networks exceeded the null (empirical $p = 0.01$--$0.02$ against 100
-rewired networks, not adjusted for multiple tests), which partly reflects
-STRING's transfer of evidence between orthologs. The ranking recovered known orthologs and proposed
-candidate analogues, most clearly Mn/Fe versus Cu/Zn superoxide dismutases and Fpg/MutM versus
-HhH-GPD DNA glycosylases. Curated mutant studies contradicted simple protective roles for
-\gene{sodA} and \gene{lexA}, and no experimentally determined physical interactions exist for the
-bacterial proteins in IntAct, BioGRID or MINT. All results are computational candidates; we propose
+Louvain modules, aligned them with IsoRank against 1,000 degree-preserving null networks, and
+ranked every cross-species protein pair with a transparent score that combines catalytic activity,
+GO and KEGG annotation, experimental literature, mutant phenotypes, network context and graded
+homology. Topology alone showed no conservation beyond degree-matched random graphs.
+Homology-anchored alignment of the DNA-repair networks exceeded the null (Holm-adjusted
+$p \leq 0.012$), but the signal disappeared when the networks were rebuilt without the evidence
+STRING transfers between orthologs or without text mining, which together supply most bacterial
+edges. The candidate-analogue rule recovered 11 of 24 known non-homologous isofunctional enzyme
+pairs, the same ones as the EC number alone; the integrated score helped mainly where EC annotation
+was missing. No candidate analogue shared a fold with its partner in AlphaFold models, whereas
+every ortholog control did. The clearest candidates remain Mn/Fe versus Cu/Zn superoxide dismutases
+and Fpg/MutM versus HhH-GPD DNA glycosylases. Curated mutant studies contradicted simple protective
+roles for \gene{sodA} and \gene{lexA}, and the Deinococcus-specific factors DdrA, DdrB and PprA had
+no human partner beyond shared GO annotation. All results are computational candidates; we propose
 specific complementation experiments to test them.
 \end{abstract}
 
@@ -74,16 +77,20 @@ compared in detail \cite{guzzi2018}.
 In practice the comparison runs into three problems. First, experimental interaction data for the
 bacterium are almost absent: IntAct, BioGRID and MINT hold no physical interactions among the \Dr\
 proteins studied here (Section~\ref{sec:physical}). Second, the functional associations that are
-available are easy to over-read as physical contacts. Third, there is no reference set of known
-cross-species analogues, so the accuracy of a prediction cannot be measured. We built the analysis
-around these limits and report negative results alongside positive ones. We contribute:
+available are easy to over-read as physical contacts, and many of them are transferred from
+other organisms through orthology, which can make networks look conserved by construction. Third,
+known cross-species analogues exist only as small curated lists, so the accuracy of a prediction
+can be checked only in part. We built the analysis around these limits and report negative results
+alongside positive ones. We contribute:
 \begin{itemize}
   \item a reproducible pipeline that builds and quality-controls cross-species networks from
     public resources, with cached and checksummed inputs and byte-identical reruns;
   \item an evidence-graded classification that separates orthologs, homologs, distant homologs
     (shared fold only) and candidate analogues, and never treats missing evidence as negative;
-  \item network alignment tested against degree-preserving null models rather than random
-    mappings alone;
+  \item network alignment tested against degree-preserving null models, corrected for multiple
+    testing and repeated on networks rebuilt without evidence transferred between orthologs;
+  \item an evaluation of the candidate analogues against known non-homologous isofunctional
+    enzymes, against a baseline that uses the EC number alone, and against predicted structures;
   \item an application to two processes, oxidative-stress defence and DNA repair, including
     negative results and literature findings that contradict simple interpretations.
 \end{itemize}
@@ -107,11 +114,12 @@ configuration files and copied into each run's manifest.
 \node[box, below=of net] (topo) {\textbf{Topology:} centralities, hubs/bottlenecks,
   Louvain modules (50 seeds, ARI), FDR-controlled enrichment};
 \node[box, below=of topo] (cmp) {\textbf{Cross-species comparison:} module correspondence;
-  IsoRank alignment vs.\ random and degree-preserving nulls};
+  IsoRank alignment vs.\ random and degree-preserving nulls, repeated on networks rebuilt
+  without transferred or text-mining evidence};
 \node[box, below=of cmp] (rank) {\textbf{Evidence integration:} 8 components, graded homology,
   rule-based categories, weighted score};
-\node[box, below=of rank] (rob) {\textbf{Robustness:} weights, threshold, similarity measure,
-  random and hash seeds; embeddings as a baseline};
+\node[box, below=of rank] (rob) {\textbf{Evaluation and robustness:} known non-homologous
+  enzymes, EC-only baseline, AlphaFold/Foldseek structure check; weights, threshold, seeds};
 \foreach \src/\dst in {data/net, net/topo, topo/cmp, cmp/rank, rank/rob} \draw[arr] (\src) -- (\dst);
 \end{tikzpicture}
 \caption{Analysis workflow. Every step reads cached, checksummed inputs and writes a manifest.}
@@ -126,7 +134,12 @@ GO:0098869 (cellular oxidant detoxification) and GO:0016209 (antioxidant activit
 stress, and GO:0006281 (DNA repair) for DNA repair. For human, only reviewed (Swiss-Prot) entries
 are used; for \Dr, which has few reviewed entries, all entries are used. Seeds are mapped to
 STRING v12.5 \cite{string2025}, which resolves \Dr\ (NCBI 1299) to strain R1 (taxon 243230).
-Unmapped seeds are reported and never substituted.
+Unmapped seeds are reported and never substituted. Because GO annotation yields only 16 bacterial
+oxidative-stress seeds, each analysis is repeated with an expanded bacterial seed set that adds
+the radiation/desiccation response (RDR) regulon: the genes that Eug\'enie \emph{et al.}\
+\cite{eugenie2021} assign to the DdrO regulon by ChIP-seq, DdrO-dependent induction and the RDR
+motif, plus the DdrO repressor and the IrrE protease that cleaves it \cite{devigne2015}. Of the
+34 listed genes, 32 resolve in UniProtKB; mutS and helD have no entry for strain R1.
 
 Networks are retrieved from STRING at combined score $\geq 0.4$ and thresholded at $0.7$ for
 analysis, so other thresholds can be re-applied offline. Edges pass ordered quality checks
@@ -183,8 +196,22 @@ significant digits relative to the maximum, so near-ties that differ only by flo
 rounding are broken by node order rather than by the hardware. Beating random one-to-one mappings
 (1,000 samples) only shows that the optimiser works. The more informative test aligns
 degree-preserving rewired copies of the bacterial network (double-edge swaps, ten per edge)
-\cite{maslov2002} in the same way (100 samples; 200 for the smaller KO-projected network below) and
-asks whether the real network aligns better.
+\cite{maslov2002} in the same way (1,000 samples, so that $p$ can fall to $1/1001$) and asks whether
+the real network aligns better. The rewired-null tests of one analysis are treated as one family
+and adjusted with Holm's method \cite{holm1979} (family-wise error) and with Benjamini--Hochberg
+\cite{bh} (false discovery rate).
+
+STRING transfers evidence between orthologs of different organisms, so edges conserved between
+orthologous pairs are partly built into the combined score. To measure this, both species'
+networks are rebuilt from STRING's per-channel scores (protein.links.full files), which list the
+evidence transferred from other organisms separately. The combined score is recomputed with
+STRING's combination rule (prior removal, joining of direct and transferred parts, product over
+channels, prior added back once), which reproduces STRING's own score to within 0.001 for every
+\Dr\ protein pair and to within 0.002 for every human seed pair. With all channels kept, the
+networks are identical to those of the main analysis. Four variants drop, from both species, the transferred channels, the
+text-mining channels, both, or everything except direct experimental and co-expression evidence;
+each is thresholded at $0.7$ and every alignment test is repeated. Tests are not run when the
+bacterial network keeps fewer than five edges.
 
 To test whether conclusions depend on coverage, a \emph{KO-projected} bacterial network adds every
 \Dr\ gene whose KO group is carried by a human seed. It is used only for alignment, never for
@@ -248,10 +275,28 @@ edges (5 splits of 10\,\%) against common-neighbour, Jaccard and Adamic--Adar \c
 scores. Embedding rows that are zero up to rounding (for example those of nodes without edges in
 a training split) are set exactly to zero, giving a cosine of 0, instead of being normalised into
 arbitrary unit vectors. Embeddings were not compared across species, because independently
-factorised graphs share no coordinate system. As there is no ground truth for analogy, we report
-only a proxy: how well
-each component separates known ortholog pairs from other pairs, with an AUC treated as evaluable
-only for at least 10 positive pairs.
+factorised graphs share no coordinate system. As a proxy, we report how well each component
+separates known ortholog pairs from other pairs, with an AUC treated as evaluable only for at
+least 10 positive pairs.
+
+\emph{Known analogues.} Omelchenko \emph{et al.}\ \cite{omelchenko2010} list enzyme activities (EC
+nodes) carried out by two or more structurally unrelated protein folds. Each fold-level form of
+the EC nodes that occur in our networks is described by the Pfam families that define it; a
+protein belongs to a form if it carries one of these families and an EC number of the node (or,
+for a node-specific family such as OsmC, the family alone). A bacterial--human pair in the same
+EC node but in different forms is a known analogue. Peroxiredoxin, EC~1.11.1.15 in that list,
+is matched through its successors EC~1.11.1.24--29. We report how many known analogues the
+candidate-analogue rule and two baselines recover (``same complete EC number, no detected
+homology'' and ``same EC sub-subclass, no detected homology''), and the AUC with which the score,
+an EC-only score and scores leaving out groups of components rank them. Pairs that are not known
+analogues are not known negatives, so these AUCs measure enrichment, not accuracy.
+
+\emph{Structure check.} For every candidate-analogue pair, every known analogue, the ten
+best-ranked distant-homolog pairs and five ortholog pairs (a positive control) per analysis, the
+AlphaFold models \cite{alphafold2021,afdb2024} of both proteins are compared with Foldseek
+\cite{foldseek2024} in exhaustive mode. A pair is called structurally similar if the TM-score
+normalised by the shorter protein is at least 0.5, the threshold above which two proteins mostly
+share a fold \cite{xuzhang2010}, or the Foldseek E-value is at most $10^{-3}$.
 
 \subsection{Implementation}
 
@@ -260,7 +305,7 @@ cached immutably with SHA-256 checksums; inputs are re-verified before each anal
 writes a manifest, and result tables are byte-identical across reruns, Python hash seeds and CPU
 instruction sets; continuous integration re-runs both reference analyses on a fresh machine and
 requires identical results. It runs with
-one command and has 93 automated tests with mocked APIs.
+one command and has 97 automated tests with mocked APIs.
 
 \section{Results}
 
@@ -323,47 +368,89 @@ profiles.
 Table~\ref{tab:alignment} shows the alignment tests. All alignments conserved more edges than
 random mappings ($p = 1/1001$, the smallest value 1,000 samples can give), but this only confirms
 that the optimiser works. Against degree-preserving rewired networks, oxidative-stress topology
-showed no conservation, either for
-the seed network or for the KO-projected network. The only low $p$-value (0.02) came from the
-KO-prior alignment of the projected network, which is not independent evidence (see below). For
-DNA repair, topology alone was not significant either ($p = 0.08$), while homology-anchored alignment
-exceeded the null ($p = 0.01$--$0.02$; KO-projected variant $p = 0.005$). With 100 rewired samples the
-smallest attainable $p$ is $1/101 \approx 0.01$ (and $1/201$ with 200 samples), so these values
-sit at the resolution limit of the test. The nine reported tests are not adjusted for multiple
-comparisons; after Bonferroni correction only the KO-projected DNA-repair alignment ($p = 0.005$)
-would remain below 0.05.
-
-These $p$-values must be read with one caveat. STRING transfers association evidence between
-orthologs of different organisms, so edge conservation between orthologous pairs is partly built
-into the input scores. The DNA-repair result is therefore consistent with conserved pathway
-structure but cannot demonstrate it.
+showed no conservation, either for the seed network or for the KO-projected network. The only low
+$p$-value came from the KO-prior alignment of the projected network ($p = 0.010$, Holm-adjusted
+0.050), which is not independent evidence because that network is defined by orthology. For DNA
+repair, topology alone was not significant ($p = 0.07$), while homology-anchored alignment
+exceeded the null ($p = 0.004$ and $0.001$; KO-projected network $p = 0.001$), and these three
+tests remain significant after Holm adjustment across the five tests of the process ($p \leq
+0.012$).
 
 \begin{table}[t]
 \centering
-\caption{IsoRank alignment against degree-preserving rewired nulls (empirical $p$; 100
-samples, 200 for the KO-projected network)}
+\caption{IsoRank alignment against 1,000 degree-preserving rewired networks: conserved
+bacterial edges (null mean), empirical $p$ and Holm-adjusted $p$ within each process}
 \label{tab:alignment}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\begin{tabular}{lrr}
+\begin{tabular}{lrrr}
 \toprule
-prior ($\alpha$) & conserved edges & $p$ \\
+prior ($\alpha$) & conserved (null) & $p$ & Holm \\
 \midrule
-\multicolumn{3}{l}{\emph{Oxidative stress, seed network (11 edges)}} \\
-\quad none (1.0) & 9 & 0.10 \\
-\quad homology (0.8) & 8 & 0.63 \\
-\quad homology (0.5) & 7 & 0.88 \\
+\multicolumn{4}{l}{\emph{Oxidative stress, seed network (11 edges)}} \\
+\quad none (1.0) & 9 (7.4) & 0.12 & 0.49 \\
+\quad homology (0.8) & 8 (7.6) & 0.65 & 1.00 \\
+\quad homology (0.5) & 7 (7.4) & 0.90 & 1.00 \\
+\multicolumn{4}{l}{\emph{Oxidative stress, KO-projected network (16 edges)}} \\
+\quad none (1.0) & 9 (11.4) & 1.00 & 1.00 \\
+\quad shared KO (0.8) & 13 (8.8) & 0.010 & 0.050 \\
 \addlinespace
-\multicolumn{3}{l}{\emph{Oxidative stress, KO-projected network (16 edges)}} \\
-\quad none (1.0) & 9 & 1.0 \\
-\quad shared KO (0.8) & 13 & 0.02 \\
-\addlinespace
-\multicolumn{3}{l}{\emph{DNA repair, seed network (119 edges)}} \\
-\quad none (1.0) & 114 & 0.08 \\
-\quad homology (0.8) & 87 & 0.02 \\
-\quad homology (0.5) & 89 & 0.01 \\
+\multicolumn{4}{l}{\emph{DNA repair, seed network (119 edges)}} \\
+\quad none (1.0) & 114 (110.1) & 0.068 & 0.14 \\
+\quad homology (0.8) & 87 (77.4) & 0.004 & 0.012 \\
+\quad homology (0.5) & 89 (75.5) & 0.001 & 0.005 \\
+\multicolumn{4}{l}{\emph{DNA repair, KO-projected network (119 edges)}} \\
+\quad none (1.0) & 114 (109.9) & 0.069 & 0.14 \\
+\quad shared KO (0.8) & 109 (93.9) & 0.001 & 0.005 \\
 \bottomrule
 \end{tabular}
+\end{table}
+
+\subsection{Does the alignment signal come from transferred evidence?}
+\label{sec:channels}
+
+STRING transfers association evidence between orthologs of different organisms, so edges between
+orthologous pairs may be conserved partly because the scores were built that way. Rebuilding the
+networks from STRING's evidence channels shows how much of the bacterial networks rests on such
+evidence (Table~\ref{tab:channels}). Without transferred evidence the bacterial DNA-repair network
+keeps 47 of its 119 edges; without text mining, 36; without either, 18; and with only direct
+experimental and co-expression evidence, a single edge. The human networks lose less (5,285 edges
+fall to 4,082, 3,110, 2,560 and 1,891). The bacterial networks are therefore built mainly from
+evidence transferred from other organisms and from text mining.
+
+The DNA-repair alignment result does not survive this. Without transferred evidence, the
+homology-anchored alignment gave $p = 0.045$ ($\alpha = 0.8$; Holm-adjusted 0.22) and $0.14$
+($\alpha = 0.5$), and the KO-prior alignment of the projected network lost its signal entirely
+($p = 1.00$). Without text mining, no test came below $p = 0.35$, and without both, the
+homology-anchored tests gave $p \geq 0.96$ and topology alone $p = 0.054$ (Holm-adjusted 0.26). The conservation of DNA-repair network structure
+reported above is therefore a property of the evidence STRING transfers between orthologs and
+extracts from the literature, not independent evidence of conserved wiring. With direct evidence
+only, there is too little bacterial network left to test. The oxidative-stress networks, which
+showed no conservation to begin with, showed none in any variant either (smallest $p = 0.025$,
+Holm-adjusted 0.12).
+
+\begin{table}[t]
+\centering
+\caption{Networks rebuilt from STRING evidence channels (edges at combined score $\geq 0.7$),
+and the DNA-repair homology-anchored alignment ($p$, Holm-adjusted $p$ in brackets)}
+\label{tab:channels}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.1cm}rrrrll}
+\toprule
+ & \multicolumn{2}{c}{oxidative} & \multicolumn{2}{c}{DNA repair} & \multicolumn{2}{c}{DNA repair $p$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+evidence kept & D.r. & H.s. & D.r. & H.s. & $\alpha = 0.8$ & $\alpha = 0.5$ \\
+\midrule
+all channels & 11 & 2,210 & 119 & 5,285 & 0.004 (0.01) & 0.001 (0.005) \\
+no transferred & 7 & 2,022 & 47 & 4,082 & 0.045 (0.22) & 0.14 (0.56) \\
+no text mining & 5 & 1,433 & 36 & 3,110 & 0.35 (1.00) & 0.59 (1.00) \\
+neither & 5 & 1,395 & 18 & 2,560 & 1.00 (1.00) & 0.96 (1.00) \\
+experiments and co-expression only & 0 & 1,065 & 1 & 1,891 & -- & -- \\
+\bottomrule
+\end{tabular}\\[3pt]
+Variants remove the channels from both species. Tests are not run with fewer than five bacterial
+edges.
 \end{table}
 
 \subsection{Candidate relationships}
@@ -490,8 +577,8 @@ supplant the enzyme \cite{gaidamakova2022}. Neither \gene{lexA} deletion nor non
 changes survival or double-strand-break repair \cite{jolivet2006}, despite its GO ``DNA repair''
 annotation. And although PprA stimulates DNA end-joining and its loss reduces radiation resistance
 \cite{narumi2004}, $\Delta$\gene{pprA} cells repair double-strand breaks efficiently, and their
-defect lies in DNA segregation and cell division \cite{devigne2013}. No human partner of PprA ranks
-above the speculative category. Each contradiction lowers the perturbation
+defect lies in DNA segregation and cell division \cite{devigne2013}. PprA's best human partner,
+SWI5, shares only GO annotation with it (Section~\ref{sec:genus}). Each contradiction lowers the perturbation
 score of the protein concerned and is listed with every pair that involves it.
 
 \subsection{Physical interactions}
@@ -506,6 +593,76 @@ subnetwork). IntAct, BioGRID and MINT contain
 no physical interactions among the bacterial seed proteins. The bacterial networks are therefore
 entirely functional-association based, and physical-interaction comparison across the two species
 is not possible with current public data.
+
+\subsection{Known analogues and the EC-only baseline}
+\label{sec:benchmark}
+
+The structural forms listed by Omelchenko \emph{et al.}\ \cite{omelchenko2010} give 16 known
+analogues in oxidative stress and 8 in DNA repair (Table~\ref{tab:benchmark}). In oxidative stress
+they are the Fe/Mn versus Cu/Zn superoxide dismutases (4 pairs) and the OsmC-family proteins DR1538
+and DR1857 paired with the thioredoxin-fold peroxiredoxins PRDX1--6 (12 pairs). In DNA repair they
+are Fpg/MutM versus the HhH-GPD AP lyases NTHL1 and OGG1, Nth versus NEIL1--3, the AlkA-type
+glycosylase DR\_2584 versus MPG, and exonuclease~III DR\_0354 versus TREX2 and RAD1.
+
+The candidate-analogue rule recovered all four SOD pairs and 7 of the 8 DNA-repair pairs; it missed
+DR\_0354--RAD1 and all twelve OsmC pairs, because neither RAD1 nor the OsmC proteins carry an EC
+number shared with their partner. The baseline ``same complete EC number, no detected homology''
+recovered exactly the same known analogues while flagging fewer pairs (8 and 40, against 81 and 90
+candidate analogues). Every candidate analogue also meets the looser baseline ``same EC
+sub-subclass, no detected homology'' (120 and 115 pairs): by construction, the rule is that
+baseline with an added requirement for pathway, GO or experimental support.
+
+Ranking tells the same story. For DNA repair, a score built from the EC component alone ranked the
+known analogues as well as the full score (AUC 0.92 against 0.90). The other components helped
+only within the set of pairs that already share an EC number (AUC 0.98 against 0.85). For oxidative
+stress, the full score ranked the known analogues well (AUC 0.87) and the EC-only score did not
+(0.49), because the OsmC pairs have no shared EC number; they were found through the literature and
+annotation components (ranks 46--106 for DR1538), and leaving out the literature components lowered
+the AUC to 0.74. The integrated score therefore adds little to the EC number when both proteins
+carry one. Its value lies in ordering and documenting the evidence for such pairs, and in finding
+the occasional analogue that the EC annotation misses.
+
+\begin{table}[t]
+\centering
+\caption{Recovery of known analogues \cite{omelchenko2010}}
+\label{tab:benchmark}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.9cm}rr}
+\toprule
+ & oxidative & DNA repair \\
+\midrule
+known analogues & 16 & 8 \\
+\multicolumn{3}{l}{\emph{pairs flagged / known analogues recovered}} \\
+\quad candidate-analogue rule & 81 / 4 & 90 / 7 \\
+\quad same complete EC, no homology & 8 / 4 & 40 / 7 \\
+\quad same EC sub-subclass, no homology & 120 / 4 & 115 / 7 \\
+\multicolumn{3}{l}{\emph{AUC, known analogues vs.\ all other pairs}} \\
+\quad full score & 0.87 & 0.90 \\
+\quad EC component only & 0.49 & 0.92 \\
+\quad without literature components & 0.74 & 0.94 \\
+\quad full / EC only, within EC baseline & 0.94 / 0.98 & 0.98 / 0.85 \\
+\bottomrule
+\end{tabular}\\[3pt]
+Pairs that are not known analogues are not known negatives, so the AUCs measure enrichment.
+\end{table}
+
+\subsection{Structure of candidate analogues}
+\label{sec:structure}
+
+AlphaFold models were available for 105 of the 112 proteins involved; the seven without one are
+human selenoproteins (GPX2, GPX3, GPX4, GPX6, SELENOT, TXNRD1) and REV3L. The positive controls
+behaved as expected: all ten ortholog pairs were structurally similar (median TM-score 0.83 and
+0.89), and none of the 24 known analogues was (TM-score at most 0.42). No candidate-analogue pair
+with models for both proteins was structurally similar either: TM-scores reached at most 0.43
+(oxidative stress, 70 pairs) and 0.42 (DNA repair, 89 pairs), and no Foldseek E-value was below
+$10^{-3}$. The candidate analogues therefore show no sign of the remote homology that sequence and
+domain searches could have missed; the absence of fold similarity supports, but does not prove,
+independent origin. The distant-homolog tier, by contrast, was only partly supported: 3 of the 5
+best-ranked oxidative pairs with models (DR0846 against GPX5, GPX7 and GPX8, TM-score 0.65--0.72)
+and 2 of 10 DNA-repair pairs (helicase domains, significant only as local alignments) were
+structurally similar. A shared common-fold signature is thus weaker evidence of homology than the
+other tiers, as its low weight assumes.
 
 \subsection{Robustness and evaluation}
 \label{sec:robust}
@@ -547,10 +704,25 @@ NetMF AUC, human (Adamic--Adar) & 0.935 (0.949) & 0.879 (0.952) \\
 The two processes tell the same story. Where proteins are homologous, the networks and the
 annotation agree and the expected orthologs are recovered. Where they are not, topology adds
 little: neither process beat degree-matched random graphs, and role similarity did not pick out
-known orthologs. The analogues we propose therefore stand on shared catalytic activity with
-independent support, not on network position. They fall into two groups: convergent enzymes, such
-as the two superoxide-dismutase families and the two families of oxidised-base glycosylases, and
-correspondences at the pathway level, such as bacterial and eukaryotic nucleotide-excision repair.
+known orthologs. Even the one positive network result, the conserved wiring of the DNA-repair
+networks, disappeared once the evidence STRING transfers between orthologs, or its text mining,
+was removed. For a bacterium with few experimental interaction data, a STRING network largely
+restates what is known about its orthologs elsewhere, so network conservation cannot serve as
+independent evidence of shared organisation.
+
+The analogues we propose therefore stand on shared catalytic activity with independent support, not
+on network position. The benchmark makes this explicit: for enzymes with an EC number, ``same EC
+number, no detected homology'' recovers the known analogues as well as the full score does, and the
+other components mostly order pairs within that set. They mattered where the EC annotation was
+missing, as for the OsmC-family peroxiredoxins. The structure check supports the analogues the
+pipeline does propose: none shares a fold with its human partner, while every ortholog control
+does. The proposals fall into two groups: convergent enzymes, such as the two superoxide-dismutase
+families and the two families of oxidised-base glycosylases, and correspondences at the pathway
+level, such as bacterial and eukaryotic nucleotide-excision repair. The contribution of this work is
+therefore not a network method that finds analogues beyond what enzyme annotation reveals. It is a
+reproducible, evidence-graded comparison in which every apparent correspondence is tested against
+the controls that could explain it away: degree-matched and multiple-testing-corrected nulls,
+transferred evidence, known analogues, an EC-only baseline and predicted structure.
 
 The mutant literature changed three conclusions we would otherwise have drawn. The \gene{sodA}
 results suggest that in \Dr\ Mn(II)--metabolite complexes take over part of the antioxidant work
@@ -561,20 +733,25 @@ shared network principles and convergent functions than around conserved genes.
 
 \section{Limitations}
 
-STRING edges are functional associations and are partly transferred between organisms through
-orthology, which affects both alignment $p$-values. Most bacterial GO annotation is electronic, and
-``no detected homology'' cannot exclude very remote homology, although the common-fold tier reduces
-this risk. The curated evidence covers 12 bacterial proteins at abstract level, and human
-perturbation evidence comes only from GO evidence codes. Broad EC numbers inflate some analogues.
-Finally, no prediction here has been tested experimentally, and none should be read as
-demonstrating functional equivalence.
+STRING edges are functional associations, and most bacterial edges come from evidence transferred
+through orthology or from text mining; with direct evidence only, the bacterial networks are too
+sparse to analyse. Most bacterial GO annotation is electronic. ``No detected homology'' cannot
+exclude very remote homology; predicted structures reduce this risk but do not remove it, a
+multidomain protein can share one domain without sharing an overall fold, and seven human
+selenoproteins have no AlphaFold model. The known-analogue benchmark is small (24 pairs in five EC
+nodes) and contains no known negatives. The curated evidence covers 12 bacterial proteins at
+abstract level, and human perturbation evidence comes only from GO evidence codes. Broad EC numbers
+inflate some analogues. Finally, no prediction here has been tested experimentally, and none should
+be read as demonstrating functional equivalence.
 
 \section{Conclusion and Future Work}
 
 We compared the oxidative-stress and DNA-repair networks of \Dr\ and humans with a reproducible,
-evidence-graded pipeline. Topology alone did not reveal conserved organisation. The combined
-evidence did separate orthologs, distant homologs and candidate analogues, and it points to
-specific pairs that can be tested. We propose three experiments. First, complement a \Dr\
+evidence-graded pipeline. Topology alone did not reveal conserved organisation, and the apparent
+conservation of DNA-repair wiring depended on evidence STRING transfers between orthologs. The
+combined evidence did separate orthologs, distant homologs and candidate analogues; the candidates
+match known non-homologous enzymes, do not share folds with their partners, and point to specific
+pairs that can be tested. We propose three experiments. First, complement a \Dr\
 \gene{sodA} deletion with human SOD1 or SOD3 and test survival under H$_2$O$_2$ and desiccation;
 SOD1 must be co-expressed with its copper chaperone CCS, without which it lacks copper and activity
 in yeast \cite{culotta1997}. Second, complement \gene{mutM} and \gene{nth} deletions with human
@@ -591,8 +768,8 @@ cross-check of the shortlist against human genetic constraint and disease associ
 {\raggedright
 Code, cached raw data, configuration, reference runs and full result tables are available at
 \url{https://github.com/Ananthapadmanabhan333/Cross-Species-Oxidative-States-} (release
-\texttt{v0.4.1}). Reference runs: oxidative stress \texttt{20261111T155419Z\_860ea5376e14}; DNA
-repair \texttt{20261111T155841Z\_73788e2787df}. KEGG data are not redistributed, in line with
+\texttt{v0.5.0}). Reference runs: oxidative stress \texttt{20261207T071654Z\_3de3b960a31b}; DNA
+repair \texttt{20261206T213822Z\_3fcbccd87e1a}. KEGG data are not redistributed, in line with
 KEGG's terms; the repository keeps their checksums and a script that retrieves them from the
 KEGG REST API \cite{kanehisa2000,kegg2025}.\par}
 
@@ -670,6 +847,18 @@ D.~Szklarczyk \emph{et al.}, ``The STRING database in 2025: protein networks wit
 of regulation,'' \emph{Nucleic Acids Res.}, vol.~53, no.~D1, pp.~D730--D737, 2025,
 doi: \href{https://doi.org/10.1093/nar/gkae1113}{\nolinkurl{10.1093/nar/gkae1113}}.
 
+\bibitem{eugenie2021}
+N.~Eug\'enie \emph{et al.}, ``Characterization of the radiation desiccation response regulon of the
+radioresistant bacterium \emph{Deinococcus radiodurans} by integrative genomic analyses,''
+\emph{Cells}, vol.~10, no.~10, p.~2536, 2021,
+doi: \href{https://doi.org/10.3390/cells10102536}{\nolinkurl{10.3390/cells10102536}}.
+
+\bibitem{devigne2015}
+A.~Devigne \emph{et al.}, ``DdrO is an essential protein that regulates the radiation desiccation
+response and the apoptotic-like cell death in the radioresistant \emph{Deinococcus radiodurans}
+bacterium,'' \emph{Mol. Microbiol.}, vol.~96, no.~5, pp.~1069--1084, 2015,
+doi: \href{https://doi.org/10.1111/mmi.12991}{\nolinkurl{10.1111/mmi.12991}}.
+
 \bibitem{intact2022}
 N.~del Toro \emph{et al.}, ``The IntAct database: efficient access to fine-grained molecular
 interaction data,'' \emph{Nucleic Acids Res.}, vol.~50, no.~D1, pp.~D648--D653, 2022,
@@ -727,6 +916,10 @@ S.~Maslov and K.~Sneppen, ``Specificity and stability in topology of protein net
 \emph{Science}, vol.~296, no.~5569, pp.~910--913, 2002,
 doi: \href{https://doi.org/10.1126/science.1065103}{\nolinkurl{10.1126/science.1065103}}.
 
+\bibitem{holm1979}
+S.~Holm, ``A simple sequentially rejective multiple test procedure,'' \emph{Scand. J. Statist.},
+vol.~6, no.~2, pp.~65--70, 1979.
+
 \bibitem{pesquita2008}
 C.~Pesquita, D.~Faria, H.~Bastos, A.~E. Ferreira, A.~O. Falc\~{a}o, and F.~M. Couto,
 ``Metrics for GO based protein semantic similarity: a systematic evaluation,'' \emph{BMC
@@ -748,6 +941,33 @@ doi: \href{https://doi.org/10.1145/3159652.3159706}{\nolinkurl{10.1145/3159652.3
 L.~A. Adamic and E.~Adar, ``Friends and neighbors on the Web,'' \emph{Soc. Netw.}, vol.~25,
 no.~3, pp.~211--230, 2003,
 doi: \href{https://doi.org/10.1016/S0378-8733(03)00009-1}{\nolinkurl{10.1016/S0378-8733(03)00009-1}}.
+
+\bibitem{omelchenko2010}
+M.~V. Omelchenko, M.~Y. Galperin, Y.~I. Wolf, and E.~V. Koonin, ``Non-homologous isofunctional
+enzymes: a systematic analysis of alternative solutions in enzyme evolution,'' \emph{Biol.
+Direct}, vol.~5, p.~31, 2010,
+doi: \href{https://doi.org/10.1186/1745-6150-5-31}{\nolinkurl{10.1186/1745-6150-5-31}}.
+
+\bibitem{alphafold2021}
+J.~Jumper \emph{et al.}, ``Highly accurate protein structure prediction with AlphaFold,''
+\emph{Nature}, vol.~596, no.~7873, pp.~583--589, 2021,
+doi: \href{https://doi.org/10.1038/s41586-021-03819-2}{\nolinkurl{10.1038/s41586-021-03819-2}}.
+
+\bibitem{afdb2024}
+M.~Varadi \emph{et al.}, ``AlphaFold Protein Structure Database in 2024: providing structure
+coverage for over 214 million protein sequences,'' \emph{Nucleic Acids Res.}, vol.~52, no.~D1,
+pp.~D368--D375, 2024,
+doi: \href{https://doi.org/10.1093/nar/gkad1011}{\nolinkurl{10.1093/nar/gkad1011}}.
+
+\bibitem{foldseek2024}
+M.~van Kempen \emph{et al.}, ``Fast and accurate protein structure search with Foldseek,''
+\emph{Nat. Biotechnol.}, vol.~42, no.~2, pp.~243--246, 2024,
+doi: \href{https://doi.org/10.1038/s41587-023-01773-0}{\nolinkurl{10.1038/s41587-023-01773-0}}.
+
+\bibitem{xuzhang2010}
+J.~Xu and Y.~Zhang, ``How significant is a protein structure similarity with TM-score = 0.5?''
+\emph{Bioinformatics}, vol.~26, no.~7, pp.~889--895, 2010,
+doi: \href{https://doi.org/10.1093/bioinformatics/btq066}{\nolinkurl{10.1093/bioinformatics/btq066}}.
 
 \bibitem{networkx}
 A.~A. Hagberg, D.~A. Schult, and P.~J. Swart, ``Exploring network structure, dynamics, and

@@ -1,0 +1,24 @@
+{
+  "source": "string",
+  "endpoint": "get_string_ids_deinococcus_radiodurans_ko_projected",
+  "description": "map 76 identifiers to STRING (species=243230)",
+  "request_key": "0bed3f937e6067a1fe40",
+  "method": "POST",
+  "url": "https://string-db.org/api/json/get_string_ids",
+  "params": {
+    "caller_identity": "extremonet_dna_repair",
+    "echo_query": "1",
+    "identifiers": "DR_0003\rDR_0065\rDR_0070\rDR_0099\rDR_0139\rDR_0167\rDR_0198\rDR_0217\rDR_0219\rDR_0289\rDR_0326\rDR_0354\rDR_0423\rDR_0428\rDR_0430\rDR_0440\rDR_0467\rDR_0493\rDR_0561\rDR_0596\rDR_0685\rDR_0689\rDR_0715\rDR_0729\rDR_0756\rDR_0819\rDR_0856\rDR_0906\rDR_0928\rDR_1089\rDR_1105\rDR_1126\rDR_1143\rDR_1199\rDR_1274\rDR_1289\rDR_1297\rDR_1354\rDR_1477\rDR_1532\rDR_1571\rDR_1696\rDR_1707\rDR_1751\rDR_1771\rDR_1775\rDR_1819\rDR_1898\rDR_1902\rDR_1913\rDR_1916\rDR_1921\rDR_1922\rDR_1949\rDR_1976\rDR_2069\rDR_2072\rDR_2074\rDR_2173\rDR_2174\rDR_2255\rDR_2256\rDR_2275\rDR_2285\rDR_2338\rDR_2340\rDR_2438\rDR_2441\rDR_2499\rDR_2574\rDR_2584\rDR_A0165\rDR_A0188\rDR_A0275\rDR_A0344\rDR_A0346",
+    "limit": "1",
+    "species": "243230"
+  },
+  "retrieved_at_utc": "2026-12-06T21:46:15.926558+00:00",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "text/json; charset=utf-8",
+    "date": "Sun, 06 Dec 2026 21:46:16 GMT"
+  },
+  "bytes": 32147,
+  "sha256": "66a6fee806ca34d5665f9c0236fb91134f786fda3c9c440a72026a2650d311d7",
+  "data_file": "0bed3f937e6067a1fe40__20261206T214615926558Z.json"
+}

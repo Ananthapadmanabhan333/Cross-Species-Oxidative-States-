@@ -1,8 +1,9 @@
 # DNA-repair findings: D. radiodurans vs human
 
-Reference run: `results/dna_repair/phase2/20261111T155841Z_73788e2787df/` (generated report:
-`technical_report.md`). Seed-sensitivity runs: `20261111T160140Z_0e41d8f5b4be` (seed 1) and
-`20261111T160437Z_41c672396042` (seed 987654). Input: Phase 1 run `20261102T161839Z_7128c0f5ca4e`
+Reference run: `results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a/` (generated report:
+`technical_report.md`). Seed-sensitivity runs: `20261206T213826Z_8b7f7856a1f4` (seed 1) and
+`20261206T213828Z_333c074c6fa3` (seed 987654). Seed-set expansion run (GO seeds plus the DdrO/IrrE
+regulon): `results/dna_repair/rdr_variant/phase2/`, see section 3.3. Input: Phase 1 run `20261102T161839Z_7128c0f5ca4e`
 (`config/phase1_dna_repair.yaml`; STRING 12.5), re-verified by checksum before analysis.
 
 The code and analysis parameters are identical to the oxidative-stress analysis
@@ -59,26 +60,72 @@ profiles, so this layer says "DNA repair resembles DNA repair" more than it maps
 
 ## 3. Network alignment
 
-| prior | edges conserved / 119 | rewired-null mean | p vs rewired null |
-|---|---|---|---|
-| none (α = 1) | 114 | 110.0 | 0.08 (100 samples) |
-| homology (α = 0.8) | 87 | 77.7 | 0.02 |
-| homology (α = 0.5) | 89 | 75.3 | 0.01 |
+1,000 degree-preserving rewired networks per test; Holm adjustment over the five tests
+(`cross_species/alignment_multiple_testing.tsv`).
 
-- **Topology alone shows no significant conservation** (p = 0.08; KO-projected variant
-  p = 0.10). A dense human network lets most small graphs align well, so 114 of 119 edges are
-  conserved even for degree-matched random graphs (null mean 110.0).
-- **Anchored on homologs, the bacterial association structure is conserved more than chance.**
-  This holds against degree-preserving rewired graphs (p = 0.01–0.02; KO variant p = 0.005). With
-  100 rewired samples the smallest attainable p is 1/101 ≈ 0.01 (1/201 with 200), so these values
-  sit at the resolution limit of the test.
-- **Correction (2026-11-03).** An earlier version of this analysis reported p = 0.05 for topology
-  alone (KO variant 0.08). Near-ties in IsoRank's greedy matching were then decided by
-  floating-point rounding, which varies between CPUs; ties are now broken deterministically by
-  node order, and the result is identical on different hardware.
-- **This is not independent evidence of conserved wiring.** STRING transfers association evidence
-  between orthologs of different organisms, so part of this conservation is built into the input
-  scores. It is consistent with conserved pathway structure but cannot demonstrate it.
+| network, prior | edges conserved | rewired-null mean | p | Holm p |
+|---|---|---|---|---|
+| seed (119 edges), none (α = 1) | 114 | 110.1 | 0.068 | 0.14 |
+| seed, homology (α = 0.8) | 87 | 77.4 | 0.004 | 0.012 |
+| seed, homology (α = 0.5) | 89 | 75.5 | 0.001 | 0.005 |
+| KO-projected (119 edges), none | 114 | 109.9 | 0.069 | 0.14 |
+| KO-projected, shared KO (α = 0.8) | 109 | 93.9 | 0.001 | 0.005 |
+
+- **Topology alone shows no significant conservation** (p = 0.07). A dense human network lets most
+  small graphs align well, so 114 of 119 edges are conserved even for degree-matched random graphs.
+- **Anchored on homologs, the full networks align better than chance**, and this survives Holm
+  adjustment (p ≤ 0.012).
+- **Earlier versions** used 100 rewired samples (p = 0.08 / 0.02 / 0.01, at the resolution limit
+  of 1/101) and, before 2026-11-03, broke IsoRank near-ties by floating-point rounding.
+
+### 3.1 The alignment signal comes from transferred and text-mined evidence
+
+Both networks were rebuilt from STRING's per-channel scores (`robustness/`):
+
+| evidence kept | D. radiodurans edges | human edges | p, α = 0.8 (Holm) | p, α = 0.5 (Holm) | KO-projected, α = 0.8 |
+|---|---|---|---|---|---|
+| all channels | 119 | 5,285 | 0.004 (0.012) | 0.001 (0.005) | 0.001 |
+| no transferred evidence | 47 | 4,082 | 0.045 (0.22) | 0.14 (0.56) | 1.00 |
+| no text mining | 36 | 3,110 | 0.35 (1.00) | 0.59 (1.00) | 0.65 |
+| neither | 18 | 2,560 | 1.00 (1.00) | 0.96 (1.00) | 1.00 |
+| experiments + co-expression only | 1 | 1,891 | not tested | not tested | not tested |
+
+**The bacterial network is built mostly from evidence transferred from other organisms and from
+text mining, and the homology-anchored conservation disappears without them.** The positive
+alignment result is therefore a property of STRING's evidence transfer, not independent evidence of
+conserved wiring. Topology alone gave p = 0.054 (Holm 0.26) on the direct-evidence network. The
+recomputed combined score matches STRING's to within 0.001 for every *D. radiodurans* pair and
+0.002 for every human pair, and the all-channel networks are identical to the main ones.
+
+### 3.2 Known analogues, the EC-only baseline and predicted structure
+
+Eight known non-homologous isofunctional pairs (Omelchenko et al. 2010) fall in this network:
+mutM–NTHL1, mutM–OGG1, nth–NEIL1/2/3, DR_2584–MPG, DR_0354–TREX2 and DR_0354–RAD1.
+
+| | pairs flagged | known analogues recovered |
+|---|---|---|
+| candidate-analogue rule | 90 | 7 of 8 |
+| same complete EC, no detected homology | 40 | 7 |
+| same EC sub-subclass, no detected homology | 115 | 7 |
+
+AUC (known analogues vs all other pairs): full score 0.90, EC component only 0.92, without
+literature components 0.94, without annotation components 0.80. Within the EC baseline, the full
+score orders the known analogues better than EC alone (0.98 vs 0.85). **EC alone finds the known
+analogues as well as the full score does; the other components order pairs that share an EC
+number.** DR_0354–RAD1 is missed (no shared EC; `speculative`).
+
+AlphaFold models compared with Foldseek (`results/structure/`): none of the 89 candidate-analogue
+pairs with models (TM-score ≤ 0.42) or of the 8 known analogues is structurally similar, while all
+5 ortholog controls are (median TM-score 0.83). Two of the 10 best-ranked distant-homolog pairs are
+similar (helicase domains, local alignments only).
+
+### 3.3 Deinococcus-specific factors and the expanded seed set
+
+`evaluation/genus_specific_factors.tsv`: DdrA, DdrB and PprA are seeds (degree 3–4, all in the
+radiation-response module). None has a detectable human sequence hit in STRING's homology table,
+and their best human partner is SWI5 through shared GO annotation only (`shared_function_annotation`,
+ranks 240–445). DdrA's only homologous partner is RAD52 (shared Pfam domain). DdrC, DdrD, IrrE and
+DdrO are not GO "DNA repair" proteins and enter only with the expanded seed set.
 
 ## 4. Candidate relationships
 
@@ -181,8 +228,10 @@ proteins, curated at abstract level. All of the following is according to PubMed
   However, ΔpprA repairs double-strand breaks efficiently, and its radiosensitivity is attributed to
   defective DNA segregation and cell division (Devigne et al. 2013,
   [doi:10.1016/j.dnarep.2013.01.004](https://doi.org/10.1016/j.dnarep.2013.01.004)). The pipeline
-  records both and flags the contradiction. pprA has no supported human counterpart (best pairs are
-  `speculative`), which fits its genus-specific status.
+  records both and flags the contradiction. pprA's best human partner is SWI5, through shared GO
+  annotation only (`shared_function_annotation`, rank 445); it has no homologous or analogous
+  partner, which fits its genus-specific status. *Correction (2026-12-07):* earlier versions said
+  that no pprA pair ranked above `speculative`.
 - **lexA: contradicting evidence.** Neither lexA deletion nor non-cleavable LexA changes survival
   or double-strand-break repair after gamma irradiation (Jolivet et al. 2006,
   [doi:10.1111/j.1365-2958.2005.04946.x](https://doi.org/10.1111/j.1365-2958.2005.04946.x)). Its GO
@@ -229,9 +278,11 @@ individual ranks within their reported 5–95 % intervals.
   targeted search. Findings whose abstracts give no locus tag (e.g. uvrA1/uvrA2) were not used.
 - **Broad EC numbers inflate some "analogues"** (e.g. EC 2.7.7.7 for all DNA polymerases).
 - **"No detected homology" cannot exclude very remote homology**, although common-fold signatures
-  are now checked.
-- **STRING edges are functional associations,** partly transferred between organisms through
-  orthology. This affects both alignment p-values.
+  and predicted structures are now checked.
+- **STRING edges are functional associations,** mostly transferred between organisms through
+  orthology or text-mined; with direct evidence only, the bacterial network has 18 edges (1 from
+  experiments and co-expression).
+- **The known-analogue benchmark is small** (8 pairs here) and has no known negatives.
 
 ## 8. Proposed next steps
 
@@ -239,6 +290,6 @@ individual ranks within their reported 5–95 % intervals.
    deletion with human OGG1, and of nth with NEIL1, under oxidative or ionising damage, measuring
    8-oxoG removal.
 2. **Characterise the Deinococcus-specific factors against human end-processing proteins**
-   (pprA, ddrA, ddrB). The current data give no supported human counterpart for pprA, and its
-   mutant phenotype points to a segregation role.
+   (pprA, ddrA, ddrB). The current data give pprA only an annotation-level human partner (SWI5),
+   and its mutant phenotype points to a segregation role.
 3. **Extend curation to full texts and to human mutant phenotypes beyond GO.**

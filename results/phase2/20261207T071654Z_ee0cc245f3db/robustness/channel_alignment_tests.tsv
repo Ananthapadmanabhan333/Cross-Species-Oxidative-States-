@@ -1,0 +1,26 @@
+variant	network	alpha	edges_in_dr	edges_conserved	rewired_null_samples	rewired_null_mean_conserved	p_vs_rewired_null	p_holm	p_bh	skipped
+all_channels	seed	1	11	9	1000	7.392	0.108891108891	0.435564435564	0.272227772228	
+all_channels	seed	0.8	11	8	1000	7.566	0.643356643357	1	1	
+all_channels	seed	0.5	11	7	1000	7.454	0.919080919081	1	1	
+all_channels	ko_projected	1	16	9	1000	11.313	1	1	1	
+all_channels	ko_projected	0.8	16	13	1000	8.949	0.022977022977	0.114885114885	0.114885114885	
+no_transferred	seed	1	7	5	1000	4.964	0.864135864136	1	0.864135864136	
+no_transferred	seed	0.8	7	5	1000	4.047	0.36963036963	1	0.659340659341	
+no_transferred	seed	0.5	7	5	1000	4.252	0.395604395604	1	0.659340659341	
+no_transferred	ko_projected	1	9	6	1000	6.511	0.847152847153	1	0.864135864136	
+no_transferred	ko_projected	0.8	9	7	1000	5.545	0.267732267732	1	0.659340659341	
+no_textmining	seed	1	5	3	1000	3.281	0.75024975025	1	0.937812187812	
+no_textmining	seed	0.8	5	5	1000	2.966	0.0609390609391	0.304695304695	0.194805194805	
+no_textmining	seed	0.5	5	5	1000	3.148	0.0779220779221	0.311688311688	0.194805194805	
+no_textmining	ko_projected	1	10	6	1000	6.885	1	1	1	
+no_textmining	ko_projected	0.8	10	7	1000	4.965	0.128871128871	0.386613386613	0.214785214785	
+direct_no_textmining	seed	1	5	2	1000	3.329	1	1	1	
+direct_no_textmining	seed	0.8	5	5	1000	2.92	0.0709290709291	0.215784215784	0.118215118215	
+direct_no_textmining	seed	0.5	5	5	1000	2.902	0.0539460539461	0.215784215784	0.118215118215	
+direct_no_textmining	ko_projected	1	7	5	1000	5.425	0.984015984016	1	1	
+direct_no_textmining	ko_projected	0.8	7	7	1000	4.301	0.028971028971	0.144855144855	0.118215118215	
+direct_experiments_coexpression	seed	1	0							fewer than 5 D. radiodurans edges
+direct_experiments_coexpression	seed	0.8	0							fewer than 5 D. radiodurans edges
+direct_experiments_coexpression	seed	0.5	0							fewer than 5 D. radiodurans edges
+direct_experiments_coexpression	ko_projected	1	0							fewer than 5 D. radiodurans edges
+direct_experiments_coexpression	ko_projected	0.8	0							fewer than 5 D. radiodurans edges

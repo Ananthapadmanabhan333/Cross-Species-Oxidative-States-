@@ -106,6 +106,27 @@ def rewired_null(g1: nx.Graph, g2: nx.Graph, prior: np.ndarray | None, alpha: fl
     return np.array(values, dtype=float), distinct
 
 
+def adjust_pvalues(pvalues: list[float]) -> dict[str, list[float]]:
+    """Holm (family-wise error) and Benjamini-Hochberg (false discovery rate) adjusted p-values."""
+    p = np.asarray(pvalues, dtype=float)
+    m = len(p)
+    if m == 0:
+        return {"holm": [], "bh": []}
+    order = np.argsort(p, kind="stable")
+    holm = np.empty(m)
+    running = 0.0
+    for rank, i in enumerate(order):
+        running = max(running, min(1.0, (m - rank) * p[i]))
+        holm[i] = running
+    bh = np.empty(m)
+    running = 1.0
+    for rank in range(m - 1, -1, -1):
+        i = order[rank]
+        running = min(running, p[i] * m / (rank + 1))
+        bh[i] = min(1.0, running)
+    return {"holm": holm.tolist(), "bh": bh.tolist()}
+
+
 def homology_prior(n1: list[str], n2: list[str], dr_to_hs: pd.DataFrame, hs_to_dr: pd.DataFrame) -> np.ndarray:
     idx1, idx2 = {n: i for i, n in enumerate(n1)}, {n: j for j, n in enumerate(n2)}
     prior = np.zeros((len(n1), len(n2)))

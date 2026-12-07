@@ -1,0 +1,9 @@
+run	selected_as	no_model	not_similar	similar
+results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a	candidate_analogue	1	89	0
+results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a	distant_homolog_top	0	8	2
+results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a	known_analogue	0	8	0
+results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a	ortholog_control	0	0	5
+results/phase2/20261207T071654Z_3de3b960a31b	candidate_analogue	11	70	0
+results/phase2/20261207T071654Z_3de3b960a31b	distant_homolog_top	5	2	3
+results/phase2/20261207T071654Z_3de3b960a31b	known_analogue	0	16	0
+results/phase2/20261207T071654Z_3de3b960a31b	ortholog_control	0	0	5

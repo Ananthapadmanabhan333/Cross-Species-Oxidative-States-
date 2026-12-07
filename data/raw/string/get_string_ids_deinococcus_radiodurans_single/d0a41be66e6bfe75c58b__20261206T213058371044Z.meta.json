@@ -1,0 +1,24 @@
+{
+  "source": "string",
+  "endpoint": "get_string_ids_deinococcus_radiodurans_single",
+  "description": "map 1 identifiers to STRING (species=1299)",
+  "request_key": "d0a41be66e6bfe75c58b",
+  "method": "POST",
+  "url": "https://string-db.org/api/json/get_string_ids",
+  "params": {
+    "caller_identity": "extremonet_phase1",
+    "echo_query": "1",
+    "identifiers": "Q9RZG4",
+    "limit": "1",
+    "species": "1299"
+  },
+  "retrieved_at_utc": "2026-12-06T21:30:58.371044+00:00",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "text/json; charset=utf-8",
+    "date": "Sun, 06 Dec 2026 21:30:58 GMT"
+  },
+  "bytes": 2,
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "data_file": "d0a41be66e6bfe75c58b__20261206T213058371044Z.json"
+}

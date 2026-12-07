@@ -1,0 +1,19 @@
+ec_node	member_ecs	form	fold	signatures	accessions	signature_sufficient	omelchenko_entry	note
+1.15.1.1	1.15.1.1	Fe/Mn superoxide dismutase	FeMn superoxide dismutase	PF00081;PF02777		no	28
+1.15.1.1	1.15.1.1	Cu/Zn superoxide dismutase	Immunoglobulin-like beta-sandwich	PF00080		no	28
+1.15.1.1	1.15.1.1	Ni superoxide dismutase	Four-helical up-and-down bundle	PF09055		no	28
+1.11.1.6	1.11.1.6	heme catalase	Heme-dependent catalase-like	PF00199		no	22
+1.11.1.6	1.11.1.6	catalase-peroxidase	Heme-dependent peroxidases	PF00141		no	22
+1.11.1.6	1.11.1.6	manganese catalase	Ferritin-like	PF05067		no	22
+1.11.1.15	1.11.1.15;1.11.1.24;1.11.1.25;1.11.1.26;1.11.1.27;1.11.1.28;1.11.1.29	thioredoxin-fold peroxiredoxin	Thioredoxin fold	PF00578;PF08534;PF10417		no	25	EC 1.11.1.15 was split into 1.11.1.24-1.11.1.29 in 2020
+1.11.1.15	1.11.1.15;1.11.1.24;1.11.1.25;1.11.1.26;1.11.1.27;1.11.1.28;1.11.1.29	AhpD-like peroxiredoxin	AhpD-like	PF02627		no	25
+1.11.1.15	1.11.1.15;1.11.1.24;1.11.1.25;1.11.1.26;1.11.1.27;1.11.1.28;1.11.1.29	OsmC-like peroxiredoxin	OsmC-like	PF02566		yes	25	OsmC/Ohr family is peroxiredoxin-specific; an EC annotation is not required
+3.1.11.2	3.1.11.2	exonuclease III	DNase I-like	PF03372		no	70
+3.1.11.2	3.1.11.2	DnaQ-like exonuclease	Ribonuclease H-like motif	PF00929	Q9BQ50	no	70	Q9BQ50 (TREX2) is the protein listed in Table S2
+3.1.11.2	3.1.11.2	Rad1 clamp	DNA clamp	PF02144	O60671	no	70
+3.2.2.21	3.2.2.21	AlkA	DNA-glycosylase (HhH-GPD)	PF00730;PF06029		no	92
+3.2.2.21	3.2.2.21	alkyladenine glycosylase	FMT C-terminal domain-like	PF02245		no	92
+4.2.99.18	4.2.99.18	endonuclease III	DNA-glycosylase (HhH-GPD)	PF00730;PF00633		no	123
+4.2.99.18	4.2.99.18	AP endonuclease (DNase I-like)	DNase I-like	PF03372		no	123
+4.2.99.18	4.2.99.18	endonuclease IV	TIM beta/alpha-barrel	PF01261		no	123
+4.2.99.18	4.2.99.18	MutM	MutM-like DNA repair protein	PF01149;PF06831		no	123

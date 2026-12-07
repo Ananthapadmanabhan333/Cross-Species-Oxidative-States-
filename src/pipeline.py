@@ -88,6 +88,22 @@ def run_species(species_key: str, species: dict[str, Any], config: dict[str, Any
     # 1. seeds ---------------------------------------------------------------------------------
     seed_raw = uniprot.fetch_seed_proteins(go_terms, species["uniprot_taxon_query"], reviewed_only, species_key)
     seeds_all = parse_uniprot_seeds(seed_raw.text)
+    extra = species.get("extra_seeds")
+    if extra:
+        # Literature-defined genes added to the GO-defined seeds (e.g. the DdrO/IrrE regulon).
+        # Matched by ordered locus name; a tag that UniProt does not resolve is reported, not guessed.
+        listed = pd.read_csv(extra["file"], sep="\t", dtype=str, comment="#")
+        tags = list(listed["locus_tag"])
+        extra_raw = uniprot.fetch_extra_seeds(tags, species["uniprot_taxon_query"], species_key, extra["label"])
+        extra_seeds = parse_uniprot_seeds(extra_raw.text)
+        found = {t for t in tags if extra_seeds["gene_names"].str.split().map(lambda g, t=t: t in g).any()}
+        log.info("extra seeds retrieved", extra={"ctx": {**ctx, "label": extra["label"], "listed": len(tags),
+                                                         "resolved": len(found),
+                                                         "unresolved": sorted(set(tags) - found),
+                                                         "new": int((~extra_seeds["uniprot_accession"].isin(
+                                                             seeds_all["uniprot_accession"])).sum())}})
+        seeds_all = (pd.concat([seeds_all, extra_seeds], ignore_index=True)
+                     .drop_duplicates("uniprot_accession").reset_index(drop=True))
     organism_entries, _ = uniprot.fetch_entry_count(species["uniprot_taxon_query"], reviewed_only, species_key)
     allowed = {species["ncbi_taxon_id"], species["string_taxon_id"]}
     seeds, seeds_excluded = validate_seeds(seeds_all, allowed)

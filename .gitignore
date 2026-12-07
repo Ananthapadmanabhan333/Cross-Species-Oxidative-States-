@@ -15,3 +15,9 @@ Thumbs.db
 
 # KEGG data may not be redistributed; only provenance records are kept (data/raw/kegg/README.md)
 data/raw/kegg/**/*.tsv
+
+# Full STRING per-channel files (117 MB for human); the tables used are in data/string_channels/
+data/raw/string_full/
+
+# AlphaFold DB models used by scripts/structure_check.py (versions and SHA-256 are in results/structure/)
+data/raw/alphafold/

@@ -1,0 +1,16 @@
+variant	network	nodes	edges	connected_nodes	isolated_nodes	largest_component_nodes
+all_channels	seed_deinococcus_radiodurans	52	119	41	11	41
+all_channels	seed_homo_sapiens	426	5285	403	23	400
+all_channels	ko_projected_deinococcus_radiodurans	53	119	41	12	41
+no_transferred	seed_deinococcus_radiodurans	52	47	33	19	19
+no_transferred	seed_homo_sapiens	426	4082	396	30	391
+no_transferred	ko_projected_deinococcus_radiodurans	53	47	33	20	19
+no_textmining	seed_deinococcus_radiodurans	52	36	30	22	22
+no_textmining	seed_homo_sapiens	426	3110	379	47	377
+no_textmining	ko_projected_deinococcus_radiodurans	53	36	30	23	22
+direct_no_textmining	seed_deinococcus_radiodurans	52	18	20	32	5
+direct_no_textmining	seed_homo_sapiens	426	2560	369	57	365
+direct_no_textmining	ko_projected_deinococcus_radiodurans	53	18	20	33	5
+direct_experiments_coexpression	seed_deinococcus_radiodurans	52	1	2	50	2
+direct_experiments_coexpression	seed_homo_sapiens	426	1891	352	74	350
+direct_experiments_coexpression	ko_projected_deinococcus_radiodurans	53	1	2	51	2

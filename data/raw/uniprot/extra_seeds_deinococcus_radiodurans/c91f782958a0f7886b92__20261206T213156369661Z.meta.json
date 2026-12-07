@@ -1,0 +1,25 @@
+{
+  "source": "uniprot",
+  "endpoint": "extra_seeds_deinococcus_radiodurans",
+  "description": "UniProtKB entries for the DdrO/IrrE RDR regulon gene list (34 locus tags) for taxonomy_id:1299",
+  "request_key": "c91f782958a0f7886b92",
+  "method": "GET",
+  "url": "https://rest.uniprot.org/uniprotkb/stream",
+  "params": {
+    "fields": "accession,id,reviewed,gene_primary,gene_names,protein_name,organism_id,organism_name,xref_string,go_id,annotation_score",
+    "format": "tsv",
+    "query": "((gene:DR_0003) OR (gene:DR_0070) OR (gene:DR_0099) OR (gene:DR_0139) OR (gene:DR_0167) OR (gene:DR_0217) OR (gene:DR_0219) OR (gene:DR_0326) OR (gene:DR_0423) OR (gene:DR_0561) OR (gene:DR_0596) OR (gene:DR_0685) OR (gene:DR_0906) OR (gene:DR_1039) OR (gene:DR_1143) OR (gene:DR_1297) OR (gene:DR_1571) OR (gene:DR_1572) OR (gene:DR_1902) OR (gene:DR_1913) OR (gene:DR_1916) OR (gene:DR_2069) OR (gene:DR_2173) OR (gene:DR_2174) OR (gene:DR_2255) OR (gene:DR_2256) OR (gene:DR_2275) OR (gene:DR_2338) OR (gene:DR_2441) OR (gene:DR_2574) OR (gene:DR_A0165) OR (gene:DR_A0275) OR (gene:DR_A0346) OR (gene:DR_C0023)) AND (taxonomy_id:1299)"
+  },
+  "retrieved_at_utc": "2026-12-06T21:31:56.369661+00:00",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "text/plain;format=tsv",
+    "date": "Sun, 06 Dec 2026 21:31:56 GMT",
+    "x-uniprot-release": "2026_04",
+    "x-uniprot-release-date": "04-November-2026",
+    "x-api-deployment-date": "10-November-2026"
+  },
+  "bytes": 9610,
+  "sha256": "7b9ee996fa86a99a8007c912f7738d77fa1fac55cb321ede9c7ecabdc7f1e983",
+  "data_file": "c91f782958a0f7886b92__20261206T213156369661Z.tsv"
+}

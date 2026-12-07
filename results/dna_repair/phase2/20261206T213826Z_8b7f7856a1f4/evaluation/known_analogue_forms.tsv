@@ -1,0 +1,15 @@
+species	string_id	name	uniprot	ec_node	form	forms_matched	has_node_ec
+deinococcus_radiodurans	243230.DR_0289	nth	Q9RXM1	4.2.99.18	endonuclease III	endonuclease III	True
+deinococcus_radiodurans	243230.DR_0354	DR_0354	Q9RXF9	3.1.11.2	exonuclease III	exonuclease III	True
+deinococcus_radiodurans	243230.DR_0493	mutM	Q9RX22	4.2.99.18	MutM	MutM	True
+deinococcus_radiodurans	243230.DR_2584	DR_2584	Q9RRB0	3.2.2.21	AlkA	AlkA	True
+homo_sapiens	9606.ENSP00000216714	APEX1	P27695	3.1.11.2	exonuclease III	exonuclease III	True
+homo_sapiens	9606.ENSP00000219066	NTHL1	P78549	4.2.99.18	endonuclease III	endonuclease III	True
+homo_sapiens	9606.ENSP00000219431	MPG	P29372	3.2.2.21	alkyladenine glycosylase	alkyladenine glycosylase	True
+homo_sapiens	9606.ENSP00000264596	NEIL3	Q8TAT5	4.2.99.18	MutM	MutM	True
+homo_sapiens	9606.ENSP00000284503	NEIL2	Q969S2	4.2.99.18	MutM	MutM	True
+homo_sapiens	9606.ENSP00000306561	OGG1	O15527	4.2.99.18	endonuclease III	endonuclease III	True
+homo_sapiens	9606.ENSP00000333441	TREX2	Q9BQ50	3.1.11.2	DnaQ-like exonuclease	DnaQ-like exonuclease	True
+homo_sapiens	9606.ENSP00000347170	NEIL1	Q96FI4	4.2.99.18	MutM	MutM	True
+homo_sapiens	9606.ENSP00000364126	APEX2	Q9UBZ4	3.1.11.2	exonuclease III	exonuclease III	True
+homo_sapiens	9606.ENSP00000371469	RAD1	O60671	3.1.11.2	Rad1 clamp	Rad1 clamp	False

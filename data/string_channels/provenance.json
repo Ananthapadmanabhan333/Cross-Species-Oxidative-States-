@@ -1,0 +1,27 @@
+{
+  "string_version": "v12.5",
+  "licence": "CC BY 4.0 (STRING)",
+  "files": {
+    "243230.protein.links.full.v12.5.txt.gz": {
+      "url": "https://stringdb-downloads.org/download/protein.links.full.v12.5/243230.protein.links.full.v12.5.txt.gz",
+      "file": "243230.protein.links.full.v12.5.txt.gz",
+      "bytes": 3848864,
+      "sha256": "0a699640413e9537e080a9c1e5500e7377bc3aba9eefc991c606da378d6fde5f",
+      "retrieved_at_utc": "2026-12-06T21:16:21.880171+00:00",
+      "content": "complete file"
+    },
+    "9606.protein.links.full.v12.5.seed_subset.txt.gz": {
+      "source": {
+        "url": "https://stringdb-downloads.org/download/protein.links.full.v12.5/9606.protein.links.full.v12.5.txt.gz",
+        "file": "9606.protein.links.full.v12.5.txt.gz",
+        "bytes": 116855136,
+        "sha256": "c645be3e636a896f82b0acf63d181aa58a1320b8df9b4106ae9348e68e086ad8",
+        "retrieved_at_utc": "2026-12-06T21:17:11.893545+00:00"
+      },
+      "content": "rows whose two proteins are both human seed proteins of the Phase 2 analyses",
+      "seed_proteins": 765,
+      "rows": 107698,
+      "sha256": "12aae0883a8b1ab732c4e76d05fb62ff263640bc3f0ea8adfa7318f522d6e009"
+    }
+  }
+}

@@ -186,10 +186,10 @@
   {
     "process": "oxidative",
     "claim": "rewired-null p, alpha=1.0 (as reported)",
-    "manuscript": 0.1,
-    "recomputed": 0.1,
+    "manuscript": 0.123,
+    "recomputed": 0.123,
     "status": "MATCH",
-    "note": "p = (1 + 9) / (1 + 100); integer count consistent: True"
+    "note": "p = (1 + 122) / (1 + 1000); integer count consistent: True"
   },
   {
     "process": "oxidative",
@@ -202,10 +202,10 @@
   {
     "process": "oxidative",
     "claim": "rewired-null p, alpha=0.8 (as reported)",
-    "manuscript": 0.63,
-    "recomputed": 0.63,
+    "manuscript": 0.651,
+    "recomputed": 0.651,
     "status": "MATCH",
-    "note": "p = (1 + 63) / (1 + 100); integer count consistent: True"
+    "note": "p = (1 + 651) / (1 + 1000); integer count consistent: True"
   },
   {
     "process": "oxidative",
@@ -218,10 +218,42 @@
   {
     "process": "oxidative",
     "claim": "rewired-null p, alpha=0.5 (as reported)",
-    "manuscript": 0.88,
-    "recomputed": 0.88,
+    "manuscript": 0.898,
+    "recomputed": 0.898,
     "status": "MATCH",
-    "note": "p = (1 + 88) / (1 + 100); integer count consistent: True"
+    "note": "p = (1 + 898) / (1 + 1000); integer count consistent: True"
+  },
+  {
+    "process": "oxidative",
+    "claim": "D. radiodurans edges, channels no_transferred",
+    "manuscript": 7,
+    "recomputed": 7,
+    "status": "MATCH",
+    "note": "STRING combination rule re-implemented on the per-channel file"
+  },
+  {
+    "process": "oxidative",
+    "claim": "D. radiodurans edges, channels no_textmining",
+    "manuscript": 5,
+    "recomputed": 5,
+    "status": "MATCH",
+    "note": "STRING combination rule re-implemented on the per-channel file"
+  },
+  {
+    "process": "oxidative",
+    "claim": "D. radiodurans edges, channels direct_no_textmining",
+    "manuscript": 5,
+    "recomputed": 5,
+    "status": "MATCH",
+    "note": "STRING combination rule re-implemented on the per-channel file"
+  },
+  {
+    "process": "oxidative",
+    "claim": "D. radiodurans edges, channels direct_experiments_coexpression",
+    "manuscript": 0,
+    "recomputed": 0,
+    "status": "MATCH",
+    "note": "STRING combination rule re-implemented on the per-channel file"
   },
   {
     "process": "oxidative",
@@ -522,10 +554,10 @@
   {
     "process": "dna_repair",
     "claim": "rewired-null p, alpha=1.0 (as reported)",
-    "manuscript": 0.08,
-    "recomputed": 0.08,
+    "manuscript": 0.068,
+    "recomputed": 0.068,
     "status": "MATCH",
-    "note": "p = (1 + 7) / (1 + 100); integer count consistent: True"
+    "note": "p = (1 + 67) / (1 + 1000); integer count consistent: True"
   },
   {
     "process": "dna_repair",
@@ -538,10 +570,10 @@
   {
     "process": "dna_repair",
     "claim": "rewired-null p, alpha=0.8 (as reported)",
-    "manuscript": 0.02,
-    "recomputed": 0.02,
+    "manuscript": 0.004,
+    "recomputed": 0.004,
     "status": "MATCH",
-    "note": "p = (1 + 1) / (1 + 100); integer count consistent: True"
+    "note": "p = (1 + 3) / (1 + 1000); integer count consistent: True"
   },
   {
     "process": "dna_repair",
@@ -554,10 +586,42 @@
   {
     "process": "dna_repair",
     "claim": "rewired-null p, alpha=0.5 (as reported)",
-    "manuscript": 0.01,
-    "recomputed": 0.01,
+    "manuscript": 0.001,
+    "recomputed": 0.001,
     "status": "MATCH",
-    "note": "p = (1 + 0) / (1 + 100); integer count consistent: True"
+    "note": "p = (1 + 0) / (1 + 1000); integer count consistent: True"
+  },
+  {
+    "process": "dna_repair",
+    "claim": "D. radiodurans edges, channels no_transferred",
+    "manuscript": 47,
+    "recomputed": 47,
+    "status": "MATCH",
+    "note": "STRING combination rule re-implemented on the per-channel file"
+  },
+  {
+    "process": "dna_repair",
+    "claim": "D. radiodurans edges, channels no_textmining",
+    "manuscript": 36,
+    "recomputed": 36,
+    "status": "MATCH",
+    "note": "STRING combination rule re-implemented on the per-channel file"
+  },
+  {
+    "process": "dna_repair",
+    "claim": "D. radiodurans edges, channels direct_no_textmining",
+    "manuscript": 18,
+    "recomputed": 18,
+    "status": "MATCH",
+    "note": "STRING combination rule re-implemented on the per-channel file"
+  },
+  {
+    "process": "dna_repair",
+    "claim": "D. radiodurans edges, channels direct_experiments_coexpression",
+    "manuscript": 1,
+    "recomputed": 1,
+    "status": "MATCH",
+    "note": "STRING combination rule re-implemented on the per-channel file"
   },
   {
     "process": "dna_repair",

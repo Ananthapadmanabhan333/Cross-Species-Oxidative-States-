@@ -24,7 +24,7 @@ from ..data_collection.http_cache import CachedHttpClient
 from ..data_collection.string_client import StringClient
 from ..logging_utils import configure_logging, get_logger
 from ..provenance import collect_outputs, relative_posix, software_versions, write_checksums, write_manifest
-from . import alignment, communities, coverage, embedding, enrichment, ranking, similarity, topology
+from . import alignment, benchmark, channels, communities, coverage, embedding, enrichment, ranking, similarity, topology
 from .inputs import graph_at_threshold, load_species, verify_phase1_run
 
 log = get_logger("phase2")
@@ -248,6 +248,8 @@ def run_phase2(cfg: dict[str, Any], session: Any = None, sleep: Any = None) -> d
 
     # 7b. coverage variant: KO-projected D. radiodurans network ---------------------------------
     cov_cfg, coverage_summary = cfg.get("coverage_variant", {}), {"enabled": False}
+    ko_variant: dict[str, Any] | None = None
+    v_align: dict[str, Any] = {"summary": []}
     if cov_cfg.get("enabled") and ko_links[DR]:
         human_kos = set().union(*(p.ko for p in profiles[HS].values()))
         variant = coverage.ko_projected_network(
@@ -273,6 +275,18 @@ def run_phase2(cfg: dict[str, Any], session: Any = None, sleep: Any = None) -> d
         _tsv(v_align["pairs"], d / "alignment_pairs.tsv")
         _json(coverage_summary, d / "coverage_summary.json")
         nx.write_graphml(vg, d / "network.graphml")
+        ko_variant = {"graph": vg, "prior": prior_frame, "pairs": ko_pairs, "alphas": cov_cfg["alphas"],
+                      "max_iterations": cov_cfg["max_iterations"]}
+
+    # 7c. multiple testing across the rewired-null alignment tests --------------------------------
+    alignment_tests = _alignment_test_table([("seed", align["summary"]), ("ko_projected", v_align["summary"])])
+    _tsv(alignment_tests, out / "cross_species" / "alignment_multiple_testing.tsv")
+
+    # 7d. channel robustness: networks rebuilt without transferred or text-mining evidence -------
+    ch_cfg, channel_summary = cfg.get("channel_robustness", {}), {"enabled": False}
+    if ch_cfg.get("enabled"):
+        channel_summary = _channel_robustness(ch_cfg, species, base, dr_to_hs, hs_to_dr, rbh, al_cfg, thr,
+                                              ko_variant, alignment_tests, master, out / "robustness")
 
     # 8. candidate ranking -----------------------------------------------------------------------
     rk = cfg["ranking"]
@@ -348,9 +362,28 @@ def run_phase2(cfg: dict[str, Any], session: Any = None, sleep: Any = None) -> d
     # 11. proxy evaluation against RBH orthologs -------------------------------------------------
     proxy = _proxy_evaluation(ranked)
     _json(proxy, out / "evaluation" / "proxy_evaluation.json")
+    protein_evidence = _protein_evidence_table(profiles)
+
+    # 11b. known analogues (Omelchenko et al. 2010) and the EC-only baseline --------------------
+    bm_cfg, benchmark_summary = cfg.get("benchmark", {}), {"enabled": False}
+    if bm_cfg.get("enabled"):
+        forms = benchmark.load_forms(bm_cfg["known_analogues"])
+        assigned = benchmark.assign_forms(protein_evidence, forms)
+        positives = benchmark.positive_pairs(assigned, DR, HS)
+        bm = benchmark.evaluate(ranked, positives, rk["weights"])
+        benchmark_summary = {"enabled": True, "source": bm_cfg["known_analogues"], **bm["summary"]}
+        _tsv(assigned, out / "evaluation" / "known_analogue_forms.tsv")
+        _tsv(bm["pairs"], out / "evaluation" / "known_analogue_pairs.tsv")
+        _json(benchmark_summary, out / "evaluation" / "known_analogue_benchmark.json")
+
+    # 11c. Deinococcus-specific factors: what the analysis finds for each ---------------------------
+    genus_cfg, genus_summary = cfg.get("genus_specific_proteins", []), []
+    if genus_cfg:
+        genus_table = _genus_specific_table(genus_cfg, species, base, ranked, dr_to_hs)
+        _tsv(genus_table, out / "evaluation" / "genus_specific_factors.tsv")
+        genus_summary = genus_table.to_dict("records")
 
     # 12. evidence report tables, figures, report, manifest --------------------------------------
-    protein_evidence = _protein_evidence_table(profiles)
     _tsv(protein_evidence, out / "candidates" / "protein_evidence.tsv")
     category_counts = ranked.groupby(["category", "eligible"]).size().unstack(fill_value=0).reset_index()
     _tsv(category_counts, out / "candidates" / "category_counts.tsv")
@@ -366,6 +399,8 @@ def run_phase2(cfg: dict[str, Any], session: Any = None, sleep: Any = None) -> d
         "enrichment": enrichment_summary, "size_matched_context": size_matched,
         "annotation_overlap": overlap["summary"], "alignment": align["summary"],
         "coverage_variant": coverage_summary,
+        "alignment_multiple_testing": alignment_tests.to_dict("records"),
+        "channel_robustness": channel_summary,
         "experimental_interactions": intact_summary,
         "signature_pruning": signature_pruning,
         "curated_evidence": {"rows": len(curated),
@@ -373,7 +408,8 @@ def run_phase2(cfg: dict[str, Any], session: Any = None, sleep: Any = None) -> d
                              "source": cfg.get("curated_evidence")},
         "rbh_pairs_within_networks": len(rbh), "weight_sensitivity": {k: v for k, v in sens.items() if k != "rank_intervals"},
         "ranking_threshold_sensitivity": ranking_thr, "similarity_measure_sensitivity": measure_rows,
-        "embedding": emb_summary, "proxy_evaluation": proxy,
+        "embedding": emb_summary, "proxy_evaluation": proxy, "known_analogue_benchmark": benchmark_summary,
+        "genus_specific_factors": genus_summary,
         "module_correspondence_top": module_corr.head(10).to_dict("records"),
         "ppi_enrichment": {k: evidence[k]["ppi_enrichment"] for k in evidence},
         "category_counts": ranked.groupby("category")["eligible"].agg(["size", "sum"]).rename(
@@ -414,6 +450,145 @@ def run_phase2(cfg: dict[str, Any], session: Any = None, sleep: Any = None) -> d
 
 
 # --------------------------------------------------------------------------------------- helpers
+ALIGNMENT_TEST_COLUMNS = ["network", "alpha", "edges_in_dr", "edges_conserved", "rewired_null_samples",
+                          "rewired_null_mean_conserved", "p_vs_rewired_null"]
+
+
+def _alignment_test_table(families: list[tuple[str, list[dict]]]) -> pd.DataFrame:
+    """One row per rewired-null alignment test that was run, with Holm and Benjamini-Hochberg
+    adjusted p-values over all of them (the tests of one analysis form one family)."""
+    rows = [{"network": name, **{c: r.get(c) for c in ALIGNMENT_TEST_COLUMNS[1:]}}
+            for name, summary in families for r in summary if "p_vs_rewired_null" in r]
+    table = pd.DataFrame(rows, columns=ALIGNMENT_TEST_COLUMNS)
+    adjusted = alignment.adjust_pvalues(table["p_vs_rewired_null"].tolist())
+    table["p_holm"], table["p_bh"] = adjusted["holm"], adjusted["bh"]
+    return table
+
+
+def _channel_robustness(ch_cfg: dict, species: dict, base: dict, dr_to_hs: pd.DataFrame, hs_to_dr: pd.DataFrame,
+                        rbh: set, al_cfg: dict, thr: float, ko_variant: dict | None, main_tests: pd.DataFrame,
+                        master: int, out: Path) -> dict[str, Any]:
+    """Rebuild both networks from chosen STRING evidence channels and repeat the alignment tests.
+
+    STRING transfers evidence between orthologs, so edges conserved between orthologous pairs are
+    partly built into the scores. Each variant drops transferred and/or text-mining evidence from
+    BOTH species' networks, recomputes the combined score with STRING's rule (channels.py), applies
+    the primary threshold and runs the same IsoRank tests. The all-channel variant reproduces the
+    main networks exactly (checked below), so its tests are the main analysis' tests.
+    """
+    frames = {}
+    for k in (DR, HS):
+        ids = set(species[k].nodes["string_id"])
+        if k == DR and ko_variant is not None:
+            ids |= set(ko_variant["graph"].nodes)
+        frames[k] = channels.read_full_links(Path(ch_cfg["files"][k]), ids)
+    check: dict[str, Any] = {k: channels.validate_combination(frames[k]) for k in (DR, HS)}
+    min_edges = int(ch_cfg.get("min_edges_for_alignment", 5))
+    graph_rows, test_rows = [], []
+    for variant in ["all_channels", *ch_cfg["variants"]]:
+        cols = channels.VARIANTS[variant]
+        graphs = {k: channels.variant_graph(list(species[k].nodes["string_id"]), frames[k], cols, thr)
+                  for k in (DR, HS)}
+        networks = [("seed", graphs[DR], dr_to_hs, hs_to_dr, rbh, ch_cfg["alphas"], al_cfg["max_iterations"])]
+        if ko_variant is not None:
+            vg = channels.variant_graph(list(ko_variant["graph"].nodes), frames[DR], cols, thr)
+            networks.append(("ko_projected", vg, ko_variant["prior"], ko_variant["prior"].iloc[0:0],
+                             ko_variant["pairs"], ko_variant["alphas"], ko_variant["max_iterations"]))
+        if variant == "all_channels":
+            for k in (DR, HS):
+                check[k]["edges_identical_to_main_network"] = (
+                    {frozenset(e) for e in graphs[k].edges} == {frozenset(e) for e in base[k]["graph"].edges})
+            if ko_variant is not None:
+                check["ko_projected_edges_identical_to_main_network"] = (
+                    {frozenset(e) for e in networks[1][1].edges} == {frozenset(e) for e in ko_variant["graph"].edges})
+        named = [(f"seed_{k}", graphs[k]) for k in (DR, HS)] + [(f"{n}_{DR}", g) for n, g, *_ in networks[1:]]
+        for name, g in named:
+            st = topology.graph_statistics(g)
+            graph_rows.append({"variant": variant, "network": name,
+                               **{c: st[c] for c in ("nodes", "edges", "connected_nodes", "isolated_nodes",
+                                                     "largest_component_nodes")}})
+        if variant == "all_channels":
+            # identical networks: reuse the main analysis' tests rather than recomputing them
+            test_rows += [{"variant": variant, **r} for r in main_tests.to_dict("records")]
+            continue
+        family = []
+        for name, g1, a, b, pairs, alphas, max_iter in networks:
+            if g1.number_of_edges() < min_edges:
+                for alpha in alphas:
+                    family.append({"network": name, "alpha": alpha, "edges_in_dr": g1.number_of_edges(),
+                                   "skipped": f"fewer than {min_edges} D. radiodurans edges"})
+                continue
+            res = alignment.run_alignment(g1, graphs[HS], a, b, alphas, max_iter, al_cfg["tolerance"],
+                                          al_cfg["null_permutations"],
+                                          derived_seed(master, f"channels:{variant}:{name}"), pairs,
+                                          ch_cfg["rewired_null_samples"])
+            for r in res["summary"]:
+                family.append({"network": name, **({c: r.get(c) for c in ALIGNMENT_TEST_COLUMNS[1:]}
+                                                   if "p_vs_rewired_null" in r else
+                                                   {"alpha": r.get("alpha"), "skipped": r.get("skipped")})})
+        tested = [r for r in family if r.get("p_vs_rewired_null") is not None]
+        adjusted = alignment.adjust_pvalues([r["p_vs_rewired_null"] for r in tested])
+        for r, holm, bh in zip(tested, adjusted["holm"], adjusted["bh"]):
+            r["p_holm"], r["p_bh"] = holm, bh
+        test_rows += [{"variant": variant, **r} for r in family]
+    graph_table = pd.DataFrame(graph_rows)
+    test_table = pd.DataFrame(test_rows)
+    _tsv(graph_table, out / "channel_networks.tsv")
+    _tsv(test_table, out / "channel_alignment_tests.tsv")
+    _json(check, out / "channel_combination_check.json")
+    return {"enabled": True, "variants": ["all_channels", *ch_cfg["variants"]],
+            "string_files": ch_cfg["files"], "combination_check": check,
+            "networks": graph_table.to_dict("records"), "alignment_tests": test_table.to_dict("records")}
+
+
+SUPPORTED_CATEGORIES = ("ortholog_rbh", "ortholog_ko", "homolog", "distant_homolog", "candidate_analogue",
+                        "shared_function_annotation", "similar_pathway_role")
+
+
+def _genus_specific_table(proteins: list[dict], species: dict, base: dict, ranked: pd.DataFrame,
+                          dr_to_hs: pd.DataFrame) -> pd.DataFrame:
+    """One row per listed Deinococcus-specific protein: is it in the network, how connected is it,
+    its best human sequence hit, and its best-ranked human partner. 'Nothing supported' is a result."""
+    nodes = species[DR].nodes
+    graph = base[DR]["graph"]
+    rows = []
+    for p in proteins:
+        sid = f"{species[DR].spec['string_taxon_id']}.{p['locus_tag']}"
+        row: dict[str, Any] = {"locus_tag": p["locus_tag"], "name": p["name"], "string_id": sid,
+                               "in_seed_set": sid in set(nodes["string_id"])}
+        if not row["in_seed_set"]:
+            rows.append({**row, "finding": "not in this seed set"})
+            continue
+        row["degree"] = int(graph.degree(sid))
+        row["module"] = base[DR]["partition"].get(sid)
+        hits = dr_to_hs[dr_to_hs["query_id"] == sid].sort_values("bitscore", ascending=False)
+        hs_names = dict(zip(species[HS].nodes["string_id"], species[HS].nodes["string_preferred_name"]))
+        row["best_human_hit"] = hs_names.get(hits["hit_id"].iloc[0], hits["hit_id"].iloc[0]) if len(hits) else None
+        row["best_hit_bitscore"] = float(hits["bitscore"].iloc[0]) if len(hits) else None
+        own = ranked[(ranked["dr_string_id"] == sid) & ranked["eligible"]].sort_values("score", ascending=False)
+        supported = own[own["category"].isin(SUPPORTED_CATEGORIES)]
+        row["eligible_pairs"] = int(len(own))
+        row["pairs_above_speculative"] = int(len(supported))
+        homologous = own[own["category"].isin(("ortholog_rbh", "ortholog_ko", "homolog", "distant_homolog"))]
+        row["homologous_partners"] = ";".join(f"{n} ({c})" for n, c in
+                                              zip(homologous["hs_name"].head(5), homologous["category"].head(5)))
+        if len(supported):
+            top = supported.iloc[0]
+            row.update({"best_supported_partner": top["hs_name"], "category": top["category"],
+                        "score": float(top["score"]), "rank": int(top["rank"]),
+                        "finding": f"{top['category']} with {top['hs_name']}"})
+        else:
+            top = own.iloc[0] if len(own) else None
+            row.update({"best_supported_partner": None,
+                        "category": top["category"] if top is not None else None,
+                        "score": float(top["score"]) if top is not None else None,
+                        "rank": int(top["rank"]) if top is not None and pd.notna(top["rank"]) else None,
+                        "finding": "no human partner above the speculative category"})
+        rows.append(row)
+    return pd.DataFrame(rows)
+
+
+# ---------------------------------------------------------------------------------- other helpers
 def _accessions(nodes: pd.DataFrame) -> list[str]:
     accs: set[str] = set()
     for one, many in zip(nodes["uniprot_accession"], nodes.get("uniprot_accessions", nodes["uniprot_accession"])):

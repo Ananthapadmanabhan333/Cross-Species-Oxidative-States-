@@ -274,3 +274,79 @@ No ground truth for cross-species functional analogy exists, and none is invente
 proxy, the pipeline reports how well each component separates RBH ortholog pairs from other pairs
 (AUC). An AUC is called evaluable only with ≥ 10 positives. Annotation components carry a leakage
 flag, because GO and EC annotations are often transferred between homologs.
+
+## 7a. Known-analogue benchmark (`analysis/benchmark.py`)
+
+Omelchenko, Galperin, Wolf & Koonin (Biol Direct 5:31, 2010; Table S2) list EC nodes whose
+enzymes come in two or more structurally unrelated forms. `config/known_analogues.tsv` describes
+each form of the EC nodes present in our networks by the Pfam families that define it, with the
+Table S2 entry number. A protein belongs to a form if it carries one of these families and an EC
+number of the node; for a node-specific family (OsmC) the family alone is enough, and a protein
+that Table S2 lists by accession is placed in its form directly. Proteins matching two forms of a
+node are reported as ambiguous and left out. Peroxiredoxin (EC 1.11.1.15 in 2010) is matched
+through EC 1.11.1.24–1.11.1.29, into which it was split in 2020.
+
+A bacterial–human pair in the same EC node but in different forms is a **known analogue**. The
+benchmark reports, per analysis:
+
+- how many known analogues the candidate-analogue rule recovers, and two baselines:
+  "same complete EC number, no detected homology" and "same EC sub-subclass, no detected
+  homology" (the second is, by construction, a superset of the candidate-analogue rule);
+- the AUC with which the full score, an EC-only score and scores that leave out the network
+  components (module, role), the literature components (literature, perturbation), the
+  annotation components (GO, pathway) or EC rank the known analogues, over all pairs, over
+  eligible pairs and within the EC-baseline set; and the median rank of the known analogues.
+
+Pairs that are not known analogues are not known negatives, so the AUCs measure enrichment.
+
+## 7b. STRING channel robustness (`analysis/channels.py`)
+
+STRING transfers association evidence between orthologs, so conserved edges between orthologous
+pairs are partly built into the combined score. STRING v12.5 `protein.links.full` files give each
+channel separately, with the transferred part split out (`scripts/extract_string_channels.py`
+keeps the whole *D. radiodurans* file and the human rows among seed proteins in
+`data/string_channels/`). The combined score is recomputed with STRING's rule: remove the prior
+(0.041) from each channel, join direct and transferred parts, multiply over channels, add the
+prior back once, truncate to 1/1000. In the v12.5 files the homology correction of co-occurrence
+and text mining is already applied, so it is not applied again (applying it again reproduced only
+7 % of the 1,264 homologous *D. radiodurans* pairs; leaving it out reproduces every pair within
+0.001). With all channels kept, STRING's own combined score is used and the networks are checked to
+be identical to the main ones.
+
+Variants drop, from **both** species: transferred channels; text mining; both; or everything except
+direct experiments and co-expression. Each variant network is thresholded at 0.7 and the main and
+KO-projected alignment tests are repeated with 1,000 rewired samples. A test is skipped when the
+bacterial network keeps fewer than 5 edges. Outputs: `robustness/channel_networks.tsv`,
+`robustness/channel_alignment_tests.tsv`, `robustness/channel_combination_check.json`.
+
+## 7c. Multiple testing
+
+The rewired-null alignment tests of one analysis (main and KO-projected network, every α) form one
+family. `cross_species/alignment_multiple_testing.tsv` gives Holm (family-wise error) and
+Benjamini–Hochberg (false discovery rate) adjusted p-values. Each channel variant is a family of its
+own. All rewired nulls use 1,000 samples, so the smallest attainable p is 1/1001.
+
+## 7d. Deinococcus-specific factors and seed-set expansion
+
+`evaluation/genus_specific_factors.tsv` reports, for DdrA–D, PprA, IrrE and DdrO: whether the
+protein is a seed, its degree and module, its best human sequence hit, its homologous partners and
+its best-ranked human partner above the speculative category, or that none exists.
+
+The expansion variant (`config/phase1_*_rdr.yaml`, `config/phase2_*_rdr.yaml`) adds to the
+GO-defined bacterial seeds the DdrO/IrrE radiation/desiccation response regulon
+(`config/seeds_rdr_regulon.tsv`): the genes Eugénie et al. (Cells 10:2536, 2021, Table 2) place in
+the DdrO regulon by ChIP-seq, DdrO-dependent induction and the RDR motif, and IrrE (Devigne et al.,
+Mol Microbiol 96:1069, 2015). Genes are matched in UniProtKB by ordered locus name; ssb is listed as
+DR_0099, its current locus tag, and mutS and helD, which have no UniProtKB or STRING entry for
+strain R1, are reported as unresolved. Human seeds are unchanged.
+
+## 7e. Structure check (`scripts/structure_check.py`)
+
+Not part of the pipeline run, because Foldseek has no Windows build. For every candidate-analogue
+pair, every known analogue, the 10 best-ranked distant-homolog pairs and 5 ortholog pairs (positive
+control) of the given Phase 2 runs, the AlphaFold DB models (CC BY 4.0, first fragment, latest
+version; files in `data/raw/alphafold/`, not committed) are compared with Foldseek 11 in
+exhaustive mode. A pair is **structurally similar** if the TM-score normalised by the shorter
+protein is ≥ 0.5 (Xu & Zhang 2010) or the Foldseek E-value is ≤ 1e-3, and **not similar**
+otherwise. Similarity suggests remote homology; its absence supports, but does not prove,
+independent origin. Results go to `results/structure/<timestamp>/` with model versions and SHA-256.

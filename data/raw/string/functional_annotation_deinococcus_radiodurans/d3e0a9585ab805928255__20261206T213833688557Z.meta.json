@@ -1,0 +1,23 @@
+{
+  "source": "string",
+  "endpoint": "functional_annotation_deinococcus_radiodurans",
+  "description": "STRING functional annotation of 47 proteins",
+  "request_key": "d3e0a9585ab805928255",
+  "method": "POST",
+  "url": "https://string-db.org/api/json/functional_annotation",
+  "params": {
+    "allow_pubmed": "0",
+    "caller_identity": "extremonet_phase1",
+    "identifiers": "243230.DR_0003\r243230.DR_0070\r243230.DR_0099\r243230.DR_0139\r243230.DR_0167\r243230.DR_0189\r243230.DR_0217\r243230.DR_0219\r243230.DR_0326\r243230.DR_0423\r243230.DR_0561\r243230.DR_0596\r243230.DR_0685\r243230.DR_0846\r243230.DR_0906\r243230.DR_1143\r243230.DR_1208\r243230.DR_1209\r243230.DR_1279\r243230.DR_1297\r243230.DR_1378\r243230.DR_1538\r243230.DR_1546\r243230.DR_1571\r243230.DR_1857\r243230.DR_1902\r243230.DR_1913\r243230.DR_1916\r243230.DR_1982\r243230.DR_1998\r243230.DR_2069\r243230.DR_2173\r243230.DR_2174\r243230.DR_2242\r243230.DR_2255\r243230.DR_2256\r243230.DR_2275\r243230.DR_2338\r243230.DR_2441\r243230.DR_2574\r243230.DR_A0145\r243230.DR_A0165\r243230.DR_A0202\r243230.DR_A0259\r243230.DR_A0275\r243230.DR_A0301\r243230.DR_A0346",
+    "species": "243230"
+  },
+  "retrieved_at_utc": "2026-12-06T21:38:33.688557+00:00",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "text/json; charset=utf-8",
+    "date": "Sun, 06 Dec 2026 21:38:33 GMT"
+  },
+  "bytes": 209697,
+  "sha256": "f0be5b783cb31bf11b3019e17bd1b0938653a8269d80b5cb319c7ca5325d3f0b",
+  "data_file": "d3e0a9585ab805928255__20261206T213833688557Z.json"
+}

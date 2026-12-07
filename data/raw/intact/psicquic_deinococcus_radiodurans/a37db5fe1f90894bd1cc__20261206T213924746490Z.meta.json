@@ -1,0 +1,22 @@
+{
+  "source": "intact",
+  "endpoint": "psicquic_deinococcus_radiodurans",
+  "description": "IntAct interactions within deinococcus_radiodurans seed proteins",
+  "request_key": "a37db5fe1f90894bd1cc",
+  "method": "GET",
+  "url": "https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/idA%3A%28Q9RXM1%20OR%20Q9RXT7%20OR%20Q9RXT9%20OR%20Q9RXY7%20OR%20Q9RY13%20OR%20Q9RY51%20OR%20Q9RY80%20OR%20Q9RY85%20OR%20Q9RYE6%20OR%20Q9RYN5%20OR%20Q9RYW8%20OR%20Q9RYY8%20OR%20Q9WXF2%20OR%20Q9X719%20OR%20Q9ZNA2%29%20AND%20idB%3A%28Q9RXM1%20OR%20Q9RXT7%20OR%20Q9RXT9%20OR%20Q9RXY7%20OR%20Q9RY13%20OR%20Q9RY51%20OR%20Q9RY80%20OR%20Q9RY85%20OR%20Q9RYE6%20OR%20Q9RYN5%20OR%20Q9RYW8%20OR%20Q9RYY8%20OR%20Q9WXF2%20OR%20Q9X719%20OR%20Q9ZNA2%29",
+  "params": {
+    "firstResult": "0",
+    "format": "tab25",
+    "maxResults": "2500"
+  },
+  "retrieved_at_utc": "2026-12-06T21:39:24.746490+00:00",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "text/plain",
+    "date": "Sun, 06 Dec 2026 21:39:24 GMT"
+  },
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data_file": "a37db5fe1f90894bd1cc__20261206T213924746490Z.tsv"
+}

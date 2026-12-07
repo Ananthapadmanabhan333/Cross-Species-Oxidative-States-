@@ -28,9 +28,9 @@ ROOT = Path.cwd()
 RESULTS = []
 
 PROCESSES = {
-    "oxidative": {"phase1": "20261025T174736Z_5bbc7e723df4", "phase2": "results/phase2/20261111T155419Z_860ea5376e14"},
+    "oxidative": {"phase1": "20261025T174736Z_5bbc7e723df4", "phase2": "results/phase2/20261207T071654Z_3de3b960a31b"},
     "dna_repair": {"phase1": "20261102T161839Z_7128c0f5ca4e",
-                   "phase2": "results/dna_repair/phase2/20261111T155841Z_73788e2787df"},
+                   "phase2": "results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a"},
 }
 SPECIES = {"deinococcus_radiodurans": 243230, "homo_sapiens": 9606}
 THRESHOLD = 0.7
@@ -265,8 +265,8 @@ def alignment_check(process, nets, phase2, claims):
         p_table = float(row["p_vs_rewired_null"])
         k = round(p_table * (1 + n)) - 1
         consistent = abs((1 + k) / (1 + n) - p_table) < 1e-9
-        record(process, f"rewired-null p, alpha={alpha} (as reported)", p, round(p_table, 2),
-               tol=0.005, note=f"p = (1 + {k}) / (1 + {n}); integer count consistent: {consistent}")
+        record(process, f"rewired-null p, alpha={alpha} (as reported)", p, round(p_table, 3),
+               tol=0.0005, note=f"p = (1 + {k}) / (1 + {n}); integer count consistent: {consistent}")
 
 
 # ---------------------------------------------------------------- NetMF link prediction
@@ -391,6 +391,41 @@ def category(r, c):
     return "unsupported"
 
 
+# ---------------------------------------------------------------- STRING channel variants
+CHANNEL_SETS = {
+    "no_transferred": {"neighborhood", "fusion", "cooccurence", "coexpression", "experiments", "database",
+                       "textmining"},
+    "no_textmining": {"neighborhood", "neighborhood_transferred", "fusion", "cooccurence", "coexpression",
+                      "coexpression_transferred", "experiments", "experiments_transferred", "database",
+                      "database_transferred"},
+    "direct_no_textmining": {"neighborhood", "fusion", "cooccurence", "coexpression", "experiments", "database"},
+    "direct_experiments_coexpression": {"experiments", "coexpression"},
+}
+
+
+def channel_check(process, nets, claims):
+    """Re-derive the bacterial channel-variant networks straight from the STRING file."""
+    import gzip
+    nodes = set(nets["deinococcus_radiodurans"]["graph"])
+    path = ROOT / "data" / "string_channels" / "243230.protein.links.full.v12.5.txt.gz"
+    prior = 0.041
+    with gzip.open(path, "rt", encoding="utf-8") as handle:
+        header = handle.readline().split()
+        rows = [dict(zip(header, line.split())) for line in handle]
+    rows = [r for r in rows if r["protein1"] < r["protein2"] and r["protein1"] in nodes and r["protein2"] in nodes]
+    for variant, kept in CHANNEL_SETS.items():
+        edges = 0
+        for r in rows:
+            remaining = 1.0
+            for col in kept:
+                s = max(int(r[col]) / 1000.0, prior)
+                remaining *= 1.0 - (s - prior) / (1.0 - prior)
+            score = math.floor(((1.0 - remaining) * (1.0 - prior) + prior) * 1000 + 1e-9) / 1000
+            edges += score >= 0.7
+        record(process, f"D. radiodurans edges, channels {variant}", claims[variant], edges,
+               note="STRING combination rule re-implemented on the per-channel file")
+
+
 # ---------------------------------------------------------------- claims from the manuscript
 CLAIMS = {
     "oxidative": {
@@ -400,7 +435,9 @@ CLAIMS = {
         "intact": {"deinococcus_radiodurans": dict(edges=0, phys_pct=0.0), "homo_sapiens": dict(edges=522, phys_pct=40.5)},
         "louvain": {"homo_sapiens": dict(ari=0.74, modularity=0.54)},
         "partition_modularity": {"homo_sapiens": 0.54},
-        "alignment": {1.0: (9, 0.10), 0.8: (8, 0.63), 0.5: (7, 0.88)},
+        "alignment": {1.0: (9, 0.123), 0.8: (8, 0.651), 0.5: (7, 0.898)},
+        "channels": {"no_transferred": 7, "no_textmining": 5, "direct_no_textmining": 5,
+                     "direct_experiments_coexpression": 0},
         "lp": {"homo_sapiens": dict(netmf=0.935, aa=0.949)},
         "examples": {("katA", "CAT"): ("7", "ortholog_rbh"), ("sodA", "SOD2"): ("16", "ortholog_rbh"),
                      ("DR_0846", "PRDX5"): ("1", "homolog"), ("sodA", "SOD3"): ("19", "candidate_analogue"),
@@ -415,7 +452,9 @@ CLAIMS = {
         "intact": {"deinococcus_radiodurans": dict(edges=0, phys_pct=0.0), "homo_sapiens": dict(edges=744, phys_pct=28.0)},
         "louvain": {"deinococcus_radiodurans": dict(ari=0.76, modularity=0.39), "homo_sapiens": dict(ari=0.64)},
         "partition_modularity": {"deinococcus_radiodurans": 0.39},
-        "alignment": {1.0: (114, 0.08), 0.8: (87, 0.02), 0.5: (89, 0.01)},
+        "alignment": {1.0: (114, 0.068), 0.8: (87, 0.004), 0.5: (89, 0.001)},
+        "channels": {"no_transferred": 47, "no_textmining": 36, "direct_no_textmining": 18,
+                     "direct_experiments_coexpression": 1},
         "lp": {"homo_sapiens": dict(netmf=0.879, aa=0.952), "deinococcus_radiodurans": dict(netmf=0.728, aa=0.931)},
         "examples": {("nth", "NTHL1"): ("2", "ortholog_rbh"), ("DR_0354", "APEX1"): ("4", "ortholog_rbh"),
                      ("mutM", "NTHL1"): ("26", "candidate_analogue"), ("nth", "NEIL3"): ("31", "candidate_analogue"),
@@ -437,6 +476,7 @@ def main(argv):
         louvain_check(process, nets, claims["louvain"])
         pipeline_partition_modularity(process, nets, cfg["phase2"], claims["partition_modularity"])
         alignment_check(process, nets, cfg["phase2"], claims["alignment"])
+        channel_check(process, nets, claims["channels"])
         link_prediction_check(process, nets, claims["lp"])
         ranking_check(process, cfg["phase2"], claims["examples"])
     width = max(len(r["claim"]) for r in RESULTS)

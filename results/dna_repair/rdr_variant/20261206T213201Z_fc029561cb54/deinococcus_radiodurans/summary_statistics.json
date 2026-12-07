@@ -1,0 +1,18 @@
+{
+  "nodes": 75,
+  "edges": 138,
+  "isolated_nodes": 27,
+  "density": 0.04973,
+  "connected_components": 28,
+  "largest_component_nodes": 48,
+  "largest_component_fraction": 0.64,
+  "degree_mean": 3.68,
+  "degree_max": 25,
+  "weighted_degree_mean": 3.025,
+  "edge_weight_min": 0.7,
+  "edge_weight_median": 0.8105,
+  "edge_weight_max": 0.999,
+  "average_clustering_unweighted": 0.3484,
+  "edges_in_physical_subnetwork": 15,
+  "edges_with_experiments_channel_score": 47
+}

@@ -382,3 +382,56 @@ def test_greedy_matching_breaks_noise_level_ties_by_node_order():
         r = np.array([[0.5, 0.5 + noise], [0.1, 0.1]])
         pairs = alignment.greedy_matching(r, ["d1", "d2"], ["h1", "h2"])
         assert [(a, b) for a, b, _ in pairs] == [("d1", "h1"), ("d2", "h2")]
+
+
+def test_string_channel_combination_reproduces_the_combined_score():
+    from extremonet.analysis import channels
+    cols = [c for pair in channels.CHANNELS.values() for c in pair if c]
+    # Rows copied from STRING v12.5 243230.protein.links.full (DR_0001-DR_0002 and DR_0001-DR_0004).
+    frame = pd.DataFrame([[345, 0, 337, 484, 0, 0, 858, 0, 510, 0, 0, 0, 286, 986],
+                          [88, 0, 0, 0, 0, 0, 51, 0, 0, 0, 0, 0, 110, 162]],
+                         columns=["neighborhood_transferred", "neighborhood", "fusion", "cooccurence", "homology",
+                                  "coexpression", "coexpression_transferred", "experiments",
+                                  "experiments_transferred", "database", "database_transferred", "textmining",
+                                  "textmining_transferred", "combined_score"])
+    recomputed = np.round(channels.combined_score(frame, cols) * 1000).astype(int)
+    assert list(recomputed) == [986, 162]
+    # dropping every channel leaves only the prior, which is below any analysis threshold
+    assert channels.combined_score(frame, []).max() < 0.05
+
+
+def test_holm_and_bh_adjustment():
+    adj = alignment.adjust_pvalues([0.01, 0.04, 0.03, 0.5])
+    assert adj["holm"] == pytest.approx([0.04, 0.09, 0.09, 0.5])
+    assert adj["bh"] == pytest.approx([0.04, 0.0533333, 0.0533333, 0.5], rel=1e-5)
+
+
+def test_known_analogue_forms_and_positive_pairs():
+    from extremonet.analysis import benchmark
+    forms = benchmark.load_forms("config/known_analogues.tsv")
+    proteins = pd.DataFrame([
+        {"species": "dr", "string_id": "d1", "name": "sodA", "uniprot": "X1", "ec": "1.15.1.1", "pfam": "PF00081"},
+        {"species": "dr", "string_id": "d2", "name": "osmC", "uniprot": "X2", "ec": float("nan"), "pfam": "PF02566"},
+        {"species": "hs", "string_id": "h1", "name": "SOD1", "uniprot": "Y1", "ec": "1.15.1.1", "pfam": "PF00080"},
+        {"species": "hs", "string_id": "h2", "name": "SOD2", "uniprot": "Y2", "ec": "1.15.1.1", "pfam": "PF00081"},
+        {"species": "hs", "string_id": "h3", "name": "PRDX1", "uniprot": "Y3", "ec": "1.11.1.24", "pfam": "PF00578"},
+        {"species": "hs", "string_id": "h4", "name": "MUTYH", "uniprot": "Y4", "ec": "3.2.2.31", "pfam": "PF00730"},
+    ])
+    assigned = benchmark.assign_forms(proteins, forms)
+    assert "h4" not in set(assigned["string_id"])          # HhH family without an AP-lyase EC: no form
+    positives = benchmark.positive_pairs(assigned, "dr", "hs")
+    assert set(zip(positives["dr_string_id"], positives["hs_string_id"])) == {("d1", "h1"), ("d2", "h3")}
+    assert benchmark._auc(np.array([3.0, 1.0, 2.0]), np.array([True, False, False])) == 1.0
+    assert benchmark._auc(np.array([1.0, 1.0]), np.array([True, False])) == 0.5
+
+
+def test_channel_variant_graph_keeps_only_the_requested_nodes():
+    from extremonet.analysis import channels
+    cols = [c for pair in channels.CHANNELS.values() for c in pair if c]
+    rows = []
+    for a, b in (("a", "b"), ("b", "x")):      # x is not a requested node
+        row = {c: 0 for c in cols}
+        row.update({"protein1": a, "protein2": b, "experiments": 900, "homology": 0, "combined_score": 900})
+        rows.append(row)
+    graph = channels.variant_graph(["a", "b", "c"], pd.DataFrame(rows), cols, 0.7)
+    assert set(graph.nodes) == {"a", "b", "c"} and list(graph.edges) == [("a", "b")]
