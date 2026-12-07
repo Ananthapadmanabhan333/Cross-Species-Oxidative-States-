@@ -35,9 +35,24 @@ jobs:
 
   reproduce:
     # The reference runs were made on Windows; reproduction is checked on the same platform.
-    name: Reproduce reference analyses
+    # One job per process: each analysis (1,000-sample nulls and the STRING channel variants)
+    # takes hours on a hosted runner, and each job has its own 6-hour limit.
+    name: Reproduce reference analysis (${{ matrix.name }})
     needs: tests
     runs-on: windows-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: oxidative stress
+            config: config/phase2_analysis.yaml
+            results: results/phase2
+            reference: 20261207T071654Z_3de3b960a31b
+          - name: DNA repair
+            config: config/phase2_dna_repair.yaml
+            results: results/dna_repair/phase2
+            reference: 20261206T213822Z_3fcbccd87e1a
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -51,7 +66,7 @@ jobs:
           python -m pip install -e . --no-deps
       - name: Fetch KEGG data (not redistributed; see data/raw/kegg/README.md)
         # Byte-exact reproduction needs the KEGG release the reference runs used. If KEGG has
-        # changed since, the analyses still run on the current release, but are not compared.
+        # changed since, the analysis still runs on the current release, but is not compared.
         shell: bash
         run: |
           set +e
@@ -61,35 +76,24 @@ jobs:
           if [ "$status" -eq 0 ]; then
             echo "KEGG_SNAPSHOT=1" >> "$GITHUB_ENV"
           elif [ "$status" -eq 3 ]; then
-            echo "::warning::KEGG has changed since the reference runs; the analyses run on the current KEGG release and are not compared byte for byte."
+            echo "::warning::KEGG has changed since the reference runs; the analysis runs on the current KEGG release and is not compared byte for byte."
             python scripts/fetch_kegg.py --accept-current
             echo "KEGG_SNAPSHOT=0" >> "$GITHUB_ENV"
           else
             exit "$status"
           fi
-      - name: Oxidative stress, Phase 2 offline
+      - name: Phase 2 offline
         shell: bash
         run: |
-          python -m extremonet.analysis --config config/phase2_analysis.yaml --mode offline
+          python -m extremonet.analysis --config ${{ matrix.config }} --mode offline
           if [ "$KEGG_SNAPSHOT" = "1" ]; then
-            python scripts/check_reproduction.py results/phase2/20261207T071654Z_3de3b960a31b \
-              "results/phase2/$(cat results/phase2/LATEST_RUN.txt)"
-          fi
-      - name: DNA repair, Phase 2 offline
-        if: success() || failure()
-        shell: bash
-        run: |
-          python -m extremonet.analysis --config config/phase2_dna_repair.yaml --mode offline
-          if [ "$KEGG_SNAPSHOT" = "1" ]; then
-            python scripts/check_reproduction.py results/dna_repair/phase2/20261206T213822Z_3fcbccd87e1a \
-              "results/dna_repair/phase2/$(cat results/dna_repair/phase2/LATEST_RUN.txt)"
+            python scripts/check_reproduction.py ${{ matrix.results }}/${{ matrix.reference }} \
+              "${{ matrix.results }}/$(cat ${{ matrix.results }}/LATEST_RUN.txt)"
           fi
       - name: Keep the re-run outputs if a check failed
         if: failure()
         uses: actions/upload-artifact@v6
         with:
-          name: reproduction-runs
-          path: |
-            results/phase2/2026*/
-            results/dna_repair/phase2/2026*/
+          name: reproduction-run-${{ strategy.job-index }}
+          path: ${{ matrix.results }}/2026*/
           retention-days: 14
