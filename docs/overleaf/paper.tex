@@ -1,4 +1,4 @@
-\documentclass[conference]{IEEEtran}
+\documentclass[journal]{IEEEtran}
 \IEEEoverridecommandlockouts
 \usepackage{iftex}
 \ifXeTeX % local builds with XeLaTeX (e.g. Tectonic): use a Times clone, as pdfLaTeX does
@@ -28,38 +28,38 @@
 \title{Network-Based Search for Functional Analogues of \emph{Deinococcus radiodurans} Stress
 Defences in Humans: Oxidative Stress and DNA Repair}
 
-\author{\IEEEauthorblockN{Ananthapadmanabhan DS}
-\and
-\IEEEauthorblockN{Pietro Hiram Guzzi}}
+\author{Ananthapadmanabhan~D.~S. and Pietro~Hiram~Guzzi%
+% TODO before submission: fill in both affiliations and the corresponding author's e-mail.
+\thanks{Manuscript submitted \today.}%
+\thanks{A.~D.~S. is with FILL IN AFFILIATION.}%
+\thanks{P.~H.~Guzzi is with FILL IN AFFILIATION (e-mail: FILL IN).}}
+
+\markboth{IEEE Transactions on Network Science and Engineering}%
+{Ananthapadmanabhan \MakeLowercase{\textit{and}} Guzzi: Network-Based Search for Functional
+Analogues of \emph{D.~radiodurans} Stress Defences}
 
 \maketitle
 
 \begin{abstract}
-\Dr\ survives doses of ionising radiation and desiccation that kill human cells, yet many of its
-protective proteins have no human ortholog. We asked whether protein-network analysis can point to
-human proteins that perform analogous functions without shared ancestry. We built STRING v12.5
-functional-association networks (combined score $\geq 0.7$) of the Gene Ontology--defined
-oxidative-stress and DNA-repair proteins of both species. We characterised their topology and
-Louvain modules, aligned them with IsoRank against 1,000 degree-preserving null networks, and
-ranked every cross-species protein pair with a transparent score that combines catalytic activity,
-GO and KEGG annotation, experimental literature, mutant phenotypes, network context and graded
-homology. Topology alone showed no conservation beyond degree-matched random graphs.
-Homology-anchored alignment of the DNA-repair networks exceeded the null (Holm-adjusted
-$p \leq 0.012$), but the signal disappeared when the networks were rebuilt without the evidence
+Cross-species network alignment is widely used to find proteins that play equivalent roles without
+shared ancestry. We ask how much of the conservation it reports survives the controls that could
+explain it away. Using \Dr\ and human, we built STRING v12.5 functional-association
+networks of the oxidative-stress and DNA-repair proteins of both species, aligned them with
+IsoRank against 1,000 degree-preserving null networks with multiple-testing correction, and ranked
+every cross-species pair with a transparent evidence score. Topology alone showed no conservation.
+Homology-anchored alignment of the DNA-repair networks did exceed the null (Holm-adjusted
+$p \leq 0.012$), but the signal vanished once the networks were rebuilt without the evidence
 STRING transfers between orthologs or without text mining, which together supply most bacterial
-edges. The candidate-analogue rule recovered 11 of 24 known non-homologous isofunctional enzyme
-pairs, the same ones as the EC number alone; the integrated score helped mainly where EC annotation
-was missing. No candidate analogue shared a fold with its partner in AlphaFold models, whereas
-every ortholog control did. The clearest candidates remain Mn/Fe versus Cu/Zn superoxide dismutases
-and Fpg/MutM versus HhH-GPD DNA glycosylases. Curated mutant studies contradicted simple protective
-roles for \gene{sodA} and \gene{lexA}, and the Deinococcus-specific factors DdrA, DdrB and PprA had
-no human partner beyond shared GO annotation. All results are computational candidates; we propose
-specific complementation experiments to test them.
+edges. Against 24 curated non-homologous isofunctional enzyme pairs, our evidence score recovered
+the same 11 as the enzyme-commission number alone, helping only where that annotation was missing.
+No proposed analogue shared a fold with its partner in AlphaFold models, whereas every ortholog
+control did. We conclude that reported network conservation can be an artifact of a database's
+orthology-based evidence transfer, and give a protocol separating the two. All biological results
+are computational candidates; code, data and an independent re-implementation are released.
 \end{abstract}
 
 \begin{IEEEkeywords}
-protein networks, network alignment, functional analogy, \emph{Deinococcus radiodurans},
-oxidative stress, DNA repair, reproducibility
+Biological networks, network alignment, null models, functional analogy, reproducibility
 \end{IEEEkeywords}
 
 \section{Introduction}
@@ -100,6 +100,99 @@ alongside positive ones. We contribute:
   \item an application to two processes, oxidative-stress defence and DNA repair, including
     negative results and literature findings that contradict simple interpretations.
 \end{itemize}
+
+\section{Related Work}
+\label{sec:related}
+
+\emph{Global network alignment.} IsoRank \cite{isorank} scores every cross-species node pair by
+the fixed point of a diffusion over the product graph, optionally mixed with a sequence-similarity
+prior, and reads a one-to-one mapping off that matrix. MAGNA++ \cite{magna} instead searches the
+space of alignments directly with a genetic algorithm, optimising node and edge conservation
+together. Both report conserved edges as the headline quantity. The survey of Guzzi and
+Milenkovi\'{c} \cite{guzzi2018} sets local against global alignment and notes that the two
+families answer different questions and are rarely compared on common ground. Our work uses
+IsoRank as the aligner but treats its conserved-edge count as a statistic to be tested rather than
+a result: we ask what null model the count should be read against, and what in the input data
+could produce it without any conserved biology.
+
+\emph{Null models.} Degree-preserving rewiring by double-edge swaps \cite{maslov2002} is the
+standard null for topological claims about protein networks, and we adopt it. Published alignment
+studies more often compare against random one-to-one mappings, which a dense target network makes
+easy to beat; we report both and show the gap between them (Section~\ref{sec:alignment}).
+
+\emph{Module-level comparison.} Module preservation statistics \cite{langfelder2011} compare
+community structure across conditions or species without aligning nodes, and community detection
+itself is well established \cite{louvain,leiden}. We use Louvain modules with a stability
+criterion, but find module correspondence weakly discriminating between the two species, and so
+do not build conclusions on it.
+
+\emph{Embeddings.} Network embeddings such as the matrix factorisation underlying DeepWalk and
+node2vec \cite{netmf} are a common route to node similarity. Two independently factorised graphs
+share no coordinate system, so we evaluate embeddings only within a species, as a link-prediction
+baseline, and do not use them for cross-species comparison.
+
+\emph{Sequence- and structure-based counterparts.} Orthology inference \cite{orthofinder}
+answers a different question, shared ancestry, and by construction misses analogues. Curated
+lists of non-homologous isofunctional enzymes \cite{omelchenko2010} give the only ground truth
+available for analogy, and structure comparison \cite{foldseek2024} over predicted models
+\cite{alphafold2021,afdb2024} now makes it practical to check whether a proposed analogue is in
+fact a remote homolog. We use all three as controls rather than as inputs.
+
+Table~\ref{tab:related} places this work against these lines. The gap it addresses is not a new
+aligner: it is that cross-species conservation is usually reported without separating it from the
+orthology-based evidence transfer inside the source database, and without a ground-truth or
+structural check on the pairs that result.
+
+\begin{table*}[t]
+\centering
+\caption{This work against related lines of research in cross-species biological network analysis}
+\label{tab:related}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{5.3cm}}
+\toprule
+Line of work & Focus & Contribution & Limitation addressed here \\
+\midrule
+IsoRank \cite{isorank}, MAGNA++ \cite{magna} &
+Global alignment of two interaction networks &
+Node-pair scoring and one-to-one mappings that maximise conserved edges &
+Conserved-edge counts are reported against weak nulls, and the source of the conservation in the
+input data is not isolated \\
+\addlinespace
+Alignment surveys \cite{guzzi2018} &
+Comparing local and global aligners &
+Shows the two families answer different questions and are seldom compared fairly &
+Gives no protocol for deciding whether a positive result is database-driven \\
+\addlinespace
+Degree-preserving nulls \cite{maslov2002} &
+Significance of topological statistics &
+Rewiring that fixes the degree sequence &
+Rarely applied to alignment, and sample sizes are often too small to resolve small $p$-values \\
+\addlinespace
+Module preservation \cite{langfelder2011} &
+Community structure across conditions &
+Statistics for preserved modules without node alignment &
+Generic annotation dominates module profiles in cross-kingdom comparison \\
+\addlinespace
+Network embeddings \cite{netmf} &
+Learned node representations &
+Node similarity from topology alone &
+Independently factorised graphs share no coordinate system, so cross-species use is unsound \\
+\addlinespace
+Orthology inference \cite{orthofinder} &
+Shared ancestry &
+Phylogenetic ortholog groups &
+Misses analogues by construction, which is the case of interest \\
+\addlinespace
+\textbf{This work} &
+Whether reported cross-species conservation survives its controls &
+Channel-resolved networks, 1,000-sample degree-preserving nulls with Holm/BH correction, a
+known-analogue benchmark with an EC-only baseline, and a structural check on every proposed
+analogue &
+--- \\
+\bottomrule
+\end{tabular}
+\end{table*}
 
 \section{Materials and Methods}
 
@@ -370,6 +463,7 @@ matched the human base-excision module best, probably because generic repair ter
 profiles.
 
 \subsection{Network alignment}
+\label{sec:alignment}
 
 Table~\ref{tab:alignment} shows the alignment tests. All alignments conserved more edges than
 random mappings ($p = 1/1001$, the smallest value 1,000 samples can give), but this only confirms
