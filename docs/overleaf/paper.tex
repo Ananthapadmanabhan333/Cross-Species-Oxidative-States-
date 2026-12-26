@@ -76,9 +76,7 @@ no clear human counterpart: in our data DdrB and PprA show no detectable homolog
 DNA-repair protein, and DdrA is linked to RAD52 only through a shared domain \cite{harris2004}.
 Orthology inference \cite{orthofinder} therefore misses the proteins of most interest. Comparing
 networks is one way around this, because two proteins can hold equivalent positions in their
-interaction networks without a common ancestor. Alignment methods such as IsoRank \cite{isorank}
-and MAGNA++ \cite{magna} build on this idea, and their local and global variants have been
-compared in detail \cite{guzzi2018}.
+interaction networks without a common ancestor (Section~\ref{sec:related}).
 
 In practice the comparison runs into three problems. First, experimental interaction data for the
 bacterium are almost absent: IntAct, BioGRID and MINT hold no physical interactions among the \Dr\
@@ -106,42 +104,36 @@ alongside positive ones. We contribute:
 
 \emph{Global network alignment.} IsoRank \cite{isorank} scores every cross-species node pair by
 the fixed point of a diffusion over the product graph, optionally mixed with a sequence-similarity
-prior, and reads a one-to-one mapping off that matrix. MAGNA++ \cite{magna} instead searches the
-space of alignments directly with a genetic algorithm, optimising node and edge conservation
-together. Both report conserved edges as the headline quantity. The survey of Guzzi and
-Milenkovi\'{c} \cite{guzzi2018} sets local against global alignment and notes that the two
-families answer different questions and are rarely compared on common ground. Our work uses
-IsoRank as the aligner but treats its conserved-edge count as a statistic to be tested rather than
-a result: we ask what null model the count should be read against, and what in the input data
-could produce it without any conserved biology.
+prior. MAGNA++ \cite{magna} instead searches the space of alignments directly, optimising node and
+edge conservation together. Both report conserved edges as the headline quantity, and the survey of
+Guzzi and Milenkovi\'{c} \cite{guzzi2018} notes that local and global variants answer different
+questions and are rarely compared on common ground. We use IsoRank as the aligner but treat its
+conserved-edge count as a statistic to be tested rather than a result.
 
 \emph{Null models.} Degree-preserving rewiring by double-edge swaps \cite{maslov2002} is the
-standard null for topological claims about protein networks, and we adopt it. Published alignment
-studies more often compare against random one-to-one mappings, which a dense target network makes
-easy to beat; we report both and show the gap between them (Section~\ref{sec:alignment}).
+standard null for topological claims about protein networks, and we adopt it. Alignment studies
+more often compare against random one-to-one mappings, which a dense target network makes easy to
+beat; we report both and show the gap (Section~\ref{sec:alignment}).
 
 \emph{Module-level comparison.} Module preservation statistics \cite{langfelder2011} compare
-community structure across conditions or species without aligning nodes, and community detection
-itself is well established \cite{louvain,leiden}. We use Louvain modules with a stability
-criterion, but find module correspondence weakly discriminating between the two species, and so
-do not build conclusions on it.
+community structure without aligning nodes, and community detection itself is well established
+\cite{louvain,leiden}. We use Louvain modules with a stability criterion, but find module
+correspondence weakly discriminating here, and build no conclusion on it.
 
-\emph{Embeddings.} Network embeddings such as the matrix factorisation underlying DeepWalk and
-node2vec \cite{netmf} are a common route to node similarity. Two independently factorised graphs
-share no coordinate system, so we evaluate embeddings only within a species, as a link-prediction
-baseline, and do not use them for cross-species comparison.
+\emph{Embeddings.} Network embeddings \cite{netmf} are a common route to node similarity, but two
+independently factorised graphs share no coordinate system, so we use them only within a species,
+as a link-prediction baseline.
 
-\emph{Sequence- and structure-based counterparts.} Orthology inference \cite{orthofinder}
-answers a different question, shared ancestry, and by construction misses analogues. Curated
-lists of non-homologous isofunctional enzymes \cite{omelchenko2010} give the only ground truth
-available for analogy, and structure comparison \cite{foldseek2024} over predicted models
-\cite{alphafold2021,afdb2024} now makes it practical to check whether a proposed analogue is in
-fact a remote homolog. We use all three as controls rather than as inputs.
+\emph{Sequence- and structure-based counterparts.} Orthology inference \cite{orthofinder} answers
+a different question, shared ancestry, and by construction misses analogues. Curated lists of
+non-homologous isofunctional enzymes \cite{omelchenko2010} give the only ground truth available
+for analogy, and structure comparison \cite{foldseek2024} over predicted models
+\cite{alphafold2021,afdb2024} makes it practical to check whether a proposed analogue is in fact a
+remote homolog. We use all three as controls rather than as inputs.
 
 Table~\ref{tab:related} places this work against these lines. The gap it addresses is not a new
 aligner: it is that cross-species conservation is usually reported without separating it from the
-orthology-based evidence transfer inside the source database, and without a ground-truth or
-structural check on the pairs that result.
+orthology-based evidence transfer inside the source database.
 
 \begin{table*}[t]
 \centering
@@ -156,34 +148,28 @@ Line of work & Focus & Contribution & Limitation addressed here \\
 IsoRank \cite{isorank}, MAGNA++ \cite{magna} &
 Global alignment of two interaction networks &
 Node-pair scoring and one-to-one mappings that maximise conserved edges &
-Conserved-edge counts are reported against weak nulls, and the source of the conservation in the
-input data is not isolated \\
-\addlinespace
+Conserved-edge counts are read against weak nulls, and the source of the conservation in the input
+data is not isolated \\
 Alignment surveys \cite{guzzi2018} &
 Comparing local and global aligners &
 Shows the two families answer different questions and are seldom compared fairly &
 Gives no protocol for deciding whether a positive result is database-driven \\
-\addlinespace
 Degree-preserving nulls \cite{maslov2002} &
 Significance of topological statistics &
 Rewiring that fixes the degree sequence &
-Rarely applied to alignment, and sample sizes are often too small to resolve small $p$-values \\
-\addlinespace
+Rarely applied to alignment; samples too small to resolve small $p$-values \\
 Module preservation \cite{langfelder2011} &
 Community structure across conditions &
 Statistics for preserved modules without node alignment &
 Generic annotation dominates module profiles in cross-kingdom comparison \\
-\addlinespace
 Network embeddings \cite{netmf} &
 Learned node representations &
 Node similarity from topology alone &
-Independently factorised graphs share no coordinate system, so cross-species use is unsound \\
-\addlinespace
+Independently factorised graphs share no coordinate system \\
 Orthology inference \cite{orthofinder} &
 Shared ancestry &
 Phylogenetic ortholog groups &
 Misses analogues by construction, which is the case of interest \\
-\addlinespace
 \textbf{This work} &
 Whether reported cross-species conservation survives its controls &
 Channel-resolved networks, 1,000-sample degree-preserving nulls with Holm/BH correction, a
@@ -861,13 +847,12 @@ shared network principles and convergent functions than around conserved genes.
 STRING edges are functional associations, and most bacterial edges come from evidence transferred
 through orthology or from text mining; with direct evidence only, the bacterial networks are too
 sparse to analyse. Most bacterial GO annotation is electronic. ``No detected homology'' cannot
-exclude very remote homology; predicted structures reduce this risk but do not remove it, a
-multidomain protein can share one domain without sharing an overall fold, and seven human
-selenoproteins have no AlphaFold model. The known-analogue benchmark is small (24 pairs in five EC
-nodes) and contains no known negatives. The curated evidence covers 12 bacterial proteins at
-abstract level, and human perturbation evidence comes only from GO evidence codes. Broad EC numbers
-inflate some analogues. Finally, no prediction here has been tested experimentally, and none should
-be read as demonstrating functional equivalence.
+exclude very remote homology; predicted structures reduce this risk but do not remove it, and
+seven human selenoproteins have no AlphaFold model. The known-analogue benchmark is small (24
+pairs in five EC nodes) and contains no known negatives. The curated evidence covers 12 bacterial
+proteins at abstract level, and human perturbation evidence comes only from GO evidence codes.
+Finally, no prediction here has been tested experimentally, and none should be read as
+demonstrating functional equivalence.
 
 \section{Conclusion and Future Work}
 
@@ -881,12 +866,9 @@ pairs that can be tested. We propose three experiments. First, complement a \Dr\
 SOD1 must be co-expressed with its copper chaperone CCS, without which it lacks copper and activity
 in yeast \cite{culotta1997}. Second, complement \gene{mutM} and \gene{nth} deletions with human
 OGG1 and NEIL1 and measure 8-oxoguanine removal. Third, measure the activity of the OsmC protein
-DR1538 side by side with the glutathione peroxidases. On the computational side,
-the next steps are graphlet-based node descriptors, alternative aligners such as MAGNA++
-\cite{magna}, Leiden communities
-\cite{leiden}, module-preservation statistics \cite{langfelder2011}, transcriptomic overlays from
-irradiation time courses, explicit representation of Mn(II)--metabolite antioxidants, and a
-cross-check of the shortlist against human genetic constraint and disease associations.
+DR1538 side by side with the glutathione peroxidases. Computationally, the channel-resolved test
+reported here should be applied to the alignment literature more broadly, since any pair of
+species whose networks draw on transferred evidence is open to the same artifact.
 
 \section*{Data and Code Availability}
 
