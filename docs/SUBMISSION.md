@@ -48,8 +48,16 @@ still has to come from him or be the first author's.
 
 ### First author
 
-Affiliation and ORCID still needed. TNSE requires an ORCID for **every** author;
-register free at https://orcid.org.
+Department of Computer Science and Engineering (Artificial Intelligence and
+Machine Learning), Sree Chitra Thirunal College of Engineering,
+Thiruvananthapuram, Kerala, India.
+
+Supplied 2026-12-27. The department wording expands the shorthand given; check
+it against how the college writes it. The city is given in its official form,
+Thiruvananthapuram, rather than Trivandrum.
+
+**ORCID still needed.** TNSE requires one for **every** author; register free at
+https://orcid.org. This is the last outstanding item for the submission form.
 
 ## 2. Preprint
 
