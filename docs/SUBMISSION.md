@@ -43,8 +43,17 @@ of ref. [9].
   Catanzaro, Italy
 - Associate Professor
 
-His ORCID record lists no public e-mail, so the corresponding author's address
-still has to come from him or be the first author's.
+**Prof. Guzzi is the corresponding author** (decided 2026-12-27). His
+institutional address outlasts the first author's college account, which stops
+working after graduation, and the corresponding address stays in print for the
+life of the paper.
+
+His ORCID record lists no public e-mail, so the address itself still has to come
+from him. Once he sends it, add it to the paper as
+
+    \thanks{P.~H. Guzzi is with ... (e-mail: ...).}
+
+and enter him as corresponding author on the TNSE form.
 
 ### First author
 
