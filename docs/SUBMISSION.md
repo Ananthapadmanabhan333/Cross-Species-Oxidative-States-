@@ -31,8 +31,25 @@ or TechRxiv asks for affiliations on the submission form, supply them there;
 to put them back in the PDF, restore the \thanks lines above the \markboth
 block in paper.tex.
 
-TNSE also requires an **ORCID for every author**. Register free at
-https://orcid.org if either author does not have one.
+### Prof. Guzzi
+
+Confirmed from the public ORCID registry on 2026-12-27, at his own suggestion.
+A registry search for his name returns exactly one record, and its works list
+(SL-GLAlign, multiple network alignment, connectomics) confirms it is the author
+of ref. [9].
+
+- **ORCID: 0000-0001-5542-2997**
+- Department of Surgical and Medical Sciences, University of Catanzaro,
+  Catanzaro, Italy
+- Associate Professor
+
+His ORCID record lists no public e-mail, so the corresponding author's address
+still has to come from him or be the first author's.
+
+### First author
+
+Affiliation and ORCID still needed. TNSE requires an ORCID for **every** author;
+register free at https://orcid.org.
 
 ## 2. Preprint
 
