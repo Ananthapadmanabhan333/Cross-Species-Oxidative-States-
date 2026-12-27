@@ -88,7 +88,13 @@ shut.
 
 - Primary category: `q-bio.MN` (Molecular Networks)
 - Cross-list: `q-bio.QM` (Quantitative Methods)
-- Comments field: `10 pages, 2 figures, 7 tables. Submitted to IEEE Transactions on Network Science and Engineering.`
+- Comments field: `10 pages, 2 figures, 7 tables. Prepared for submission to IEEE Transactions on Network Science and Engineering.`
+
+The comments field says *prepared for* submission, not *submitted*, because
+the preprint goes up before the TNSE submission (see the order of operations
+above). At the moment of posting the paper has not been submitted, and the
+arXiv record is permanent. Edit the field to "Submitted to ..." on the day
+the submission goes in, and add the DOI once it is accepted.
 
 arXiv requires an endorsement for a first-time submitter in q-bio, which is
 slow. **Prof. Guzzi is very likely to hold submission rights already**, so the
