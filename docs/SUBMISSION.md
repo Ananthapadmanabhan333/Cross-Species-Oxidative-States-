@@ -16,15 +16,20 @@ about what was posted when.
 2. Post the preprint.
 3. Submit to TNSE.
 
-## 1. Blocking: author details
+## 1. Author details
 
-`docs/overleaf/paper.tex` lines 33–35 still read:
+The affiliation lines were removed on 2026-12-27 at the first author's request.
+Page 1 now carries the author names and a submission date only. They previously
+read:
 
     \thanks{A.~D.~S. is with FILL IN AFFILIATION.}
     \thanks{P.~H.~Guzzi is with FILL IN AFFILIATION (e-mail: FILL IN).}
 
-Both affiliations and the corresponding e-mail must be filled in before either
-the preprint or the submission. These were deliberately not guessed.
+The placeholders were stripped rather than filled in, so nothing reads
+"FILL IN" in print. The paper now carries no affiliation line at all. If TNSE
+or TechRxiv asks for affiliations on the submission form, supply them there;
+to put them back in the PDF, restore the \thanks lines above the \markboth
+block in paper.tex.
 
 TNSE also requires an **ORCID for every author**. Register free at
 https://orcid.org if either author does not have one.
