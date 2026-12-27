@@ -1,0 +1,103 @@
+# Submission checklist — IEEE TNSE + preprint
+
+Journal chosen: **IEEE Transactions on Network Science and Engineering** (TNSE),
+agreed with Prof. Guzzi on 2026-12-26. Its scope names biological networks
+explicitly; the other two he linked (TETC, TETCI) do not cover this work.
+
+Manuscript: `docs/overleaf/paper.tex` → `docs/overleaf/paper.pdf` (10 pages).
+
+## Order of operations
+
+Post the preprint **before** submitting. IEEE allows authors to post anywhere
+prior to submission to an IEEE publication; doing it first avoids any question
+about what was posted when.
+
+1. Fill in the two affiliations and the corresponding author's e-mail.
+2. Post the preprint.
+3. Submit to TNSE.
+
+## 1. Blocking: author details
+
+`docs/overleaf/paper.tex` lines 33–35 still read:
+
+    \thanks{A.~D.~S. is with FILL IN AFFILIATION.}
+    \thanks{P.~H.~Guzzi is with FILL IN AFFILIATION (e-mail: FILL IN).}
+
+Both affiliations and the corresponding e-mail must be filled in before either
+the preprint or the submission. These were deliberately not guessed.
+
+TNSE also requires an **ORCID for every author**. Register free at
+https://orcid.org if either author does not have one.
+
+## 2. Preprint
+
+IEEE's only officially approved third-party preprint repositories are
+**arXiv** and **TechRxiv**.
+
+**Recommended: TechRxiv** (https://www.techrxiv.org) — IEEE's own server, so it
+is unambiguously aligned with an IEEE submission, accepts a PDF upload directly,
+and has no endorsement requirement.
+
+**Alternative: arXiv** (https://arxiv.org), category `q-bio.MN` (Molecular
+Networks), cross-list `q-bio.QM`. Reaches the computational-biology audience.
+Note that arXiv requires an endorsement for first-time submitters in most
+categories, which can take time to arrange — expect this if neither author has
+submitted to q-bio before.
+
+The paper is a single self-contained `.tex` file with no external figure files
+(both figures are inline TikZ/pgfplots), so the source upload is just
+`paper.tex`. A PDF-only upload to TechRxiv also works.
+
+### After acceptance
+
+IEEE requires that any posted preprint be **replaced with the accepted version**
+and carry an IEEE copyright notice. Do not skip this — it is a condition of the
+preprint policy, not a suggestion.
+
+## 3. TNSE submission
+
+Portal: https://ieee.atyponrex.com/journal/tnse-cs
+
+Requirements met by the current manuscript:
+
+| Requirement | Limit | Ours |
+|---|---|---|
+| Page count, initial submission | 18 | 10 |
+| Abstract length | 75–200 words | 197 |
+| Keywords | up to 5 | 5 |
+| Dedicated Related Work section | required | Section II |
+| Comparison table of related work | required | Table I |
+| Format | two-column IEEE template | IEEEtran journal class |
+
+TNSE states that manuscripts not meeting these are rejected without review, so
+the Related Work section and comparison table are not optional.
+
+Still needed at submission: names, e-mails and contact details for all authors,
+manuscript category, title, text-only abstract, and ORCIDs.
+
+### Costs to expect
+
+- **Mandatory overlength charge**: US$220 per printed page above 10 pages.
+  The paper is at 10 pages with roughly 5–7 lines of slack, so recheck the page
+  count after compiling in TNSE's own template — if it spills to 11, either trim
+  again or budget US$220.
+- **Voluntary page charge**: US$110/page for the first ten pages. Not a
+  condition of publication.
+- **Open access (optional)**: US$2,995 APC for 2027 submissions. TNSE is hybrid,
+  so traditional publication costs nothing. IEEE members get 5%, society members
+  20%; discounts do not combine and do not apply to students.
+
+## 4. Disclosure
+
+The Acknowledgment section states that Claude wrote the analysis software, ran
+the analyses, curated the literature evidence and drafted the manuscript under
+the first author's direction, and that an independent re-implementation
+reproduces the reported numbers from cached raw data. IEEE's AI policy is in
+section 8.2.1 of the PSPB Operations Manual; check whether the submission form
+asks for a separate AI-use declaration and answer it consistently with the
+Acknowledgment.
+
+## 5. Open item from the audit
+
+The first author has not personally re-derived the key results. Prof. Guzzi may
+reasonably ask for this before submission.
