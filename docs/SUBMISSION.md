@@ -12,24 +12,17 @@ Post the preprint **before** submitting. IEEE allows authors to post anywhere
 prior to submission to an IEEE publication; doing it first avoids any question
 about what was posted when.
 
-1. Fill in the two affiliations and the corresponding author's e-mail.
+1. Add the corresponding author's e-mail (both affiliations are done).
 2. Post the preprint.
 3. Submit to TNSE.
 
 ## 1. Author details
 
-The affiliation lines were removed on 2026-12-27 at the first author's request.
-Page 1 now carries the author names and a submission date only. They previously
-read:
+Both affiliations are printed on page 1, as \thanks footnotes above the
+\markboth block in paper.tex. Prof. Guzzi confirmed his own wording on
+2026-12-28, so page 1 reads as it should.
 
-    \thanks{A.~D.~S. is with FILL IN AFFILIATION.}
-    \thanks{P.~H.~Guzzi is with FILL IN AFFILIATION (e-mail: FILL IN).}
-
-The placeholders were stripped rather than filled in, so nothing reads
-"FILL IN" in print. The paper now carries no affiliation line at all. If TNSE
-or TechRxiv asks for affiliations on the submission form, supply them there;
-to put them back in the PDF, restore the \thanks lines above the \markboth
-block in paper.tex.
+The only author detail still missing is the corresponding author's e-mail.
 
 ### Prof. Guzzi
 
