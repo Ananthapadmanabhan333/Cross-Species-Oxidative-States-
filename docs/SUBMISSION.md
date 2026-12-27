@@ -139,9 +139,17 @@ manuscript category, title, text-only abstract, and ORCIDs.
 ### Costs to expect
 
 - **Mandatory overlength charge**: US$220 per printed page above 10 pages.
-  The paper is at 10 pages with roughly 5–7 lines of slack, so recheck the page
-  count after compiling in TNSE's own template — if it spills to 11, either trim
-  again or budget US$220.
+  Measured 2026-12-28 by inserting lines before the bibliography and
+  recompiling: **12 added lines still fit; 13 spill to page 11.** That is
+  roughly a fifth of a column in hand. Anything added during revision beyond
+  that costs US$220 a page, so trim elsewhere when responding to reviewers.
+
+  The measurement uses IEEEtran 2015/08/26 v1.8b, the class this paper
+  compiles with. CTAN lists v1.8b as the current and only release since 2015,
+  so IEEE's template ships the same class. IEEE's template zip was not
+  downloaded and compiled, so a site-specific tweak on their side is not
+  ruled out — but with 12 lines in hand, a small difference would not
+  push the paper over.
 - **Voluntary page charge**: US$110/page for the first ten pages. Not a
   condition of publication.
 - **Open access (optional)**: US$2,995 APC for 2027 submissions. TNSE is hybrid,
