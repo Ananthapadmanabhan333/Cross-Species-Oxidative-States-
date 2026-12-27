@@ -39,19 +39,30 @@ https://orcid.org if either author does not have one.
 IEEE's only officially approved third-party preprint repositories are
 **arXiv** and **TechRxiv**.
 
-**Recommended: TechRxiv** (https://www.techrxiv.org) — IEEE's own server, so it
-is unambiguously aligned with an IEEE submission, accepts a PDF upload directly,
-and has no endorsement requirement.
+**TechRxiv is closed to new submissions** as of 2026-12-27. Its front page
+carries a notice that it is migrating to a new platform and that submissions are
+temporarily closed, with no stated reopening date. Previously posted content and
+DOIs remain live. Recheck https://www.techrxiv.org before assuming it is still
+shut.
 
-**Alternative: arXiv** (https://arxiv.org), category `q-bio.MN` (Molecular
-Networks), cross-list `q-bio.QM`. Reaches the computational-biology audience.
-Note that arXiv requires an endorsement for first-time submitters in most
-categories, which can take time to arrange — expect this if neither author has
-submitted to q-bio before.
+**Therefore: arXiv** (https://arxiv.org), the other approved repository.
 
-The paper is a single self-contained `.tex` file with no external figure files
-(both figures are inline TikZ/pgfplots), so the source upload is just
-`paper.tex`. A PDF-only upload to TechRxiv also works.
+- Primary category: `q-bio.MN` (Molecular Networks)
+- Cross-list: `q-bio.QM` (Quantitative Methods)
+- Comments field: `10 pages, 2 figures, 7 tables. Submitted to IEEE Transactions on Network Science and Engineering.`
+
+arXiv requires an endorsement for a first-time submitter in q-bio, which is
+slow. **Prof. Guzzi is very likely to hold submission rights already**, so the
+agreed plan (2026-12-27) is for him to post it as co-author, which bypasses
+endorsement entirely.
+
+### Order matters
+
+IEEE's policy permits posting "anywhere, including TechRxiv or arXiv" *prior to*
+submission. *After* submission the permitted venues narrow to personal,
+employer, institutional or funder sites, and preprint servers are not named. So
+the preprint should go up **before** the TNSE submission, not after. If the
+order has to be reversed, ask the editor first.
 
 ### After acceptance
 
