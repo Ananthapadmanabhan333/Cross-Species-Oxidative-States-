@@ -12,9 +12,10 @@ Post the preprint **before** submitting. IEEE allows authors to post anywhere
 prior to submission to an IEEE publication; doing it first avoids any question
 about what was posted when.
 
-1. Add the corresponding author's e-mail (both affiliations are done).
-2. Post the preprint.
-3. Submit to TNSE.
+1. Post the preprint.
+2. Submit to TNSE.
+
+Author details are complete as of 2026-12-28.
 
 ## 1. Author details
 
@@ -22,7 +23,7 @@ Both affiliations are printed on page 1, as \thanks footnotes above the
 \markboth block in paper.tex. Prof. Guzzi confirmed his own wording on
 2026-12-28, so page 1 reads as it should.
 
-The only author detail still missing is the corresponding author's e-mail.
+The corresponding author's e-mail is in place. Page 1 is complete.
 
 ### Prof. Guzzi
 
@@ -41,12 +42,13 @@ institutional address outlasts the first author's college account, which stops
 working after graduation, and the corresponding address stays in print for the
 life of the paper.
 
-His ORCID record lists no public e-mail, so the address itself still has to come
-from him. Once he sends it, add it to the paper as
+He supplied **hguzzi@gmail.com** on 2026-12-28, and it is now printed in his
+\thanks footnote on page 1. Enter the same address as corresponding author on
+the TNSE form.
 
-    \thanks{P.~H. Guzzi is with ... (e-mail: ...).}
-
-and enter him as corresponding author on the TNSE form.
+Note it is a personal address, not his unicz.it one. That is his choice and IEEE
+accepts it; the advantage is that it survives a change of institution, which is
+the reason the corresponding author is him rather than the first author.
 
 ### First author
 
