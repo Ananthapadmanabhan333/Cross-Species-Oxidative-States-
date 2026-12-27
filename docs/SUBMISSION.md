@@ -56,8 +56,18 @@ Supplied 2026-12-27. The department wording expands the shorthand given; check
 it against how the college writes it. The city is given in its official form,
 Thiruvananthapuram, rather than Trivandrum.
 
-**ORCID still needed.** TNSE requires one for **every** author; register free at
-https://orcid.org. This is the last outstanding item for the submission form.
+**ORCID: 0009-0001-2998-6120** (https://orcid.org/0009-0001-2998-6120)
+
+Registered 2026-12-27 and verified public, with the education entry added.
+
+One thing to fix on the record: it stores the whole name in the given-names
+field, with family-name empty. Publishers build citation metadata from the
+family name, so a blank one can produce a malformed citation when IEEE or
+Crossref indexes the paper. Split it on the ORCID record into given names
+"Ananthapadmanabhan" and family name "D. S." (or whichever is correct) before
+submitting.
+
+Both authors now have ORCIDs, so the submission form has everything it needs.
 
 ## 2. Preprint
 
